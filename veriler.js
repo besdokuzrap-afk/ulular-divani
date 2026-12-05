@@ -2174,4 +2174,483 @@ const SAHSIYETLER = [
       "Afet İnan, Medenî Bilgiler ve M. Kemal Atatürk'ün El Yazıları, Türk Tarih Kurumu Yayınları, Ankara."
     ]
   }
+  ,
+  {
+    ad: "Tomris Hatun",
+    donem: "İSKİT / SAKA DÖNEMİ",
+    unvan: "SAKA HÜKÜMDARI & KOMUTAN",
+    kategoriler: ["Devlet Adamları", "Komutanlar"],
+    altBaslik: "Tarihin bilinen ilk Türk kadın hükümdarı ve Pers ordusunu bozguna uğratan bozkır komutanı",
+    gorsel: "tomris-hatun.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%238A3324' d='M250 68 C295 68 322 110 312 168 L335 390 L195 390 L218 168 C208 112 222 68 250 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "tomris-hatun-sahne.jpg",
+    sahneAciklama: "Seyhun boylarında Saka süvarileri ve bağımsızlık savunması",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23EDE5DF'/><path d='M0 190 Q240 145 480 185 T720 165 L720 260 L0 260 Z' fill='%23D4C3B8'/></svg>",
+    tema: {
+      arkaPlan: "#F6F1EC",
+      solPanel: "#ECE4DC",
+      kartRengi: "#FFFDFB",
+      vurguRengi: "#8A3324",
+      vurguAcik: "rgba(138, 51, 36, 0.11)",
+      baslikFontu: "'Cinzel', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "İstediğin kan ise, onu sana fazlasıyla içireceğim.",
+    biyografi: [
+      "MÖ 6. yüzyılda Seyhun (Sirderya) ve Aral Gölü havzasında hüküm süren İskit/Saka konfederasyonunun Massaget boyunun lideri olan Tomris Hatun, eşinin vefatının ardından boy beylerinin ortak kararıyla Saka tahtına geçti ve Türk tarihinde devlet başkanlığı yapan ilk kadın hükümdar olarak kayıtlara geçti.",
+      "Yakındoğu'nun büyük bölümünü fetheden Pers İmparatoru II. Kiros'un (Büyük Kiros) Saka topraklarını evlilik teklifi ve siyasi hilelerle ilhak etme girişimini reddederek bozkırın bağımsızlık iradesini savundu.",
+      "MÖ 530 yılında Pers ordusunun Seyhun Nehri'ni geçerek kurduğu sahte ziyafet pususunda komutan oğlu Spargapises'in esir düşüp hayatına son vermesi üzerine ordusunun başına bizzat geçti; Pers kuvvetlerine mertçe meydan okuyarak ordularını bozkırın derinliklerine çekti.",
+      "Gerçekleşen büyük meydan muharebesinde okçuluk, süvari manevrası ve yakın dövüş üstünlüğüyle Pers ordusunu ağır bir bozguna uğrattı ve savaş meydanında öldürülen II. Kiros'un başını kan dolu bir tulumun içine atarak tarihi sözünü söyledi."
+    ],
+    dusunceleri: [
+      "Tomris Hatun'un liderliği, eski Türk toplumunda kadının yalnızca aile içinde değil, en üst siyasi karar mekanizmalarında ve savaş meydanında da tam yetki ve saygınlığa sahip olduğunu gösterir.",
+      "Savaş hukukunda hile ve tuzağa karşı açık meydan savaşını savunmuş; düşman hükümdarını dahi mertliğe davet ederek bozkır savaş ahlakının vakarını ortaya koymuştur.",
+      "Bağımsızlığı en yüksek değer olarak görmüş; şahsi acısını halkının istiklal azmine dönüştürerek yurdunu istiladan korumuştur."
+    ],
+    eserleri: [
+      {
+        tur: "Askerî Zafer & Egemenlik • MÖ 530",
+        baslik: "Seyhun Meydan Muharebesi ve Saka Bağımsızlığı",
+        aciklama: "Döneminin süper gücü kabul edilen Pers İmparatorluğu'nun Orta Asya yayılmasını durduran tarihi zafer."
+      },
+      {
+        tur: "Devlet Geleneği • MÖ 6. Yüzyıl",
+        baslik: "Bozkırda Kadın Hükümdarlık ve Kurultay Meşruiyeti",
+        aciklama: "Eski Türk toplum yapısında kadın yöneticinin devlet başkanlığı ve başkomutanlık yetkisini temsil eden kurucu örnek."
+      }
+    ],
+    sozleri: [
+      "İstediğin kan ise, onu sana fazlasıyla içireceğim.",
+      "Barışla gelen dostlukla karşılanır; toprağımıza hile ile giren ise kılıcımızın gazabını tadar.",
+      "Bozkırın hürriyeti hiçbir taht ve hazine karşılığında teslim edilmez.",
+      "Savaş meydanında hileye değil, mertliğe ve bilek gücüne güvenilir."
+    ],
+    kaynakca: [
+      "Herodotos, Tarih (Çev. Müntekim Ökmen), Türkiye İş Bankası Kültür Yayınları, İstanbul.",
+      "İlhami Durmuş, İskitler (Sakalar), Türk Kültürünü Araştırma Enstitüsü Yayınları, Ankara.",
+      "Ekrem Memiş, İskitlerin Tarihi, Çizgi Kitabevi, Konya.",
+      "İbrahim Kafesoğlu, Türk Millî Kültürü, Ötüken Neşriyat, İstanbul."
+    ]
+  },
+
+  {
+    ad: "İstemi Yabgu",
+    donem: "GÖKTÜRK DÖNEMİ",
+    unvan: "BATI YABGUSU & DİPLOMAT",
+    kategoriler: ["Devlet Adamları", "Komutanlar"],
+    altBaslik: "Göktürk sınırlarını Karadeniz kıyılarına ulaştıran ve İpek Yolu diplomasisini kuran büyük yabgu",
+    gorsel: "istemi-yabgu.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%231C5E68' d='M240 65 L295 85 L315 390 L205 390 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "istemi-yabgu-sahne.jpg",
+    sahneAciklama: "İpek Yolu güvenliği ve İstanbul'a gönderilen ilk Göktürk elçilik heyeti",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E3EAEB'/><path d='M0 195 Q240 160 480 190 T720 175 L720 260 L0 260 Z' fill='%23B8C9CC'/></svg>",
+    tema: {
+      arkaPlan: "#EFF3F3",
+      solPanel: "#E3E9EA",
+      kartRengi: "#F9FBFC",
+      vurguRengi: "#1C5E68",
+      vurguAcik: "rgba(28, 94, 104, 0.11)",
+      baslikFontu: "'Cinzel', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Yolları açık ve ticareti güvenli olmayan bir imparatorluk ne zenginleşir ne de uzun yaşar.",
+    biyografi: [
+      "Birinci Göktürk Kağanlığı'nın kurucusu Bumin Kağan'ın kardeşi olan İstemi Yabgu, 552 yılında devletin kurulmasının ardından 'Yabgu' unvanıyla imparatorluğun batı kanadının yönetimini ve fetihlerini üstlendi.",
+      "Altaylardan batıya doğru başlattığı büyük harekâtlarla Maveraünnehir, Harezm, Hazar kuzeyi ve Kafkasya steplerini Göktürk hâkimiyetine aldı; 557 yılında Sasani hükümdarı I. Hüsrev (Anûşirvân) ile ittifak kurarak Orta Asya'daki Akhun (Eftalit) Devleti'ni ortadan kaldırdı ve sınırları Ceyhun Nehri'ne dayandırdı.",
+      "Sasanilerin İpek Yolu ticaretini engellemesi üzerine diplomasi hamlesini batıya çevirdi; 568 yılında Soğdlu diplomat Maniakh başkanlığındaki Göktürk elçilik heyetini İstanbul'a göndererek Bizans İmparatoru II. Justin ile doğrudan siyasi ve ticari ittifak kurdu.",
+      "576 yılındaki vefatına kadar sınırları Mançurya'dan Karadeniz kıyılarına kadar uzanan dev bir Avrasya imparatorluğunun batı mimarı olarak hüküm sürdü."
+    ],
+    dusunceleri: [
+      "İstemi Yabgu, uluslararası ticaret yollarının (özellikle İpek Yolu'nun) denetimini askerî zaferler kadar hayati bir devlet gücü olarak görmüş; bu uğurda kıtalar arası çok taraflı diplomasi yürütmüştür.",
+      "Ağabeyi Bumin Kağan ve yeğenleri (Kolo, Mukan ve Taspar kağanlar) ile kurduğu kusursuz eşgüdüm sayesinde Türk ikili devlet teşkilatının en verimli örneğini sergilemiştir.",
+      "Devletler arası ilişkilerde verdiği sözün arkasında durmayı esas almış, antlaşmaları bozan komşu devletlere karşı hem askerî baskıyı hem de alternatif ticaret ittifaklarını ustalıkla kullanmıştır."
+    ],
+    eserleri: [
+      {
+        tur: "Uluslararası Diplomasi • MS 568",
+        baslik: "Göktürk-Bizans İttifakı ve İpek Yolu Antlaşması",
+        aciklama: "Orta Asya'dan İstanbul'a uzanan doğrudan diplomatik hattı kuran, Sasanileri kıskaca alan ve Avrasya ticaret güvenliğini sağlayan tarihi antlaşma."
+      },
+      {
+        tur: "İdari & Askerî Hâkimiyet • MS 552–576",
+        baslik: "Batı Göktürk Yabguluğu Teşkilatı",
+        aciklama: "İli Vadisi ve Akdağ merkezli olarak Karadeniz kuzeyine ve Kafkasya'ya kadar uzanan bozkır boylarını tek idare altında toplayan devlet yapısı."
+      }
+    ],
+    sozleri: [
+      "Yolları açık ve ticareti güvenli olmayan bir imparatorluk ne zenginleşir ne de uzun yaşar.",
+      "Göktürklerin atlarının ayak bastığı her yer töre ve adaletle tanışacaktır.",
+      "İki dilli konuşup sözünden dönenlerle dostluk kurulmaz; antlaşma onurla korunur.",
+      "Doğu ile Batı arasındaki köprüyü elinde tutan, cihan siyasetine yön verir."
+    ],
+    kaynakca: [
+      "Ahmet Taşağıl, Gök-Türkler I, Türk Tarih Kurumu Yayınları, Ankara.",
+      "Muharrem Ergin, Orhun Abideleri, Boğaziçi Yayınları, İstanbul.",
+      "Edouard Chavannes, Batı Türkleri Tarihi (Çev. Mustafa Koç), Selenge Yayınları, İstanbul.",
+      "Ahmet Taşağıl, 'İstemi Yabgu', TDV İslâm Ansiklopedisi, Cilt 23."
+    ]
+  },
+
+  {
+    ad: "Satuk Buğra Han",
+    donem: "KARAHANLI DÖNEMİ",
+    unvan: "HAKAN & İLK MÜSLÜMAN TÜRK HÜKÜMDARI",
+    kategoriler: ["Devlet Adamları", "Komutanlar"],
+    altBaslik: "Karahanlı Devleti'nde İslamiyet'i resmî din ilan ederek Türk-İslam tarihini başlatan hakan",
+    gorsel: "satuk-bugra-han.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%2325685A' d='M245 68 C295 68 325 112 315 168 L340 390 L190 390 L215 168 C205 115 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "satuk-bugra-han-sahne.jpg",
+    sahneAciklama: "Kâşgar ve Artuç'ta kurulan ilk Türk-İslam medeniyeti merkezi",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E3ECE9'/><path d='M245 190 Q360 110 475 190 Z' fill='%2325685A' opacity='0.24'/></svg>",
+    tema: {
+      arkaPlan: "#EFF4F2",
+      solPanel: "#E2EBE8",
+      kartRengi: "#F9FCFB",
+      vurguRengi: "#25685A",
+      vurguAcik: "rgba(37, 104, 90, 0.11)",
+      baslikFontu: "'Cormorant Garamond', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "İnanç ve adaletle birleşen Türk milleti, cihana yeni bir medeniyet ufku açacaktır.",
+    biyografi: [
+      "920 yılı civarında Karahanlı hanedanına mensup Bazır Arslan Han'ın oğlu olarak dünyaya gelen Satuk Buğra Han, babasının erken vefatının ardından amcası Oğulcak Kadır Han'ın himayesinde Kâşgar ve Artuç çevresinde yetişti.",
+      "Kâşgar'a sığınan Sâmânî şehzadesi ve âlimi Ebû Nasr Sâmânî ile tanışması hayatının dönüm noktası oldu; İslam inancının tevhit, adalet ve ahlak ilkelerini benimseyerek gizlice Müslüman oldu ve 'Abdülkerim' adını aldı.",
+      "Amcası Oğulcak Kadır Han'ın muhalefetine karşı çevresindeki Türk boylarını birleştirerek Artuç ve Kâşgar'ı ele geçirdi; 940'lı yıllarda Karahanlı tahtına çıkarak tarihte İslamiyet'i resmî devlet dini olarak kabul eden ilk büyük Türk hakanı oldu.",
+      "955 yılında Artuç'ta vefat ettiğinde yüz binlerce Türk'ün İslamiyet'e girmesine öncülük etmiş, Karahanlı medeniyetinin Yusuf Has Hacib ve Kâşgarlı Mahmud gibi büyük bilginleri yetiştirmesinin temelini atmıştı."
+    ],
+    dusunceleri: [
+      "Satuk Buğra Han, İslamiyet'in tevhit ve cihanşümul adalet anlayışıyla eski Türk töresindeki alplik, adalet ve cihan hâkimiyeti ülküsünün birbirini tamamladığını görmüştür.",
+      "Yeni inancı kendi dil ve kimliğinden kopmadan benimseyerek Türkçenin Karahanlı sahasında ilk büyük İslami edebiyat ve bilim eserlerini vermesinin önünü açmıştır.",
+      "Kâşgar ve Balasagun'u yalnızca askerî başkentler değil, cami, medrese ve kervansaraylarla donatılmış ilim merkezleri haline getirmiştir."
+    ],
+    eserleri: [
+      {
+        tur: "Medeniyet Dönüşümü • MS 942",
+        baslik: "İlk Türk-İslam Devlet Düzeni (Karahanlılar)",
+        aciklama: "Türk devlet geleneğini ve Türkçeyi koruyarak İslam medeniyeti dairesine giren, Yusuf Has Hacib ve Kâşgarlı Mahmud'u yetiştiren devlet yapısı."
+      },
+      {
+        tur: "Mimari & Sosyal Vakıf • 10. Yüzyıl",
+        baslik: "Artuç ve Kâşgar İlim ve İbadet Külliyeleri",
+        aciklama: "Doğu Türkistan'da İslam kültür ve ilim hayatının yerleşmesini sağlayan erken Karahanlı cami, medrese ve vakıf eserleri."
+      }
+    ],
+    sozleri: [
+      "İnanç ve adaletle birleşen Türk milleti, cihana yeni bir medeniyet ufku açacaktır.",
+      "Hakikat yolunu bulan hükümdar, halkını da karanlıktan aydınlığa çıkarmakla yükümlüdür.",
+      "Dilimizi ve töremizi koruyarak hakikatin sancağını yücelteceğiz.",
+      "Kılıçla alınan yurt, ancak ilim ve güzel ahlakla ebedî vatan olur."
+    ],
+    kaynakca: [
+      "Reşat Genç, Karahanlı Devlet Teşkilatı, Türk Tarih Kurumu Yayınları, Ankara.",
+      "Abdülkerim Özaydın, 'Satuk Buğra Han', TDV İslâm Ansiklopedisi, Cilt 36.",
+      "Osman Turan, Türk Cihân Hâkimiyeti Mefkûresi Tarihi, Ötüken Neşriyat, İstanbul.",
+      "Omelyan Pritsak, 'Kara-Hanlılar', İslâm Ansiklopedisi, MEB Yayınları."
+    ]
+  },
+
+  {
+    ad: "Çağrı Bey",
+    donem: "BÜYÜK SELÇUKLU DÖNEMİ",
+    unvan: "HORASAN MELİKİ & BAŞKOMUTAN",
+    kategoriler: ["Komutanlar", "Devlet Adamları"],
+    altBaslik: "Anadolu'ya ilk keşif seferini düzenleyen ve Dandanakan Zaferi'nin başkomutanı olan Selçuklu beyi",
+    gorsel: "cagri-bey.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%231E5C75' d='M245 65 C300 65 330 110 320 170 L345 390 L190 390 L215 170 C205 115 220 65 245 65 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "cagri-bey-sahne.jpg",
+    sahneAciklama: "1015–1021 Anadolu keşif akını ve Dandanakan Meydan Muharebesi",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E3ECEF'/><path d='M0 190 Q240 145 480 185 T720 165 L720 260 L0 260 Z' fill='%23B5CBD3'/></svg>",
+    tema: {
+      arkaPlan: "#EEF3F5",
+      solPanel: "#E2EBEF",
+      kartRengi: "#F9FCFD",
+      vurguRengi: "#1E5C75",
+      vurguAcik: "rgba(30, 92, 117, 0.11)",
+      baslikFontu: "'Cormorant Garamond', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Batıda öyle bereketli ve yaylakları bol bir yurt gördüm ki, Türkmen boyları orada ebediyen yurt tutabilir.",
+    biyografi: [
+      "989 yılı civarında Oğuzların Kınık boyuna mensup Mikâil'in büyük oğlu olarak dünyaya gelen Davud Çağrı Bey, kardeşi Tuğrul Bey ile birlikte Maveraünnehir'de Karahanlı ve Gazneli baskıları arasında sıkışan Selçuklu boyuna yeni bir yurt aramak üzere harekete geçti.",
+      "1015–1021 yılları arasında üç bin seçkin süvariyle gerçekleştirdiği destansı Doğu Anadolu keşif seferinde Van Gölü havzası, Pasinler ve Nahçıvan bölgelerini inceleyerek Bizans sınır savunmasının zayıflığını tespit etti ve bu toprakların Türkmen iskânına en uygun yeni vatan olduğunu kardeşi Tuğrul Bey'e bildirdi.",
+      "Horasan'da Merv ve Belh şehirlerini fethettikten sonra 23 Mayıs 1040 tarihinde Gazneli Sultanı Mesud'un filli ve ağır zırhlı ordusuna karşı Dandanakan Meydan Muharebesi'nde ordunun ana hücum ve kuşatma manevrasını yöneterek Büyük Selçuklu Devleti'nin kuruluşunu sağlayan kesin zaferi kazandı.",
+      "Kurultay kararının ardından 'Melikü'l-Mülûk' unvanıyla Horasan yönetimini üstlendi, oğlu Sultan Alparslan'ı büyük bir komutan olarak yetiştirdi ve 1060 yılında Serahs'ta hayatını kaybetti."
+    ],
+    dusunceleri: [
+      "Çağrı Bey, plansız akınlar yerine stratejik keşif ve uzun vadeli yurt edinme siyasetini savunmuş; Anadolu'nun fethini yarım asır öncesinden hedefleyen vizyonuyla Malazgirt Zaferi'nin zeminini hazırlamıştır.",
+      "Kardeşi Tuğrul Bey ile arasındaki sarsılmaz dayanışma ve yetki paylaşımı, Türk devlet geleneğindeki kardeşlik ve istişare ahlakının en parlak örneğini oluşturur.",
+      "Oğlu Alparslan'a henüz genç yaşta ordu komutanlığı ve eyalet idaresi sorumluluğu vererek devleti yönetecek kadroların sahada yetişmesini sağlamıştır."
+    ],
+    eserleri: [
+      {
+        tur: "Stratejik Keşif • 1015–1021",
+        baslik: "İlk Selçuklu Anadolu Keşif Seferi",
+        aciklama: "Türkmen kitlelerinin Anadolu'ya yönlendirilmesini başlatan ve Bizans doğu sınırının askerî coğrafyasını çözen tarihî sefer."
+      },
+      {
+        tur: "Askerî Komutanlık • 1040",
+        baslik: "Dandanakan Meydan Muharebesi Harekât Planı",
+        aciklama: "Çöl şartlarında ikmal hatlarını kesme, vur-kaç yıpratma ve meydan muharebesi taktiklerini birleştiren Selçuklu zafer doktrini."
+      }
+    ],
+    sozleri: [
+      "Batıda öyle bereketli ve yaylakları bol bir yurt gördüm ki, Türkmen boyları orada ebediyen yurt tutabilir.",
+      "Biz iki kardeş bir elin iki parmağı gibiyiz; aramıza fitne girmedikçe hiçbir güç bizi yenemez.",
+      "Kılıçla açılan kapıyı adalet ve imar ile sağlamlaştırmayanlar o yurtta tutunamaz.",
+      "Komutan, seferden önce yolları ve suyu hesaplayan kişidir."
+    ],
+    kaynakca: [
+      "Faruk Sümer, 'Çağrı Bey', TDV İslâm Ansiklopedisi, Cilt 8.",
+      "Osman Turan, Selçuklular Tarihi ve Türk-İslâm Medeniyeti, Ötüken Neşriyat, İstanbul.",
+      "Mehmet Altay Köymen, Büyük Selçuklu İmparatorluğu Tarihi I: Kuruluş Devri, TTK Yayınları, Ankara.",
+      "İbrahim Kafesoğlu, Selçuklu Tarihi, Millî Eğitim Basımevi, İstanbul."
+    ]
+  },
+
+  {
+    ad: "Fârâbî",
+    donem: "TÜRK-İSLAM MEDENİYETİ",
+    unvan: "MUALLİM-İ SÂNÎ & FİLOZOF",
+    kategoriler: ["Bilgeler"],
+    altBaslik: "İslam felsefesini sistemleştiren, mantık ve siyaset felsefesinde 'İkinci Öğretmen' unvanlı büyük bilgin",
+    gorsel: "farabi.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%232B5968' d='M245 70 C295 70 325 115 315 170 L335 390 L195 390 L215 170 C205 115 220 70 245 70 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "farabi-sahne.jpg",
+    sahneAciklama: "Erdemli Şehir (El-Medînetü'l-Fâzıla) düşüncesi ve ilimlerin tasnifi",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E5ECEE'/><circle cx='360' cy='125' r='58' fill='none' stroke='%232B5968' stroke-width='2.5'/></svg>",
+    tema: {
+      arkaPlan: "#F1F5F6",
+      solPanel: "#E4ECEE",
+      kartRengi: "#FFFFFF",
+      vurguRengi: "#2B5968",
+      vurguAcik: "rgba(43, 89, 104, 0.11)",
+      baslikFontu: "'Cormorant Garamond', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Erdemli şehir, sakinlerinin gerçek mutluluğa ulaşmak için birbirine yardımlaştığı topluluktur.",
+    biyografi: [
+      "872 yılı civarında Türkistan'ın Seyhun kıyısındaki Otrar (Fârâb) şehrinde dünyaya gelen Ebû Nasr Muhammed bin Muhammed el-Fârâbî, ilk tahsilini memleketinde gördükten sonra ilim yolculuğuna çıkarak Buhara, Semerkant, Merv ve Bağdat'ta mantık, felsefe, matematik, astronomi ve musiki eğitimi aldı.",
+      "Antik Yunan felsefesinin (özellikle Platon ve Aristoteles'in) eserlerini derinlemesine inceleyip şerh ederek mantık ve metafizik alanında kurucu bir sistem geliştirdiği için bilim tarihinde Aristoteles'ten sonra 'Muallim-i Sânî' (İkinci Öğretmen) unvanıyla anıldı.",
+      "İlimleri sistematik biçimde sınıflandırdığı 'İhsâü'l-Ulûm' ve ideal devlet-toplum düzenini kurguladığı 'El-Medînetü'l-Fâzıla' gibi eserleriyle İbn-i Sînâ, İbn Rüşd ve Orta Çağ Avrupa düşüncesini derinden etkiledi.",
+      "Ömrünün son yıllarını Halep ve Şam'da sade bir bilge yaşamıyla geçiren Fârâbî, 950 yılında Şam'da vefat etti."
+    ],
+    dusunceleri: [
+      "Fârâbî'ye göre insan tek başına tüm ihtiyaçlarını karşılayıp yetkinleşemez; bu nedenle toplumsal yardımlaşma ve 'Erdemli Şehir' (El-Medînetü'l-Fâzıla) düzeni aklın ve ahlakın zorunlu bir sonucudur.",
+      "Akıl ile vahiy, felsefe ile din arasında çelişki bulunmadığını; her ikisinin de hakikate farklı yöntemlerle ulaştığını savunarak İslam medeniyetinde rasyonel düşüncenin meşruiyetini temellendirmiştir.",
+      "Ses fiziği, aralık oranları ve makam kuramını matematiksel temellere oturtarak musikinin hem estetik hem de ruh sağlığı üzerindeki etkilerini bilimsel olarak açıklamıştır."
+    ],
+    eserleri: [
+      {
+        tur: "Siyaset Felsefesi • 10. Yüzyıl",
+        baslik: "El-Medînetü'l-Fâzıla (Erdemli Şehir)",
+        aciklama: "İdeal devletin kuruluşunu, bilge yöneticinin niteliklerini ve toplumsal mutluluğun felsefi temellerini açıklayan klasik siyaset eseri."
+      },
+      {
+        tur: "Bilim Felsefesi & Metodoloji",
+        baslik: "İhsâü'l-Ulûm (İlimlerin Sayımı)",
+        aciklama: "Dil, mantık, matematik, fizik, metafizik, siyaset ve hukuk bilimlerini konu ve yöntemlerine göre sınıflandıran ansiklopedik eser."
+      },
+      {
+        tur: "Akustik & Müzik Teorisi",
+        baslik: "Kitâbü'l-Mûsîka'l-Kebîr",
+        aciklama: "Sesin oluşumu, matematiksel oranlar, çalgı yapısı ve makam teorisini inceleyen, müzikoloji tarihinin en kapsamlı eserlerinden biri."
+      }
+    ],
+    sozleri: [
+      "Erdemli şehir, sakinlerinin gerçek mutluluğa ulaşmak için birbirine yardımlaştığı topluluktur.",
+      "Önce doğru düşünmeyi öğrenmek gerekir; mantık, aklı hatadan koruyan ölçüdür.",
+      "İlimlerin en yücesi, insana varlığın hakikatini ve kendi vazifesini öğreten hikmettir.",
+      "Bir toplumda yöneticiler bilgelikten uzaklaşırsa, o şehir cahil ve zalim bir topluluğa dönüşür."
+    ],
+    kaynakca: [
+      "Fârâbî, El-Medînetü'l-Fâzıla (Çev. Ahmet Arslan), Türkiye İş Bankası Kültür Yayınları, İstanbul.",
+      "Mahmut Kaya, 'Fârâbî', TDV İslâm Ansiklopedisi, Cilt 12.",
+      "Aydın Sayılı, Fârâbî ve Tefekkür Tarihindeki Yeri, Türk Tarih Kurumu Yayınları, Ankara.",
+      "Mübahat Türker-Küyel, Fârâbî'nin Bazı Mantık Eserleri, Atatürk Kültür Merkezi Yayınları, Ankara."
+    ]
+  },
+
+  {
+    ad: "İbn-i Sînâ",
+    donem: "TÜRK-İSLAM MEDENİYETİ",
+    unvan: "EŞ-ŞEYHÜ'R-REÎS & HEKİM-FİLOZOF",
+    kategoriler: ["Bilgeler"],
+    altBaslik: "El-Kânûn fi't-Tıb eseri Avrupa üniversitelerinde altı asır okutulan büyük tıp bilgini ve filozof",
+    gorsel: "ibni-sina.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%23236154' d='M245 70 C295 70 325 115 315 170 L335 390 L195 390 L215 170 C205 115 220 70 245 70 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "ibni-sina-sahne.jpg",
+    sahneAciklama: "Buhara saray kütüphanesinde ilim tahsili ve El-Kânûn fi't-Tıb külliyatı",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E4ECEA'/><rect x='255' y='60' width='210' height='140' rx='8' fill='%23FAFDFC' stroke='%23236154' stroke-width='2.5'/></svg>",
+    tema: {
+      arkaPlan: "#F0F5F4",
+      solPanel: "#E3ECEA",
+      kartRengi: "#FFFFFF",
+      vurguRengi: "#236154",
+      vurguAcik: "rgba(35, 97, 84, 0.11)",
+      baslikFontu: "'Cormorant Garamond', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "İlim ve sanat itibar görmediği yerden göç eder.",
+    biyografi: [
+      "980 yılında Buhara yakınlarındaki Efşene köyünde dünyaya gelen Ebû Ali el-Hüseyin bin Abdullah bin Sînâ, olağanüstü hafızası ve zekâsıyla henüz on altı yaşında tıp, mantık, matematik ve metafizik ilimlerinde döneminin üstatlarını geride bıraktı.",
+      "Sâmânî hükümdarı Nûh bin Mansûr'u ağır bir hastalıktan iyileştirmesi üzerine Buhara sarayının eşsiz kütüphanesine girme izni kazandı ve on sekiz yaşına gelmeden devrin tüm yazılı ilim birikimini özümsedi.",
+      "Harezm, Cürcan, Rey, Hemedan ve İsfahan'da hem hekimlik ve başvezirlik görevleri yürüttü hem de tıp ve felsefe tarihinin en hacimli ansiklopedik eserlerini kaleme aldı; İslam dünyasında 'Eş-Şeyhü'r-Reîs', Batı'da ise 'Avicenna' adıyla tıp ve felsefenin en büyük otoritesi kabul edildi.",
+      "İki yüzü aşkın eser kaleme alan İbn-i Sînâ, 1037 yılında Hemedan'da vefat etti."
+    ],
+    dusunceleri: [
+      "İbn-i Sînâ, tıbbı yalnızca hastalıkları tedavi eden bir pratik değil, koruyucu hekimlik, beslenme düzeni, temiz su kullanımı ve ruh-beden dengesine dayanan bütüncül bir bilim olarak ele almıştır.",
+      "İlaçların etkilerinin rastgele varsayımlarla değil, kontrollü deney ve gözlem kurallarıyla test edilmesi gerektiğini ortaya koyarak modern klinik farmakolojinin yedi temel kuralını belirlemiştir.",
+      "Felsefede 'Zorunlu Varlık' (Vâcibü'l-Vücûd) ve 'Mümkün Varlık' ayrımıyla metafizik düşüncede çığır açmış; 'Uçan Adam' düşünce deneyiyle insan nefsinin ve öz bilincinin beden algısından bağımsız gerçekliğini ispatlamıştır."
+    ],
+    eserleri: [
+      {
+        tur: "Tıp Ansiklopedisi • 1012–1024",
+        baslik: "El-Kânûn fi't-Tıb (Tıbbın Kanunu)",
+        aciklama: "Beş ciltten oluşan; anatomi, hastalık teşhisi, yedi yüz altmışı aşkın ilaç tarifi ve cerrahi yöntemleri içeren, 17. yüzyıla kadar Avrupa tıp fakültelerinde temel ders kitabı okutulan başyapıt."
+      },
+      {
+        tur: "Felsefe & Doğa Bilimleri Külliyatı",
+        baslik: "Kitâbü'ş-Şifâ",
+        aciklama: "Mantık, fizik, jeoloji, meteoroloji, psikoloji, matematik ve metafizik alanlarını kapsayan on sekiz ciltlik dev bilim ve felsefe ansiklopedisi."
+      }
+    ],
+    sozleri: [
+      "İlim ve sanat itibar görmediği yerden göç eder.",
+      "Hiçbir hastalık yoktur ki çaresi bulunmasın; yeter ki insan bilgisizliğe teslim olmasın.",
+      "Tıp, sağlığı koruma ve kaybedildiğinde yeniden kazandırma sanatıdır.",
+      "İnsan nefsi, beden olmadan da kendi varlığının bilincine varabilen cevherdir."
+    ],
+    kaynakca: [
+      "İbn Sînâ, El-Kânûn fi't-Tıb (Çev. Esin Kâhya), Atatürk Kültür Merkezi Yayınları, Ankara.",
+      "Ömer Mahir Alper, 'İbn Sînâ', TDV İslâm Ansiklopedisi, Cilt 20.",
+      "Fuat Sezgin, İslâm'da Bilim ve Teknik, İstanbul Büyükşehir Belediyesi Kültür A.Ş. Yayınları.",
+      "Dimitri Gutas, Avicenna and the Aristotelian Tradition, Brill Publishing."
+    ]
+  },
+
+  {
+    ad: "Bîrûnî",
+    donem: "GAZNELİ & HÂREZM DÖNEMİ",
+    unvan: "EVRENSEL BİLGİN & ASTRONOM",
+    kategoriler: ["Bilgeler"],
+    altBaslik: "Dünya'nın yarıçapını trigonometriyle hesaplayan ve 11. yüzyıla adını veren evrensel deha",
+    gorsel: "biruni.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%231F5478' d='M245 70 C295 70 325 115 315 170 L335 390 L195 390 L215 170 C205 115 220 70 245 70 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "biruni-sahne.jpg",
+    sahneAciklama: "Nandana Kalesi'nde Dünya'nın yarıçapı ölçümü ve Bîrûnî usturlabı",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E3EBF0'/><circle cx='360' cy='130' r='66' fill='none' stroke='%231F5478' stroke-width='2.5'/></svg>",
+    tema: {
+      arkaPlan: "#EFF3F6",
+      solPanel: "#E2E9EF",
+      kartRengi: "#FFFFFF",
+      vurguRengi: "#1F5478",
+      vurguAcik: "rgba(31, 84, 120, 0.11)",
+      baslikFontu: "'Cormorant Garamond', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "İnsanı araştırmaya ve hakikati aramaya sevk eden şey, önyargılardan arınmış akıldır.",
+    biyografi: [
+      "4 Eylül 973 tarihinde Hârezm'in Kâs şehrinde dünyaya gelen Ebû Reyhân Muhammed bin Ahmed el-Bîrûnî, henüz on yedi yaşında güneş gözlemleri yaparak bulundukları şehrin enlemini hesapladı; Hârezmşahların ilim meclislerinde yetiştikten sonra 1017 yılında Gazneli Sultan Mahmud ile birlikte Gazne'ye gitti.",
+      "Gazneli Mahmud ve oğlu Sultan Mesud dönemlerinde astronomi, matematik, jeodezi, mineraloji, eczacılık ve karşılaştırmalı kültür tarihi alanlarında eşsiz araştırmalar yürüttü; bilim tarihçisi George Sarton tarafından 11. yüzyıl 'Bîrûnî Asrı' olarak adlandırıldı.",
+      "Hindistan seferleri sırasında Sanskritçe öğrenerek Hint astronomisi, matematiği ve felsefesini inceledi; Nandana Kalesi yakınlarında bir dağın yüksekliğini ve ufuk alçalma açısını ölçerek Dünya'nın yarıçapını bugünkü modern değere yüzde 99'un üzerinde bir isabetle hesapladı.",
+      "Ömrünün son nefesine kadar bilimsel merakını yitirmeyen Bîrûnî, 1048 yılı civarında Gazne'de vefat etti."
+    ],
+    dusunceleri: [
+      "Bîrûnî, bilimsel tarafsızlığın ve karşılaştırmalı kültür araştırmalarının öncüsüdür. Başka toplumların inanç ve bilim geleneklerini incelerken küçümseyici önyargıları reddetmiş; bir kültürü anlamanın yolunun onun kendi dilini ve özgün metinlerini doğrudan okumaktan geçtiğini savunmuştur.",
+      "Deney ve gözlemi bilginin tek hakemi kabul etmiş; piknometre benzeri hassas ölçüm aletleri geliştirerek yirmiyi aşkın metal ve değerli taşın özgül ağırlıklarını modern değerlere olağanüstü yakınlıkta tespit etmiştir.",
+      "İbn-i Sînâ ile yaptığı meşhur bilimsel mektuplaşmalarda Aristoteles fiziğinin boşluk, ışık ve gök cisimleri hakkındaki dogmalarını sorgulayarak eleştirel bilim zihniyetini temsil etmiştir."
+    ],
+    eserleri: [
+      {
+        tur: "Astronomi & Jeodezi • 1030",
+        baslik: "El-Kânûnü'l-Mes'ûdî",
+        aciklama: "Sultan Mesud'a ithaf edilen; astronomi, trigonometri, enlem-boylam tayini ve Dünya'nın yarıçapı ölçüm yöntemlerini içeren on bir bölümlük başyapıt."
+      },
+      {
+        tur: "Karşılaştırmalı Kültür & Bilim Tarihi • 1030",
+        baslik: "Tahkîku Mâ li'l-Hind",
+        aciklama: "Hint medeniyetinin din, felsefe, astronomi, matematik ve toplumsal yapısını nesnel gözlemle inceleyen ilk bilimsel indoloji eseri."
+      },
+      {
+        tur: "Kronoloji & Eczacılık • 1000 & 1048",
+        baslik: "El-Âsârü'l-Bâkiye ve Kitâbü's-Saydele",
+        aciklama: "Farklı milletlerin takvim ve kronoloji sistemlerini karşılaştıran El-Âsârü'l-Bâkiye ile bitkisel ve madensel ilaçları tanıtan Kitâbü's-Saydele."
+      }
+    ],
+    sozleri: [
+      "İnsanı araştırmaya ve hakikati aramaya sevk eden şey, önyargılardan arınmış akıldır.",
+      "Gözlem ve deneyle doğrulanmayan hiçbir söz, eski üstatlardan gelse dahi mutlak gerçek sayılmaz.",
+      "Bir toplumu tanımak isteyen, onun dilini öğrenmeli ve eserlerini kendi kaynağından okumalıdır.",
+      "Bilmediği bir meseleyi öğrenerek ölmek, bilmeden yaşamaktan daha hayırlıdır."
+    ],
+    kaynakca: [
+      "Aydın Sayılı (Ed.), Beyruni'ye Armağan, Türk Tarih Kurumu Yayınları, Ankara.",
+      "Günay Tümer, 'Bîrûnî', TDV İslâm Ansiklopedisi, Cilt 6.",
+      "Fuat Sezgin, İslâm'da Bilim ve Teknik, İstanbul Büyükşehir Belediyesi Kültür A.Ş. Yayınları.",
+      "Bîrûnî, Maziden Kalanlar (El-Âsârü'l-Bâkiye) (Çev. Ahsen Batur), Selenge Yayınları, İstanbul."
+    ]
+  },
+
+  {
+    ad: "Hârizmî",
+    donem: "TÜRK-İSLAM MEDENİYETİ",
+    unvan: "CEBİR VE ALGORİTMANIN KURUCUSU",
+    kategoriler: ["Bilgeler"],
+    altBaslik: "Cebir bilimini kuran, sıfır rakamını sistemleştiren ve 'algoritma' kavramına adını veren matematikçi",
+    gorsel: "harizmi.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%232B527A' d='M245 70 C295 70 325 115 315 170 L335 390 L195 390 L215 170 C205 115 220 70 245 70 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "harizmi-sahne.jpg",
+    sahneAciklama: "Bağdat Beytülhikme akademisi ve cebir denklemlerinin geometrik çözümü",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E4ECF2'/><rect x='275' y='65' width='170' height='130' fill='none' stroke='%232B527A' stroke-width='2.5'/></svg>",
+    tema: {
+      arkaPlan: "#EFF3F7",
+      solPanel: "#E3EAF0",
+      kartRengi: "#FFFFFF",
+      vurguRengi: "#2B527A",
+      vurguAcik: "rgba(43, 82, 122, 0.11)",
+      baslikFontu: "'Cormorant Garamond', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "İnsanların günlük hesaplarında, miras paylaşımında ve ticarette ihtiyaç duyduğu en açık ve en faydalı yöntemleri ortaya koydum.",
+    biyografi: [
+      "780 yılı civarında Türkistan'ın Hârezm bölgesinde dünyaya gelen Ebû Ca'fer Muhammed bin Mûsâ el-Hârizmî, genç yaşta Bağdat'a giderek Abbasi Halifesi Me'mûn döneminde kurulan dev bilim akademisi Beytülhikme'nin (Bilgelik Evi) başına getirildi.",
+      "Matematik, astronomi ve coğrafya alanlarında yürüttüğü çalışmalarla yalnızca İslam bilim dünyasını değil, eserlerinin 12. yüzyılda Latinceye çevrilmesiyle Avrupa Rönesansı'nı ve modern bilişim çağını temelden şekillendirdi.",
+      "Birinci ve ikinci dereceden denklemlerin sistematik çözüm yöntemlerini ortaya koyduğu eseriyle 'cebir' (algebra) bilimini müstakil bir disiplin olarak kurdu; onluk basamak sistemini ve sıfır (0) rakamını tanıtan kitabının Latince çevirisindeki 'Algoritmi' adıyla bugünkü 'algoritma' kavramına adını verdi.",
+      "Yetmişe yakın bilim insanıyla birlikte dönemin en doğru dünya haritasını ve coğrafya eserini hazırlayan Hârizmî, 850 yılı civarında Bağdat'ta vefat etti."
+    ],
+    dusunceleri: [
+      "Hârizmî, matematiği yalnızca soyut sayı oyunları olarak değil; miras hukuku, arazi ölçümü, ticaret, mühendislik ve su kanalları inşası gibi toplumsal hayatın somut problemlerini çözen evrensel bir akıl dili olarak kurgulamıştır.",
+      "Cebirsel denklem çözümlerini geometrik alan ispatlarıyla birleştirerek hem aritmetik hem de geometrik doğruluğu aynı sistem içinde buluşturmuştur.",
+      "Onluk basamak sistemini ve 'sıfır' sembolünü yaygınlaştırarak karmaşık hesaplamaları herkesin öğrenebileceği pratik işlem adımlarına (algoritmalara) dönüştürmüştür."
+    ],
+    eserleri: [
+      {
+        tur: "Matematik & Cebir • MS 820",
+        baslik: "El-Kitâbü'l-Muhtasar fî Hisâbi'l-Cebr ve'l-Mukâbele",
+        aciklama: "Cebir biliminin kurucu metni kabul edilen; denklemlerin sadeleştirilmesi ve çözüm yöntemlerini ortaya koyan, Batı dillerine 'Algebra' terimini kazandıran başyapıt."
+      },
+      {
+        tur: "Aritmetik & Sayı Sistemleri • MS 825",
+        baslik: "Kitâbü'l-Hisâbi'l-Hindî",
+        aciklama: "Onluk basamak değerini, sıfır (0) rakamını ve dört işlem kurallarını sistemleştiren; Latince çevirisiyle modern 'algoritma' biliminin temelini atan eser."
+      },
+      {
+        tur: "Coğrafya & Astronomi • MS 833",
+        baslik: "Kitâbü Sûreti'l-Arz ve Zîcü's-Sindhind",
+        aciklama: "2402 şehir, nehir ve dağın enlem-boylam koordinatlarını veren coğrafya eseri ile astronomi ve trigonometri cetvelleri."
+      }
+    ],
+    sozleri: [
+      "İnsanların günlük hesaplarında, miras paylaşımında ve ticarette ihtiyaç duyduğu en açık ve en faydalı yöntemleri ortaya koydum.",
+      "Sayılar ve denklemler, karmaşık meseleleri en yalın ve kesin sonuca ulaştıran ölçüdür.",
+      "Doğru bir yöntemle adım adım ilerleyen akıl, en zor problemi dahi çözüme kavuşturur.",
+      "İlim, insanlığa fayda sağladığı ve hayatı kolaylaştırdığı ölçüde değer kazanır."
+    ],
+    kaynakca: [
+      "Melek Dosay Gökdoğan, 'Hârizmî, Muhammed b. Mûsâ', TDV İslâm Ansiklopedisi, Cilt 16.",
+      "Aydın Sayılı, Abdülhamid İbn Türk'ün Katışık Denklemlerde Mantıkî Zaruretler Adlı Yazısı ve Zamanın Cebri, TTK Yayınları, Ankara.",
+      "Fuat Sezgin, İslâm'da Bilim ve Teknik, İstanbul Büyükşehir Belediyesi Kültür A.Ş. Yayınları.",
+      "Roshdi Rashed, Al-Khwārizmī: The Beginnings of Algebra, Saqi Books."
+    ]
+  }
 ];
