@@ -1,0 +1,1351 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ulular Divanı | Türk Tarihinin İz Bırakan Şahsiyetleri</title>
+
+  <!-- Sekme İkonu (Favicon) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%238B1E24'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='34' fill='%23FAF6EE'>U</text></svg>">
+
+  <!-- Arama Motoru ve Sosyal Medya Önizleme (Open Graph) Etiketleri -->
+  <meta name="description" content="Türk tarihinin iz bırakan 49 şahsiyetinin biyografileri, düşünceleri, eserleri, sözleri ve akademik kaynakçaları.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ulular Divanı">
+  <meta property="og:title" content="Ulular Divanı | Türk Tarihinin İz Bırakan Şahsiyetleri">
+  <meta property="og:description" content="Mete Han'dan Mustafa Kemal Atatürk'e Türk tarihine yön veren 49 büyük şahsiyetin hayatı, fikirleri, eserleri ve kaynakçaları.">
+  <meta property="og:url" content="https://besdokuzrap-afk.github.io/ulular-divani/">
+  <meta property="og:image" content="https://besdokuzrap-afk.github.io/ulular-divani/fatih-sahne.jpg">
+
+  <!-- X (Twitter) Büyük Önizleme Kartı -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ulular Divanı | Türk Tarihinin İz Bırakan Şahsiyetleri">
+  <meta name="twitter:description" content="Mete Han'dan Mustafa Kemal Atatürk'e Türk tarihine yön veren 49 büyük şahsiyetin hayatı, fikirleri, eserleri ve kaynakçaları.">
+  <meta name="twitter:image" content="https://besdokuzrap-afk.github.io/ulular-divani/fatih-sahne.jpg">
+
+  <!-- Yazı Tipleri -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    :root {
+      --arka-plan: #FAF6EE;
+      --sol-panel: #EFE9DD;
+      --kart-rengi: #FFFFFF;
+      --vurgu-rengi: #8B1E24;
+      --vurgu-acik: rgba(139, 30, 36, 0.11);
+      --baslik-fontu: 'Cinzel', serif;
+      --govde-fontu: 'Lora', serif;
+      --metin-ana: #22201E;
+      --metin-ikincil: #5C564F;
+      --kenarlik: rgba(34, 32, 30, 0.11);
+      --yazi-olcegi: 1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: auto !important;
+      min-height: 100vh;
+      overflow-x: hidden;
+      overflow-y: auto !important;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--arka-plan);
+      color: var(--metin-ana);
+      font-family: var(--govde-fontu);
+      line-height: 1.75;
+      transition: background-color 0.4s ease, color 0.35s ease;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    /* Arşiv Kâğıdı Dokusu */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='kagitDokusu'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23kagitDokusu)' opacity='0.032'/%3E%3C/svg%3E");
+    }
+
+    /* Üst Okuma İlerleme Çubuğu */
+    .okuma-cubugu-kapsayici {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background-color: rgba(34, 32, 30, 0.08);
+      z-index: 60;
+    }
+
+    .okuma-cubugu {
+      height: 100%;
+      width: 0%;
+      background-color: var(--vurgu-rengi);
+      transition: width 0.12s ease-out, background-color 0.35s ease;
+    }
+
+    /* Üst Başlık Çubuğu */
+    .ust-baslik {
+      background-color: var(--kart-rengi);
+      border-bottom: 1px solid var(--kenarlik);
+      padding: 14px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.02);
+    }
+
+    .site-kimlik {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .site-logo {
+      font-family: 'Cinzel', serif;
+      font-size: 1.42rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--metin-ana);
+      text-decoration: none;
+    }
+
+    .site-alt-baslik {
+      font-size: 0.88rem;
+      color: var(--metin-ikincil);
+    }
+
+    .ust-araclar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .arac-btn {
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--kenarlik);
+      background-color: var(--arka-plan);
+      color: var(--metin-ana);
+      font-family: var(--govde-fontu);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .arac-btn:hover {
+      border-color: var(--vurgu-rengi);
+      color: var(--vurgu-rengi);
+    }
+
+    .arac-btn.aktif {
+      background-color: var(--vurgu-rengi);
+      color: #FFFFFF;
+      border-color: var(--vurgu-rengi);
+    }
+
+    .yazi-boyut-grubu {
+      display: inline-flex;
+      border: 1px solid var(--kenarlik);
+      border-radius: 999px;
+      overflow: hidden;
+      background-color: var(--arka-plan);
+    }
+
+    .yazi-boyut-grubu button {
+      border: none;
+      background: transparent;
+      padding: 7px 11px;
+      font-family: var(--govde-fontu);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--metin-ana);
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .yazi-boyut-grubu button:hover {
+      background-color: var(--vurgu-acik);
+      color: var(--vurgu-rengi);
+    }
+
+    .yazi-boyut-grubu button:first-child {
+      border-right: 1px solid var(--kenarlik);
+    }
+
+    .arama-kutusu {
+      position: relative;
+      width: 255px;
+    }
+
+    .arama-kutusu input {
+      width: 100%;
+      padding: 8px 36px 8px 15px;
+      border: 1px solid var(--kenarlik);
+      border-radius: 999px;
+      background-color: var(--arka-plan);
+      color: var(--metin-ana);
+      font-family: var(--govde-fontu);
+      font-size: 0.88rem;
+      outline: none;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .arama-kutusu input:focus {
+      border-color: var(--vurgu-rengi);
+      box-shadow: 0 0 0 3px var(--vurgu-acik);
+    }
+
+    .arama-ikon {
+      position: absolute;
+      right: 13px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--metin-ikincil);
+      font-size: 0.9rem;
+      pointer-events: none;
+    }
+
+    /* Ana Yerleşim */
+    .ana-kapsayici {
+      display: flex;
+      flex: 1;
+      height: auto !important;
+      overflow: visible !important;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Sol Panel */
+    .sol-panel {
+      width: 300px;
+      min-width: 300px;
+      background-color: var(--sol-panel);
+      border-right: 1px solid var(--kenarlik);
+      padding: 20px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      position: sticky;
+      top: 68px;
+      align-self: flex-start;
+      height: calc(100vh - 68px);
+      transition: background-color 0.35s ease;
+    }
+
+    body.odak-modu .sol-panel {
+      display: none !important;
+    }
+
+    .kategori-filtreleri {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .filtre-btn {
+      padding: 5px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--kenarlik);
+      background-color: var(--kart-rengi);
+      color: var(--metin-ana);
+      font-family: var(--govde-fontu);
+      font-size: 0.82rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filtre-btn:hover {
+      border-color: var(--vurgu-rengi);
+    }
+
+    .filtre-btn.aktif {
+      background-color: var(--vurgu-rengi);
+      color: #FFFFFF;
+      border-color: var(--vurgu-rengi);
+      font-weight: 600;
+    }
+
+    .liste-sayaci {
+      font-size: 0.76rem;
+      color: var(--metin-ikincil);
+      letter-spacing: 0.04em;
+      padding: 0 4px;
+    }
+
+    .sahsiyet-listesi {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+
+    .sahsiyet-ogesi {
+      padding: 10px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+    }
+
+    .sahsiyet-ogesi:hover {
+      background-color: rgba(255, 255, 255, 0.68);
+    }
+
+    .sahsiyet-ogesi.aktif {
+      background-color: var(--kart-rengi);
+      border-color: var(--vurgu-rengi);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    }
+
+    .sahsiyet-ogesi-ad {
+      font-family: var(--baslik-fontu);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--metin-ana);
+      display: block;
+    }
+
+    .sahsiyet-ogesi.aktif .sahsiyet-ogesi-ad {
+      color: var(--vurgu-rengi);
+    }
+
+    .sahsiyet-ogesi-donem {
+      font-size: 0.72rem;
+      letter-spacing: 0.05em;
+      color: var(--metin-ikincil);
+      display: block;
+      margin-top: 2px;
+    }
+
+    /* Sağ İçerik Alanı */
+    .icerik-alani {
+      flex: 1;
+      padding: 36px 52px 72px;
+      max-width: 1040px;
+      transition: max-width 0.3s ease, margin 0.3s ease;
+    }
+
+    body.odak-modu .icerik-alani {
+      margin: 0 auto;
+      max-width: 880px;
+    }
+
+    /* Geçiş Animasyonu */
+    @keyframes yumusakYukselis {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animasyon-giris {
+      animation: yumusakYukselis 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    /* Kahraman Bölümü ve Dönem Filigranı */
+    .kahraman-bolumu {
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 32px;
+      margin-bottom: 24px;
+      padding-bottom: 8px;
+    }
+
+    .donem-filigrani {
+      position: absolute;
+      right: 18px;
+      top: -8px;
+      width: 270px;
+      height: 270px;
+      color: var(--vurgu-rengi);
+      opacity: 0.07;
+      pointer-events: none;
+      z-index: 0;
+      transition: color 0.4s ease;
+    }
+
+    .kahraman-metin {
+      flex: 1;
+      position: relative;
+      z-index: 1;
+    }
+
+    .ust-etiketler {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+    .donem-etiketi {
+      background-color: var(--vurgu-acik);
+      color: var(--vurgu-rengi);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .unvan-etiketi {
+      font-size: 0.78rem;
+      letter-spacing: 0.07em;
+      color: var(--metin-ikincil);
+      font-weight: 600;
+    }
+
+    .kisi-baslik {
+      font-family: var(--baslik-fontu);
+      font-size: 2.55rem;
+      line-height: 1.18;
+      color: var(--metin-ana);
+      margin-bottom: 10px;
+    }
+
+    .kisi-alt-baslik {
+      font-size: 1.08rem;
+      color: var(--metin-ikincil);
+      font-style: italic;
+      margin-bottom: 18px;
+    }
+
+    .ana-soz-kutusu {
+      border-left: 3px solid var(--vurgu-rengi);
+      padding: 9px 16px;
+      background-color: var(--vurgu-acik);
+      border-radius: 0 8px 8px 0;
+      font-style: italic;
+      font-size: 1.02rem;
+      color: var(--metin-ana);
+    }
+
+    .portre-cerceve {
+      width: 245px;
+      min-width: 245px;
+      height: 280px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .portre-cerceve img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.14));
+    }
+
+    /* Sekme Çubuğu */
+    .sekme-cubugu {
+      display: flex;
+      gap: 28px;
+      border-bottom: 1px solid var(--kenarlik);
+      margin-bottom: 26px;
+      overflow-x: auto;
+    }
+
+    .sekme-btn {
+      background: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      padding: 10px 2px;
+      font-family: var(--baslik-fontu);
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--metin-ikincil);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .sekme-btn:hover {
+      color: var(--metin-ana);
+    }
+
+    .sekme-btn.aktif {
+      color: var(--metin-ana);
+      font-weight: 700;
+      border-bottom-color: var(--vurgu-rengi);
+    }
+
+    /* Sekme İçerikleri */
+    .sekme-icerik p {
+      font-size: calc(1.06rem * var(--yazi-olcegi));
+      margin-bottom: 16px;
+      text-align: justify;
+    }
+
+    .sahne-karti {
+      margin-top: 24px;
+      background-color: var(--kart-rengi);
+      border: 1px solid var(--kenarlik);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+    }
+
+    .sahne-karti img {
+      width: 100%;
+      max-height: 295px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .sahne-aciklama {
+      padding: 11px 16px;
+      font-size: 0.88rem;
+      color: var(--metin-ikincil);
+      font-style: italic;
+      border-top: 1px solid var(--kenarlik);
+    }
+
+    .eser-karti, .soz-karti {
+      background-color: var(--kart-rengi);
+      border: 1px solid var(--kenarlik);
+      border-left: 4px solid var(--vurgu-rengi);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    }
+
+    .eser-tur {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--vurgu-rengi);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .eser-baslik {
+      font-family: var(--baslik-fontu);
+      font-size: calc(1.2rem * var(--yazi-olcegi));
+      margin-bottom: 6px;
+    }
+
+    .soz-karti {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      font-style: italic;
+      font-size: calc(1.06rem * var(--yazi-olcegi));
+    }
+
+    .soz-metin {
+      flex: 1;
+    }
+
+    .kopyala-btn {
+      font-style: normal;
+      padding: 5px 11px;
+      border-radius: 6px;
+      border: 1px solid var(--kenarlik);
+      background-color: var(--arka-plan);
+      color: var(--metin-ikincil);
+      font-family: var(--govde-fontu);
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .kopyala-btn:hover {
+      border-color: var(--vurgu-rengi);
+      color: var(--vurgu-rengi);
+      background-color: var(--vurgu-acik);
+    }
+
+    /* Kaynakça Kutusu */
+    .kaynakca-bolumu {
+      margin-top: 36px;
+      background-color: var(--kart-rengi);
+      border: 1px solid var(--kenarlik);
+      border-radius: 12px;
+      padding: 20px 24px;
+    }
+
+    .kaynakca-ust {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .kaynakca-baslik {
+      font-family: var(--baslik-fontu);
+      font-size: 1.05rem;
+      color: var(--vurgu-rengi);
+      letter-spacing: 0.04em;
+    }
+
+    .kaynakca-listesi {
+      padding-left: 20px;
+      font-size: 0.92rem;
+      color: var(--metin-ikincil);
+    }
+
+    .kaynakca-listesi li {
+      margin-bottom: 6px;
+    }
+
+    /* Aynı Dönemden İsimler */
+    .ayni-donem-bolumu {
+      margin-top: 24px;
+      background-color: var(--kart-rengi);
+      border: 1px solid var(--kenarlik);
+      border-radius: 12px;
+      padding: 18px 22px;
+    }
+
+    .ayni-donem-baslik {
+      font-family: var(--baslik-fontu);
+      font-size: 0.98rem;
+      color: var(--metin-ana);
+      margin-bottom: 12px;
+      letter-spacing: 0.04em;
+    }
+
+    .ayni-donem-rozetler {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .donem-rozet-btn {
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--kenarlik);
+      background-color: var(--arka-plan);
+      color: var(--metin-ana);
+      font-family: var(--govde-fontu);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .donem-rozet-btn:hover {
+      background-color: var(--vurgu-acik);
+      border-color: var(--vurgu-rengi);
+      color: var(--vurgu-rengi);
+      transform: translateY(-1px);
+    }
+
+    /* Önceki / Sonraki Şahsiyet Gezinme Çubuğu */
+    .gezinme-cubugu {
+      margin-top: 26px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .gezinme-kart {
+      background-color: var(--kart-rengi);
+      border: 1px solid var(--kenarlik);
+      border-radius: 12px;
+      padding: 14px 18px;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .gezinme-kart.sonraki {
+      text-align: right;
+    }
+
+    .gezinme-kart:hover {
+      border-color: var(--vurgu-rengi);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+      transform: translateY(-1px);
+    }
+
+    .gezinme-yon {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--vurgu-rengi);
+    }
+
+    .gezinme-ad {
+      font-family: var(--baslik-fontu);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--metin-ana);
+    }
+
+    .gezinme-donem {
+      font-size: 0.75rem;
+      color: var(--metin-ikincil);
+    }
+
+    /* Kopyalama Bildirimi (Toast) */
+    .bildirim-kutusu {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background-color: var(--vurgu-rengi);
+      color: #FFFFFF;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      z-index: 80;
+    }
+
+    .bildirim-kutusu.gorunur {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .bos-uyari {
+      padding: 16px;
+      color: var(--metin-ikincil);
+      font-size: 0.92rem;
+      text-align: center;
+    }
+
+    /* Mobil Uyum */
+    @media (max-width: 860px) {
+      .ust-baslik {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 14px 18px;
+      }
+
+      .ust-araclar {
+        justify-content: space-between;
+      }
+
+      .arama-kutusu {
+        width: 100%;
+      }
+
+      .ana-kapsayici {
+        flex-direction: column;
+      }
+
+      .sol-panel {
+        width: 100%;
+        min-width: 100%;
+        position: static;
+        height: auto;
+        border-right: none;
+        border-bottom: 1px solid var(--kenarlik);
+        padding: 14px 16px;
+      }
+
+      .sahsiyet-listesi {
+        flex-direction: row;
+        max-height: none;
+        overflow-x: auto;
+        padding-bottom: 6px;
+      }
+
+      .sahsiyet-ogesi {
+        min-width: 175px;
+        background-color: rgba(255, 255, 255, 0.55);
+      }
+
+      .icerik-alani {
+        padding: 24px 18px 56px;
+      }
+
+      .kahraman-bolumu {
+        flex-direction: column-reverse;
+        align-items: center;
+        text-align: center;
+      }
+
+      .donem-filigrani {
+        right: 50%;
+        transform: translateX(50%);
+        width: 220px;
+        height: 220px;
+      }
+
+      .ust-etiketler {
+        justify-content: center;
+      }
+
+      .kisi-baslik {
+        font-size: 1.95rem;
+      }
+
+      .portre-cerceve {
+        width: 190px;
+        min-width: 190px;
+        height: 220px;
+      }
+
+      .gezinme-cubugu {
+        grid-template-columns: 1fr;
+      }
+
+      .gezinme-kart.sonraki {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Okuma İlerleme Çubuğu -->
+  <div class="okuma-cubugu-kapsayici">
+    <div class="okuma-cubugu" id="okumaCubugu"></div>
+  </div>
+
+  <header class="ust-baslik">
+    <div class="site-kimlik">
+      <a href="#" class="site-logo" id="siteLogo">ULULAR DİVANI</a>
+      <span class="site-alt-baslik">Türk Tarihinin İz Bırakan Şahsiyetleri</span>
+    </div>
+
+    <div class="ust-araclar">
+      <button type="button" class="arac-btn" id="rastgeleBtn" title="Rastgele bir şahsiyet aç">&#127922; Rastgele Keşfet</button>
+
+      <div class="yazi-boyut-grubu" title="Okuma yazı boyutunu ayarla">
+        <button type="button" id="yaziKucultBtn">A-</button>
+        <button type="button" id="yaziBuyutBtn">A+</button>
+      </div>
+
+      <button type="button" class="arac-btn" id="odakModuBtn" title="Sol menüyü gizleyip okumaya odaklan">&#128214; Odak Modu</button>
+
+      <div class="arama-kutusu">
+        <input type="text" id="aramaGirdisi" placeholder="İsim, eser veya dönem ara..." autocomplete="off">
+        <span class="arama-ikon">&#128269;</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="ana-kapsayici">
+    <aside class="sol-panel">
+      <div class="kategori-filtreleri" id="kategoriFiltreleri">
+        <button class="filtre-btn aktif" data-kategori="Tümü">Tümü</button>
+        <button class="filtre-btn" data-kategori="Bilgeler">Bilgeler</button>
+        <button class="filtre-btn" data-kategori="Komutanlar">Komutanlar</button>
+        <button class="filtre-btn" data-kategori="Devlet Adamları">Devlet Adamları</button>
+      </div>
+      <div class="liste-sayaci" id="listeSayaci"></div>
+      <ul class="sahsiyet-listesi" id="sahsiyetListesi"></ul>
+    </aside>
+
+    <main class="icerik-alani" id="icerikAlani">
+      <section class="kahraman-bolumu" id="kahramanBolumu">
+        <div class="donem-filigrani" id="donemFiligrani" aria-hidden="true"></div>
+
+        <div class="kahraman-metin">
+          <div class="ust-etiketler">
+            <span class="donem-etiketi" id="kisiDonem"></span>
+            <span class="unvan-etiketi" id="kisiUnvan"></span>
+          </div>
+          <h1 class="kisi-baslik" id="kisiAd"></h1>
+          <p class="kisi-alt-baslik" id="kisiAltBaslik"></p>
+          <blockquote class="ana-soz-kutusu" id="kisiAnaSoz"></blockquote>
+        </div>
+
+        <div class="portre-cerceve">
+          <img id="kisiPortre" src="" alt="">
+        </div>
+      </section>
+
+      <nav class="sekme-cubugu" id="sekmeCubugu">
+        <button class="sekme-btn aktif" data-sekme="biyografi">Biyografi</button>
+        <button class="sekme-btn" data-sekme="dusunceleri">Düşünceleri</button>
+        <button class="sekme-btn" data-sekme="eserleri">Eserleri</button>
+        <button class="sekme-btn" data-sekme="sozleri">Sözleri</button>
+      </nav>
+
+      <section class="sekme-icerik" id="sekmeIcerik"></section>
+
+      <section class="kaynakca-bolumu" id="kaynakcaBolumu">
+        <div class="kaynakca-ust">
+          <h2 class="kaynakca-baslik">Kaynakça ve İleri Okuma</h2>
+          <button type="button" class="kopyala-btn" id="kaynakcaKopyalaBtn">Kaynakçayı Kopyala</button>
+        </div>
+        <ul class="kaynakca-listesi" id="kaynakcaListesi"></ul>
+      </section>
+
+      <section class="ayni-donem-bolumu" id="ayniDonemBolumu" style="display:none;">
+        <h2 class="ayni-donem-baslik" id="ayniDonemBaslik">Aynı Dönemden Şahsiyetler</h2>
+        <div class="ayni-donem-rozetler" id="ayniDonemRozetler"></div>
+      </section>
+
+      <nav class="gezinme-cubugu" id="gezinmeCubugu" aria-label="Şahsiyetler arası geçiş">
+        <button type="button" class="gezinme-kart onceki" id="oncekiKisiBtn">
+          <span class="gezinme-yon">&larr; Önceki Şahsiyet</span>
+          <span class="gezinme-ad" id="oncekiKisiAd"></span>
+          <span class="gezinme-donem" id="oncekiKisiDonem"></span>
+        </button>
+        <button type="button" class="gezinme-kart sonraki" id="sonrakiKisiBtn">
+          <span class="gezinme-yon">Sonraki Şahsiyet &rarr;</span>
+          <span class="gezinme-ad" id="sonrakiKisiAd"></span>
+          <span class="gezinme-donem" id="sonrakiKisiDonem"></span>
+        </button>
+      </nav>
+    </main>
+  </div>
+
+  <!-- Kopyalama Bildirimi -->
+  <div class="bildirim-kutusu" id="bildirimKutusu">Panoya kopyalandı</div>
+
+  <script src="veriler.js"></script>
+  <script>
+    let aktifKategori = "Tümü";
+    let aramaMetni = "";
+    let seciliKisi = null;
+    let aktifSekme = "biyografi";
+    let yaziOlcegi = 1;
+    let bildirimZamanlayici = null;
+
+    const listeEl = document.getElementById("sahsiyetListesi");
+    const listeSayaciEl = document.getElementById("listeSayaci");
+    const aramaEl = document.getElementById("aramaGirdisi");
+    const sekmeIcerikEl = document.getElementById("sekmeIcerik");
+    const okumaCubuguEl = document.getElementById("okumaCubugu");
+    const bildirimEl = document.getElementById("bildirimKutusu");
+
+    function animasyonuTetikle(el) {
+      if (!el) return;
+      el.classList.remove("animasyon-giris");
+      void el.offsetWidth;
+      el.classList.add("animasyon-giris");
+    }
+
+    function bildirimGoster(mesaj) {
+      bildirimEl.textContent = mesaj || "Panoya kopyalandı";
+      bildirimEl.classList.add("gorunur");
+      clearTimeout(bildirimZamanlayici);
+      bildirimZamanlayici = setTimeout(() => {
+        bildirimEl.classList.remove("gorunur");
+      }, 2200);
+    }
+
+    function panoyaKopyala(metin, mesaj) {
+      if (!metin) return;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(metin).then(() => {
+          bildirimGoster(mesaj);
+        }).catch(() => {
+          yedekKopyala(metin, mesaj);
+        });
+      } else {
+        yedekKopyala(metin, mesaj);
+      }
+    }
+
+    function yedekKopyala(metin, mesaj) {
+      const gecici = document.createElement("textarea");
+      gecici.value = metin;
+      gecici.style.position = "fixed";
+      gecici.style.opacity = "0";
+      document.body.appendChild(gecici);
+      gecici.select();
+      try {
+        document.execCommand("copy");
+        bildirimGoster(mesaj);
+      } catch (e) {}
+      document.body.removeChild(gecici);
+    }
+
+    function okumaCubugunuGuncelle() {
+      const kaydirilan = window.scrollY || document.documentElement.scrollTop;
+      const toplamYukseklik = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      if (toplamYukseklik <= 0) {
+        okumaCubuguEl.style.width = "0%";
+        return;
+      }
+      const yuzde = Math.min(100, Math.max(0, (kaydirilan / toplamYukseklik) * 100));
+      okumaCubuguEl.style.width = yuzde + "%";
+    }
+
+    function donemFiligraniUret(donemMetni) {
+      const d = (donemMetni || "").toLocaleUpperCase("tr-TR");
+
+      // Selçuklu / Türk-İslam / Anadolu: Sekiz Köşeli Selçuklu Yıldızı
+      if (d.includes("SELÇUKLU") || d.includes("TÜRK-İSLAM") || d.includes("ANADOLU") || d.includes("EYYÛBÎ") || d.includes("KARAHANLI") || d.includes("GAZNELİ") || d.includes("HARZEMŞAH")) {
+        return `<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2.2">
+          <rect x="42" y="42" width="116" height="116"/>
+          <rect x="42" y="42" width="116" height="116" transform="rotate(45 100 100)"/>
+          <circle cx="100" cy="100" r="36"/>
+          <circle cx="100" cy="100" r="14"/>
+        </svg>`;
+      }
+
+      // Millî Mücadele / Cumhuriyet / Uyanış: Modern 16 Işınlı Güneş & Ay-Yıldız Arması
+      if (d.includes("CUMHURİYET") || d.includes("MİLLÎ") || d.includes("UYANIŞ")) {
+        return `<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="100" cy="100" r="72"/>
+          <circle cx="100" cy="100" r="54" stroke-dasharray="6 6"/>
+          <polygon points="100,18 108,82 172,58 118,96 182,100 118,104 172,142 108,118 100,182 92,118 28,142 82,104 18,100 82,96 28,58 92,82"/>
+        </svg>`;
+      }
+
+      // İslamiyet Öncesi / Hun / Göktürk / Uygur / İskit: Kadim Bozkır Güneş Çarkı
+      if (d.includes("HUN") || d.includes("GÖKTÜRK") || d.includes("UYGUR") || d.includes("İSKİT") || d.includes("SAKA") || d.includes("İSLAMİYET ÖNCESİ")) {
+        return `<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2.4">
+          <circle cx="100" cy="100" r="74"/>
+          <circle cx="100" cy="100" r="46"/>
+          <circle cx="100" cy="100" r="16"/>
+          <line x1="100" y1="14" x2="100" y2="186"/>
+          <line x1="14" y1="100" x2="186" y2="100"/>
+          <line x1="39" y1="39" x2="161" y2="161"/>
+          <line x1="161" y1="39" x2="39" y2="161"/>
+        </svg>`;
+      }
+
+      // Osmanlı / Timur / Babür / Altın Orda: Klasik 12 Yapraklı Rozet Madalyon
+      return `<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="100" cy="100" r="76"/>
+        <circle cx="100" cy="100" r="62"/>
+        <polygon points="100,26 116,74 164,63 128,100 164,137 116,126 100,174 84,126 36,137 72,100 36,63 84,74"/>
+        <circle cx="100" cy="100" r="22"/>
+      </svg>`;
+    }
+
+    function temayiUygula(tema) {
+      if (!tema) return;
+      const kok = document.documentElement.style;
+      kok.setProperty("--arka-plan", tema.arkaPlan || "#FAF6EE");
+      kok.setProperty("--sol-panel", tema.solPanel || "#EFE9DD");
+      kok.setProperty("--kart-rengi", tema.kartRengi || "#FFFFFF");
+      kok.setProperty("--vurgu-rengi", tema.vurguRengi || "#8B1E24");
+      kok.setProperty("--vurgu-acik", tema.vurguAcik || "rgba(139, 30, 36, 0.11)");
+      kok.setProperty("--baslik-fontu", tema.baslikFontu || "'Cinzel', serif");
+      kok.setProperty("--govde-fontu", tema.govdeFontu || "'Lora', serif");
+    }
+
+    function listeyiCiz() {
+      if (!Array.isArray(SAHSIYETLER)) return;
+      listeEl.innerHTML = "";
+
+      const aranan = aramaMetni.trim().toLocaleLowerCase("tr-TR");
+      const filtrelenmis = SAHSIYETLER.filter(kisi => {
+        const kategoriUygun = aktifKategori === "Tümü" || (Array.isArray(kisi.kategoriler) && kisi.kategoriler.includes(aktifKategori));
+        if (!kategoriUygun) return false;
+        if (!aranan) return true;
+
+        const eserMetni = (kisi.eserleri || []).map(e => `${e.baslik} ${e.aciklama}`).join(" ");
+        const birlesik = `${kisi.ad} ${kisi.donem} ${kisi.unvan} ${kisi.altBaslik} ${eserMetni}`.toLocaleLowerCase("tr-TR");
+        return birlesik.includes(aranan);
+      });
+
+      listeSayaciEl.textContent = `${filtrelenmis.length} şahsiyet listeleniyor`;
+
+      if (filtrelenmis.length === 0) {
+        listeEl.innerHTML = '<li class="bos-uyari">Aramanızla eşleşen şahsiyet bulunamadı.</li>';
+        return;
+      }
+
+      filtrelenmis.forEach(kisi => {
+        const li = document.createElement("li");
+        li.className = "sahsiyet-ogesi" + (seciliKisi && seciliKisi.ad === kisi.ad ? " aktif" : "");
+        li.innerHTML = `
+          <span class="sahsiyet-ogesi-ad">${kisi.ad}</span>
+          <span class="sahsiyet-ogesi-donem">${kisi.donem}</span>
+        `;
+        li.onclick = () => kisiyiSec(kisi);
+        listeEl.appendChild(li);
+      });
+    }
+
+    function ayniDonemdekileriGuncelle(kisi) {
+      const bolumEl = document.getElementById("ayniDonemBolumu");
+      const rozetlerEl = document.getElementById("ayniDonemRozetler");
+      const baslikEl = document.getElementById("ayniDonemBaslik");
+      rozetlerEl.innerHTML = "";
+
+      let eslesenler = SAHSIYETLER.filter(diger => diger.ad !== kisi.ad && diger.donem === kisi.donem);
+
+      if (eslesenler.length === 0) {
+        const anahtarlar = ["HUN", "GÖKTÜRK", "UYGUR", "SELÇUKLU", "OSMANLI", "CUMHURİYET", "MİLLÎ", "TÜRK-İSLAM", "TİMUR", "BABÜR", "KARAHANLI", "GAZNELİ"];
+        const bulunanAnahtar = anahtarlar.find(a => (kisi.donem || "").toLocaleUpperCase("tr-TR").includes(a));
+        if (bulunanAnahtar) {
+          eslesenler = SAHSIYETLER.filter(diger =>
+            diger.ad !== kisi.ad &&
+            (diger.donem || "").toLocaleUpperCase("tr-TR").includes(bulunanAnahtar)
+          );
+        }
+      }
+
+      if (eslesenler.length === 0) {
+        bolumEl.style.display = "none";
+        return;
+      }
+
+      baslikEl.textContent = `Aynı Dönemden Şahsiyetler (${eslesenler.length})`;
+      eslesenler.slice(0, 8).forEach(diger => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "donem-rozet-btn";
+        btn.textContent = diger.ad;
+        btn.title = `${diger.ad} — ${diger.unvan || diger.donem}`;
+        btn.onclick = () => kisiyiSec(diger);
+        rozetlerEl.appendChild(btn);
+      });
+
+      bolumEl.style.display = "block";
+    }
+
+    function gezinmeCubugunuGuncelle(kisi) {
+      const indeks = SAHSIYETLER.findIndex(k => k.ad === kisi.ad);
+      if (indeks === -1 || SAHSIYETLER.length < 2) return;
+
+      const onceki = SAHSIYETLER[(indeks - 1 + SAHSIYETLER.length) % SAHSIYETLER.length];
+      const sonraki = SAHSIYETLER[(indeks + 1) % SAHSIYETLER.length];
+
+      document.getElementById("oncekiKisiAd").textContent = onceki.ad;
+      document.getElementById("oncekiKisiDonem").textContent = onceki.donem || "";
+      document.getElementById("oncekiKisiBtn").onclick = () => kisiyiSec(onceki);
+
+      document.getElementById("sonrakiKisiAd").textContent = sonraki.ad;
+      document.getElementById("sonrakiKisiDonem").textContent = sonraki.donem || "";
+      document.getElementById("sonrakiKisiBtn").onclick = () => kisiyiSec(sonraki);
+    }
+
+    function kisiyiSec(kisi, kaydir = true) {
+      if (!kisi) return;
+      seciliKisi = kisi;
+      temayiUygula(kisi.tema);
+
+      document.getElementById("donemFiligrani").innerHTML = donemFiligraniUret(kisi.donem);
+      document.getElementById("kisiDonem").textContent = kisi.donem || "";
+      document.getElementById("kisiUnvan").textContent = kisi.unvan || "";
+      document.getElementById("kisiAd").textContent = kisi.ad || "";
+      document.getElementById("kisiAltBaslik").textContent = kisi.altBaslik || "";
+      document.getElementById("kisiAnaSoz").textContent = kisi.anaSoz ? `“${kisi.anaSoz}”` : "";
+
+      const portreEl = document.getElementById("kisiPortre");
+      portreEl.alt = kisi.ad;
+      portreEl.onerror = function () {
+        this.onerror = null;
+        this.src = kisi.varsayilanSiluet || "";
+      };
+      portreEl.src = kisi.gorsel || kisi.varsayilanSiluet || "";
+
+      const kaynakcaListesiEl = document.getElementById("kaynakcaListesi");
+      const kaynakcaBolumuEl = document.getElementById("kaynakcaBolumu");
+      kaynakcaListesiEl.innerHTML = "";
+
+      if (Array.isArray(kisi.kaynakca) && kisi.kaynakca.length > 0) {
+        kaynakcaBolumuEl.style.display = "block";
+        kisi.kaynakca.forEach(kaynak => {
+          const li = document.createElement("li");
+          li.textContent = kaynak;
+          kaynakcaListesiEl.appendChild(li);
+        });
+      } else {
+        kaynakcaBolumuEl.style.display = "none";
+      }
+
+      animasyonuTetikle(document.getElementById("kahramanBolumu"));
+      sekmeyiGoster(aktifSekme);
+      ayniDonemdekileriGuncelle(kisi);
+      gezinmeCubugunuGuncelle(kisi);
+      listeyiCiz();
+
+      if (kaydir) {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+      setTimeout(okumaCubugunuGuncelle, 80);
+    }
+
+    function sekmeyiGoster(sekmeAdi) {
+      aktifSekme = sekmeAdi;
+      document.querySelectorAll(".sekme-btn").forEach(btn => {
+        btn.classList.toggle("aktif", btn.dataset.sekme === sekmeAdi);
+      });
+
+      if (!seciliKisi) return;
+      sekmeIcerikEl.innerHTML = "";
+
+      if (sekmeAdi === "biyografi") {
+        (seciliKisi.biyografi || []).forEach(paragraf => {
+          const p = document.createElement("p");
+          p.textContent = paragraf;
+          sekmeIcerikEl.appendChild(p);
+        });
+
+        if (seciliKisi.sahneGorsel || seciliKisi.varsayilanSahne) {
+          const sahneKarti = document.createElement("div");
+          sahneKarti.className = "sahne-karti";
+
+          const img = document.createElement("img");
+          img.alt = seciliKisi.sahneAciklama || seciliKisi.ad;
+          img.onerror = function () {
+            this.onerror = null;
+            this.src = seciliKisi.varsayilanSahne || "";
+          };
+          img.src = seciliKisi.sahneGorsel || seciliKisi.varsayilanSahne || "";
+
+          const aciklama = document.createElement("div");
+          aciklama.className = "sahne-aciklama";
+          aciklama.textContent = seciliKisi.sahneAciklama || "";
+
+          sahneKarti.appendChild(img);
+          if (seciliKisi.sahneAciklama) sahneKarti.appendChild(aciklama);
+          sekmeIcerikEl.appendChild(sahneKarti);
+        }
+      } else if (sekmeAdi === "dusunceleri") {
+        (seciliKisi.dusunceleri || []).forEach(paragraf => {
+          const p = document.createElement("p");
+          p.textContent = paragraf;
+          sekmeIcerikEl.appendChild(p);
+        });
+      } else if (sekmeAdi === "eserleri") {
+        (seciliKisi.eserleri || []).forEach(eser => {
+          const kart = document.createElement("div");
+          kart.className = "eser-karti";
+          kart.innerHTML = `
+            <div class="eser-tur">${eser.tur || ""}</div>
+            <h3 class="eser-baslik">${eser.baslik || ""}</h3>
+            <p>${eser.aciklama || ""}</p>
+          `;
+          sekmeIcerikEl.appendChild(kart);
+        });
+      } else if (sekmeAdi === "sozleri") {
+        (seciliKisi.sozleri || []).forEach(soz => {
+          const kart = document.createElement("div");
+          kart.className = "soz-karti";
+
+          const metinSpan = document.createElement("span");
+          metinSpan.className = "soz-metin";
+          metinSpan.textContent = `“${soz}”`;
+
+          const kopyalaBtn = document.createElement("button");
+          kopyalaBtn.type = "button";
+          kopyalaBtn.className = "kopyala-btn";
+          kopyalaBtn.textContent = "Kopyala";
+          kopyalaBtn.onclick = () => {
+            panoyaKopyala(`“${soz}” — ${seciliKisi.ad}`, "Söz panoya kopyalandı");
+          };
+
+          kart.appendChild(metinSpan);
+          kart.appendChild(kopyalaBtn);
+          sekmeIcerikEl.appendChild(kart);
+        });
+      }
+
+      animasyonuTetikle(sekmeIcerikEl);
+      setTimeout(okumaCubugunuGuncelle, 60);
+    }
+
+    document.querySelectorAll(".filtre-btn").forEach(pill => {
+      pill.onclick = () => {
+        document.querySelectorAll(".filtre-btn").forEach(b => b.classList.remove("aktif"));
+        pill.classList.add("aktif");
+        aktifKategori = pill.dataset.kategori;
+        listeyiCiz();
+      };
+    });
+
+    document.querySelectorAll(".sekme-btn").forEach(btn => {
+      btn.onclick = () => sekmeyiGoster(btn.dataset.sekme);
+    });
+
+    aramaEl.addEventListener("input", e => {
+      aramaMetni = e.target.value;
+      listeyiCiz();
+    });
+
+    // Rastgele Şahsiyet Butonu
+    document.getElementById("rastgeleBtn").onclick = () => {
+      if (!Array.isArray(SAHSIYETLER) || SAHSIYETLER.length === 0) return;
+      if (SAHSIYETLER.length === 1) {
+        kisiyiSec(SAHSIYETLER[0]);
+        return;
+      }
+      let aday;
+      do {
+        aday = SAHSIYETLER[Math.floor(Math.random() * SAHSIYETLER.length)];
+      } while (seciliKisi && aday.ad === seciliKisi.ad);
+      kisiyiSec(aday);
+    };
+
+    // Yazı Boyutu Ayarı
+    document.getElementById("yaziKucultBtn").onclick = () => {
+      yaziOlcegi = Math.max(0.88, +(yaziOlcegi - 0.06).toFixed(2));
+      document.documentElement.style.setProperty("--yazi-olcegi", yaziOlcegi);
+    };
+
+    document.getElementById("yaziBuyutBtn").onclick = () => {
+      yaziOlcegi = Math.min(1.24, +(yaziOlcegi + 0.06).toFixed(2));
+      document.documentElement.style.setProperty("--yazi-olcegi", yaziOlcegi);
+    };
+
+    // Odak Modu
+    const odakModuBtn = document.getElementById("odakModuBtn");
+    odakModuBtn.onclick = () => {
+      const aktifMi = document.body.classList.toggle("odak-modu");
+      odakModuBtn.classList.toggle("aktif", aktifMi);
+      setTimeout(okumaCubugunuGuncelle, 60);
+    };
+
+    // Kaynakçayı Kopyala
+    document.getElementById("kaynakcaKopyalaBtn").onclick = () => {
+      if (!seciliKisi || !Array.isArray(seciliKisi.kaynakca)) return;
+      const metin = `${seciliKisi.ad} — Kaynakça:\n` + seciliKisi.kaynakca.map(k => `- ${k}`).join("\n");
+      panoyaKopyala(metin, "Kaynakça panoya kopyalandı");
+    };
+
+    window.addEventListener("scroll", okumaCubugunuGuncelle, { passive: true });
+    window.addEventListener("resize", okumaCubugunuGuncelle);
+
+    if (Array.isArray(SAHSIYETLER) && SAHSIYETLER.length > 0) {
+      listeyiCiz();
+      kisiyiSec(SAHSIYETLER[0], false);
+    }
+  </script>
+</body>
+</html>

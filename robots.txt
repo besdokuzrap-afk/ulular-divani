@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://besdokuzrap-afk.github.io/ulular-divani/sitemap.xml
