@@ -2654,23 +2654,23 @@ const SAHSIYETLER = [
     ]
   }
   ,
-  {
+ {
     id: "selahaddin-eyyubi",
     ad: "Selahaddin Eyyubi",
     unvan: "Kudüs Fatihi ve Eyyûbî Devleti'nin Kurucusu",
-    donem: "1138 – 1193",
+    donem: "Eyyûbîler Dönemi",
     altBaslik: "Hıttîn'in muzaffer komutanı, Kudüs'ün adalet ve merhamet timsali fatihi",
-    kategoriler: ["Komutanlar & Hükümdarlar", "Devlet Adamları"],
+    kategoriler: ["Komutanlar", "Devlet Adamları"],
     portre: "gorseller/selahaddin-eyyubi.png",
     sahne: "gorseller/sahneler/selahaddin-eyyubi-sahne.jpg",
     varsayilanSiluet: "komutan",
     varsayilanSahne: "kale",
     tema: {
       anaRenk: "#8B1E1E",
-      vurguRenk: "#D4AF37",
-      arkaPlan: "#16110E",
-      kartArkaPlan: "#211915",
-      metinRengi: "#F4EFE6"
+      vurguRenk: "#B8860B",
+      arkaPlan: "#FAF6EE",
+      kartArkaPlan: "#F2ECE1",
+      metinRengi: "#1F1A17"
     },
     ozet: "Dağınık hâldeki İslam coğrafyasını tek çatı altında birleştirerek 1187 Hıttîn Zaferi ile Kudüs'ü Haçlı işgalinden kurtaran; savaş meydanındaki dehâsı kadar fetihten sonra gösterdiği insanî duruşla hem Doğu hem Batı dünyasında saygı uyandıran büyük hükümdar.",
     biyografi: [
@@ -2715,19 +2715,19 @@ const SAHSIYETLER = [
     id: "ahmet-yesevi",
     ad: "Ahmet Yesevî",
     unvan: "Pîr-i Türkistan ve Yesevîlik Yolunun Kurucusu",
-    donem: "1093 – 1166",
+    donem: "Türk-İslam Medeniyeti",
     altBaslik: "Bozkırın gönül dilini hikmetle yoğuran Türk tasavvufunun kurucu pîri",
-    kategoriler: ["Mutasavvıflar & Âlimler", "Mütefekkirler & Yazarlar"],
+    kategoriler: ["Bilgeler"],
     portre: "gorseller/ahmet-yesevi.png",
     sahne: "gorseller/sahneler/ahmet-yesevi-sahne.jpg",
     varsayilanSiluet: "dervis",
     varsayilanSahne: "dergah",
     tema: {
       anaRenk: "#1B6B73",
-      vurguRenk: "#E0B973",
-      arkaPlan: "#0E191B",
-      kartArkaPlan: "#152528",
-      metinRengi: "#EFF5F5"
+      vurguRenk: "#B58938",
+      arkaPlan: "#F4F8F8",
+      kartArkaPlan: "#E8F0F0",
+      metinRengi: "#172324"
     },
     ozet: "İslamiyet'in temel esaslarını ve tasavvufî inceliklerini Türkistan bozkırlarındaki halka sade, duru bir Türkçe ve hece vezniyle anlatan; yetiştirdiği dervişler aracılığıyla Anadolu'nun Türkleşmesi ve İslamlaşmasına manevi zemin hazırlayan büyük mutasavvıf.",
     biyografi: [
@@ -2772,19 +2772,19 @@ const SAHSIYETLER = [
     id: "haci-bektas-i-veli",
     ad: "Hacı Bektaş-ı Velî",
     unvan: "Horasan Erenlerinin Öncüsü ve Anadolu İrfanının Mimarı",
-    donem: "1209 – 1271",
+    donem: "Anadolu Selçuklu Dönemi",
     altBaslik: "Anadolu'nun manevî birliğini sevgi, ilim ve hoşgörü harcıyla yoğuran gönül sultanı",
-    kategoriler: ["Mutasavvıflar & Âlimler", "Mütefekkirler & Yazarlar"],
+    kategoriler: ["Bilgeler"],
     portre: "gorseller/haci-bektas-i-veli.png",
     sahne: "gorseller/sahneler/haci-bektas-i-veli-sahne.jpg",
     varsayilanSiluet: "dervis",
     varsayilanSahne: "dergah",
     tema: {
       anaRenk: "#2E6F40",
-      vurguRenk: "#DFC27D",
-      arkaPlan: "#101812",
-      kartArkaPlan: "#18241B",
-      metinRengi: "#F2F5F0"
+      vurguRenk: "#B38E3D",
+      arkaPlan: "#F4F8F5",
+      kartArkaPlan: "#E7F0EA",
+      metinRengi: "#18221B"
     },
     ozet: "Moğol istilası ve iç karışıklıklarla sarsılan 13. yüzyıl Anadolu'sunda Sulucakarahöyük'te kurduğu irfan ocağıyla toplumsal huzuru, kardeşliği, kadın-erkek eşitliğini ve ilim sevgisini öğütleyen büyük Türk mutasavvıfı.",
     biyografi: [
@@ -2829,19 +2829,19 @@ const SAHSIYETLER = [
     id: "ismail-gaspirali",
     ad: "İsmail Gaspıralı",
     unvan: "'Dilde, Fikirde, İşte Birlik' Ülküsünün Öncüsü",
-    donem: "1851 – 1914",
+    donem: "Türk Dünyası Uyanış Dönemi",
     altBaslik: "Tercüman gazetesi ve Usûl-i Cedîd mektepleriyle Türk dünyasını uyandıran büyük mütefekkir",
-    kategoriler: ["Mütefekkirler & Yazarlar", "Eğitimciler & Yenilikçiler"],
+    kategoriler: ["Bilgeler"],
     portre: "gorseller/ismail-gaspirali.png",
     sahne: "gorseller/sahneler/ismail-gaspirali-sahne.jpg",
     varsayilanSiluet: "munevver",
     varsayilanSahne: "kutuphane",
     tema: {
       anaRenk: "#1E56A0",
-      vurguRenk: "#E8C547",
-      arkaPlan: "#0E1520",
-      kartArkaPlan: "#152030",
-      metinRengi: "#F0F4F8"
+      vurguRenk: "#C49A2C",
+      arkaPlan: "#F3F6FA",
+      kartArkaPlan: "#E6ECF5",
+      metinRengi: "#161E29"
     },
     ozet: "Kırım'ın Bahçesaray şehrinde yayımladığı Tercüman gazetesi ve geliştirdiği Usûl-i Cedîd eğitim yöntemiyle Kırım'dan Kazan'a, İstanbul'dan Türkistan'a kadar tüm Türk dünyasında ortak edebî dil ve çağdaşlaşma bilinci oluşturan fikir adamı.",
     biyografi: [
@@ -2891,19 +2891,19 @@ const SAHSIYETLER = [
     id: "kazim-karabekir",
     ad: "Kâzım Karabekir",
     unvan: "Şark Fatihi ve Yetimlerin Babası",
-    donem: "1882 – 1948",
+    donem: "Millî Mücadele & Cumhuriyet",
     altBaslik: "Doğu Cephesi'nin muzaffer komutanı, binlerce yetim çocuğa baba ve öğretmen olan büyük asker",
-    kategoriler: ["Komutanlar & Hükümdarlar", "Devlet Adamları", "Eğitimciler & Yenilikçiler"],
+    kategoriler: ["Komutanlar", "Devlet Adamları"],
     portre: "gorseller/kazim-karabekir.png",
     sahne: "gorseller/sahneler/kazim-karabekir-sahne.jpg",
     varsayilanSiluet: "komutan",
     varsayilanSahne: "cephe",
     tema: {
       anaRenk: "#4A5D23",
-      vurguRenk: "#C5A059",
-      arkaPlan: "#12160D",
-      kartArkaPlan: "#1B2114",
-      metinRengi: "#F3F4EE"
+      vurguRenk: "#A68238",
+      arkaPlan: "#F7F8F2",
+      kartArkaPlan: "#ECEFE3",
+      metinRengi: "#1B2014"
     },
     ozet: "Millî Mücadele'nin en kritik anında Mustafa Kemal Paşa'ya 'Ben ve kolordum emrinizdeyiz Paşam' diyerek bağımsızlık ateşini güçlendiren, Doğu Cephesi zaferleriyle vatan sınırlarını güvenceye alan ve savaş yetimlerini meslek sahibi yapan büyük komutan.",
     biyografi: [
