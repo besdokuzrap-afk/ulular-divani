@@ -9,18 +9,18 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%238B1E24'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='34' fill='%23FAF6EE'>U</text></svg>">
 
   <!-- Arama Motoru ve Sosyal Medya Önizleme (Open Graph) Etiketleri -->
-  <meta name="description" content="Türk tarihinin iz bırakan 36 şahsiyetinin biyografileri, düşünceleri, eserleri, sözleri ve akademik kaynakçaları.">
+  <meta name="description" content="Türk tarihinin iz bırakan 49 şahsiyetinin biyografileri, düşünceleri, eserleri, sözleri ve akademik kaynakçaları.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Ulular Divanı">
   <meta property="og:title" content="Ulular Divanı | Türk Tarihinin İz Bırakan Şahsiyetleri">
-  <meta property="og:description" content="Mete Han'dan Mustafa Kemal Atatürk'e Türk tarihine yön veren 36 büyük şahsiyetin hayatı, fikirleri, eserleri ve kaynakçaları.">
+  <meta property="og:description" content="Mete Han'dan Mustafa Kemal Atatürk'e Türk tarihine yön veren 49 büyük şahsiyetin hayatı, fikirleri, eserleri ve kaynakçaları.">
   <meta property="og:url" content="https://besdokuzrap-afk.github.io/ulular-divani/">
   <meta property="og:image" content="https://besdokuzrap-afk.github.io/ulular-divani/fatih-sahne.jpg">
 
   <!-- X (Twitter) Büyük Önizleme Kartı -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Ulular Divanı | Türk Tarihinin İz Bırakan Şahsiyetleri">
-  <meta name="twitter:description" content="Mete Han'dan Mustafa Kemal Atatürk'e Türk tarihine yön veren 36 büyük şahsiyetin hayatı, fikirleri, eserleri ve kaynakçaları.">
+  <meta name="twitter:description" content="Mete Han'dan Mustafa Kemal Atatürk'e Türk tarihine yön veren 49 büyük şahsiyetin hayatı, fikirleri, eserleri ve kaynakçaları.">
   <meta name="twitter:image" content="https://besdokuzrap-afk.github.io/ulular-divani/fatih-sahne.jpg">
 
   <!-- Yazı Tipleri -->
@@ -50,6 +50,13 @@
       padding: 0;
     }
 
+    html, body {
+      height: auto !important;
+      min-height: 100vh;
+      overflow-x: hidden;
+      overflow-y: auto !important;
+    }
+
     body {
       background-color: var(--arka-plan);
       color: var(--metin-ana);
@@ -57,7 +64,6 @@
       line-height: 1.72;
       transition: background-color 0.35s ease, color 0.35s ease;
       border-top: 5px solid var(--vurgu-rengi);
-      min-height: 100vh;
       display: flex;
       flex-direction: column;
     }
@@ -135,6 +141,8 @@
     .ana-kapsayici {
       display: flex;
       flex: 1;
+      height: auto !important;
+      overflow: visible !important;
     }
 
     /* Sol Panel */
@@ -147,6 +155,10 @@
       display: flex;
       flex-direction: column;
       gap: 18px;
+      position: sticky;
+      top: 72px;
+      align-self: flex-start;
+      height: calc(100vh - 72px);
       transition: background-color 0.35s ease;
     }
 
@@ -184,7 +196,7 @@
       display: flex;
       flex-direction: column;
       gap: 6px;
-      max-height: calc(100vh - 185px);
+      flex: 1;
       overflow-y: auto;
       padding-right: 4px;
     }
@@ -459,6 +471,8 @@
       .sol-panel {
         width: 100%;
         min-width: 100%;
+        position: static;
+        height: auto;
         border-right: none;
         border-bottom: 1px solid var(--kenarlik);
         padding: 14px 16px;
