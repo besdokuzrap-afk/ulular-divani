@@ -1,5 +1,5 @@
 const SAHSIYETLER = [
-  {
+{
     ad: "Mete Han",
     donem: "ASYA HUN DÖNEMİ",
     unvan: "DEVLET ADAMI & KOMUTAN",
@@ -21,29 +21,45 @@ const SAHSIYETLER = [
     },
     anaSoz: "Toprak devletin temelidir; onu kimse veremez.",
     biyografi: [
-      "MÖ 209 yılında Asya Hun Devleti'nin tahtına çıkan Mete Han, dağınık halde yaşayan bozkır boylarını tek bir siyasi çatı altında toplayarak tarihteki ilk büyük Türk imparatorluğunu kurmuştur. Babası Teoman'dan devraldığı beyliği kısa sürede Sibirya'dan Hazar Denizi'ne, Çin Seddi'nden Kore kıyılarına uzanan dev bir cihan devletine dönüştürmüştür.",
-      "MÖ 200 yılında gerçekleşen Baideng (Pey-teng) Kuşatması'nda Çin İmparatoru Gaozu'yu ağır bir yenilgiye uğratarak Han Hanedanı'nı vergiye ve yıllık ticaret antlaşmalarına bağlamıştır. Kurduğu idari ve askeri düzen, kendisinden sonra gelen tüm Türk devletlerinin temel teşkilat modelini oluşturmuştur."
+      "MÖ 234 yılı civarında dünyaya gelen Mete Han (Mo-tun), Asya Hun hükümdarı Teoman'ın büyük oğlu olarak sert bozkır şartlarında yetişti. Babasının üvey annesinin etkisiyle taht varisliğini küçük kardeşine devretmek istemesi ve Mete'yi Yüeçilere rehin göndermesi üzerine ölüm tehlikesini atlatarak Ötüken'e döndü; burada kendine bağlı seçkin bir süvari birliği yetiştirerek MÖ 209 yılında Asya Hun tahtına geçti.",
+      "Tahta çıktığı ilk yıllarda doğudaki güçlü Tung-hu kabilesinin toprak taleplerini reddederek düzenlediği ani seferle bu kavmi itaat altına aldı. Ardından batıda Yüeçileri mağlup edip kuzeydeki Sibirya boylarını birleştirerek dağınık halde yaşayan bütün bozkır topluluklarını tarihte ilk kez tek bir siyasi çatı altında topladı.",
+      "MÖ 200 yılında Çin İmparatoru Gaozu'nun (Liu Bang) 320 bin kişilik ordusunu Baideng (Pey-teng) Kalesi civarında sahte ricat ve hilal taktiğiyle kuşatma altına aldı. İmparatoru yedi gün boyunca çemberde tuttuktan sonra Çin'i doğrudan ilhak etmek yerine yıllık vergiye, ipek ve tahıl ticaretine bağlayan Kuzey Şansi Antlaşması'nı imzalayarak pragmatik bir diplomasi örneği sergiledi.",
+      "MÖ 174 yılındaki vefatına kadar sınırları Büyük Okyanus'tan Hazar Denizi'ne, Sibirya'dan Tibet yaylalarına kadar genişleten Mete Han; ikili devlet teşkilatı, kurultay meclisi ve onluk ordu düzeniyle kendisinden sonra kurulacak Göktürk, Uygur, Selçuklu ve Osmanlı devletlerinin kurumsal temelini attı."
     ],
     dusunceleri: [
-      "Mete Han'a göre vatan toprağı hükümdarın şahsi mülkü değil, milletin ortak varlığıdır. Komşuların şahsi atını ve eşini istemesine barış uğruna sabır göstermiş; ancak çorak bir sınır toprağı istendiğinde 'Toprak devletin temelidir, onu kimse veremez' diyerek vatan bilincinin tavizsiz sınırını çizmiştir.",
-      "Askeri başarının temelini mutlak disiplin, hız ve düzenli teşkilatlanmada görmüş; ıslıklı ok icadıyla emir-komuta zincirini savaş meydanında kusursuz hale getirmiştir."
+      "Mete Han'a göre vatan toprağı hükümdarın şahsi mülkü değil, geçmişten geleceğe uzanan milletin ortak varlığıdır. Komşu Tung-hu elçilerinin önce en sevdiği atını, ardından eşini istemesine barış uğruna sabır göstermiş; ancak kimsenin oturmadığı çorak bir sınır toprağı istendiğinde 'Toprak devletin temelidir, onu kimse veremez' diyerek devlet egemenliğinin tavizsiz sınırını çizmiştir.",
+      "Askeri başarının temelini mutlak itaat, hız ve düzenli emir-komuta zincirinde görmüştür. Geliştirdiği ıslıklı ok (çavuş oku) ile savaş meydanında on binlerce süvarinin hedefini saniyeler içinde tek noktaya yönlendirerek bozkır süvari taktiğini bilimsel bir disipline dönüştürmüştür.",
+      "Geniş Çin nüfusunun içinde Türk kimliğinin erimesini önlemek amacıyla yerleşik şehirleri işgal edip orada erimek yerine, bozkırın hareket kabiliyetini koruyarak komşu imparatorlukları ticari ve siyasi antlaşmalarla denetim altında tutma stratejisini benimsemiştir."
     ],
     eserleri: [
       {
         tur: "Askeri Teşkilat • MÖ 209",
         baslik: "Onluk Ordu Sistemi",
-        aciklama: "Ordunun onbaşı, yüzbaşı, binbaşı ve tümenbaşı düzeniyle yapılandırıldığı, Türk Kara Kuvvetlerinin kuruluş tarihi kabul edilen askeri teşkilat modeli."
+        aciklama: "Ordunun onbaşı, yüzbaşı, binbaşı ve tümenbaşı hiyerarşisiyle yapılandırıldığı; günümüzde Türk Kara Kuvvetlerinin kuruluş tarihi kabul edilen evrensel askeri teşkilat modeli."
+      },
+      {
+        tur: "Askeri Teknoloji & Taktik",
+        baslik: "Islıklı Ok (Çavuş Oku) ve Turan Taktiği",
+        aciklama: "Atış sırasında çıkardığı tiz sesle tüm süvari birliklerine hedef gösteren ıslıklı ok icadı ile sahte ricat ve pusu esasına dayalı hilal manevrası."
+      },
+      {
+        tur: "Devlet İdaresi • MÖ 209–174",
+        baslik: "İkili Devlet Teşkilatı ve Toy Meclisi",
+        aciklama: "Ülkenin doğu ve batı kanatlarına ayrılarak yönetildiği, önemli kararların ise boy beylerinin katıldığı kurultayda görüşüldüğü Türk devlet geleneği."
       }
     ],
     sozleri: [
       "Toprak devletin temelidir; onu kimse veremez.",
       "Yay çekebilen bütün kavimler tek bir aile gibi birleşti.",
-      "Vatan toprağından bir karış dahi verilmez; zira o milletin ortak malıdır."
+      "At ve silah şahsi malımızdır, barış için verilebilir; fakat vatan toprağından bir karış dahi verilmez.",
+      "Okumun yöneldiği yere ok atmayan başını kaybeder; disiplin ordunun ruhudur.",
+      "Bozkırın birliği sağlandığında hiçbir sur önümüzde duramaz."
     ],
     kaynakca: [
       "Bahaeddin Ögel, Büyük Hun İmparatorluğu Tarihi I-II, Türk Tarih Kurumu Yayınları, Ankara.",
       "İbrahim Kafesoğlu, Türk Millî Kültürü, Ötüken Neşriyat, İstanbul.",
-      "W. Eberhard, Çin'in Şimal Komşuları, Türk Tarih Kurumu Yayınları, Ankara."
+      "W. Eberhard, Çin'in Şimal Komşuları, Türk Tarih Kurumu Yayınları, Ankara.",
+      "Ahmet Taşağıl, Kök Tengri'nin Çocukları, Bilge Kültür Sanat, İstanbul."
     ]
   },
 
@@ -69,29 +85,40 @@ const SAHSIYETLER = [
     },
     anaSoz: "Barış isteyen adalete boyun eğer, kibirlenen ise kılıcın gölgesinde diz çöker.",
     biyografi: [
-      "434 yılında kardeşi Bleda ile birlikte Avrupa Hun İmparatorluğu'nun başına geçen, 445'ten itibaren ise tek başına hüküm süren Attila, Doğu ve Batı Roma imparatorluklarını siyasi ve askeri baskı altına almıştır. Balkanlar'dan Galya'ya ve Kuzey İtalya'ya düzenlediği seferlerle Avrupa'nın siyasi dengelerini kökten değiştirmiştir.",
-      "452 yılındaki İtalya Seferi sırasında Roma kapılarına dayanmış, Papa I. Leo'nun barış ricası üzerine şehri yakıp yıkmadan anlaşma yolunu seçerek hükümdarlık asaletini sergilemiştir."
+      "395 yılı civarında doğan ve amcası Rua'nın yanında devlet ve diplomasi terbiyesiyle yetişen Attila, 434 yılında kardeşi Bleda ile birlikte Avrupa Hun İmparatorluğu'nun başına geçti; 445 yılından itibaren ise tek başına cihan hükümdarı olarak hüküm sürdü.",
+      "İktidarının ilk yıllarında Doğu Roma (Bizans) İmparatorluğu üzerine düzenlediği Balkan seferleriyle Trakya ve Yunanistan'a kadar ilerledi; imzaladığı Margos ve Anatolios antlaşmalarıyla Bizans'ı ağır yıllık vergilere ve sınır ticaret kurallarına bağladı.",
+      "451 yılında yönünü Batı Avrupa'ya çevirerek Ren Nehri'ni aştı ve Galya Seferi kapsamında Katalon Ovası'nda (Campus Mauriacus) Roma-Vizigot birleşik ordusuyla tarihin en büyük meydan muharebelerinden birini gerçekleştirdi.",
+      "452 yılındaki İtalya Seferi'nde Alpleri geçip Kuzey İtalya şehirlerini fethederek Roma kapılarına dayandı; Papa I. Leo başkanlığındaki barış heyetinin ricası üzerine şehri yakıp yıkmadan geri çekilerek hükümdarlık asaletini gösterdi ve 453 yılında Macaristan ovasındaki merkezinde hayata veda etti."
     ],
     dusunceleri: [
-      "Attila, gücün gösterişte değil kararlılıkta ve verilen sözün arkasında durmakta saklı olduğuna inanırdı; Bizans elçisi Priskos'un kayıtlarına göre sarayında altından ziyade ahşap kadehler kullanması bu tevazunun simgesiydi.",
-      "Diplomasi ile askeri caydırıcılığı ustalıkla birleştirerek imzaladığı Margos ve Anatolios antlaşmalarıyla imparatorluğunun üstünlüğünü hukuki zemine oturtmuştur."
+      "Attila, gücün şatafatta değil sarsılmaz iradede, adalette ve verilen sözün arkasında durmakta saklı olduğuna inanırdı. 448 yılında sarayını ziyaret eden Bizans elçisi Priskos'un kayıtlarına göre herkes altın ve gümüş kaplardan yemek yerken Attila'nın sade giyinmesi ve ahşap kadeh kullanması bu tevazunun en bilinen örneğidir.",
+      "Savaş ile diplomasiyi birbirini tamamlayan iki araç olarak kullanmış; askeri üstünlüğünü her seferinde hukuki metinlere ve ticari antlaşmalara dönüştürerek Tuna havzasını Avrupa siyasetinin merkezi haline getirmiştir.",
+      "Farklı kavimlerden oluşan tebaasını töre ve adalet temelinde bir arada tutmuş, Batı kroniklerinde hem korkulan bir güç hem de sözüne güvenilen adil bir yargıç olarak yer almıştır."
     ],
     eserleri: [
       {
-        tur: "Diplomasi & Devlet Düzeni • MS 434–453",
-        baslik: "Avrupa Hun Hâkimiyet Düzeni",
-        aciklama: "Tuna havzasını merkez alarak Orta ve Doğu Avrupa'daki kavimleri tek bir idari ve diplomatik otorite altında toplayan imparatorluk yapısı."
+        tur: "Diplomasi & Devlet Hukuku • MS 434–447",
+        baslik: "Margos ve Anatolios Antlaşmaları",
+        aciklama: "Doğu Roma İmparatorluğu'nun Hun hâkimiyetini, sınır güvenliğini ve serbest ticaret pazarlarını resmen tanıdığı diplomatik antlaşmalar."
+      },
+      {
+        tur: "İmparatorluk Düzeni • MS 434–453",
+        baslik: "Orta Avrupa Hun Konfederasyonu",
+        aciklama: "Cermen, Slav ve bozkır kavimlerini Tuna merkezli tek bir siyasi ve idari otorite altında birleştiren imparatorluk teşkilatı."
       }
     ],
     sozleri: [
       "Barış isteyen adalete boyun eğer, kibirlenen ise kılıcın gölgesinde diz çöker.",
       "Güneşin doğduğu yerden battığı yere kadar düzen ve töre hâkim olmalıdır.",
-      "Devlet adamının sözü kılıcından önce keskin ve güvenilir olmalıdır."
+      "Devlet adamının sözü kılıcından önce keskin ve güvenilir olmalıdır.",
+      "Zayıflara merhamet göstermek hükümdarın şanındandır; ancak antlaşmayı bozan merhamet beklemesin.",
+      "Gerçek kudret, Roma'yı yakmakta değil, onu bağışlayacak güce sahip olmakta yatar."
     ],
     kaynakca: [
       "Şerif Baştav, Avrupa Hunları, Türk Kültürünü Araştırma Enstitüsü Yayınları, Ankara.",
       "Ahmet Taşağıl, 'Attila', TDV İslâm Ansiklopedisi, Cilt 4.",
-      "J. Otto Maenchen-Helfen, The World of the Huns, University of California Press."
+      "J. Otto Maenchen-Helfen, The World of the Huns, University of California Press.",
+      "Ali Ahmetbeyoğlu, Avrupa Hun İmparatorluğu, Türk Tarih Kurumu Yayınları, Ankara."
     ]
   },
 
@@ -117,29 +144,39 @@ const SAHSIYETLER = [
     },
     anaSoz: "Kendi töresini kuran ve bağımsızlığını kazanan millet, bozkırın gerçek efendisi olur.",
     biyografi: [
-      "Altay Dağları eteklerinde demircilik ve silah üretimiyle güç kazanan Aşina boyunun lideri Bumin Kağan, önce Töles boylarını birleştirmiş, ardından 552 yılında Juan-Juan (Avar) egemenliğine son vererek Ötüken merkezli Birinci Göktürk Kağanlığı'nı ilan etmiştir.",
-      "Devletin batı kanadının yönetimini kardeşi İstemi Yabgu'ya vererek ikili teşkilat geleneğini kurumsallaştırmış; kısa sürede Orta Asya bozkırlarının siyasi birliğini sağlamıştır."
+      "Altay Dağları'nın güney eteklerinde demircilik ve silah sanayisiyle güçlenen Aşina boyunun lideri olarak yetişen Bumin Kağan, 6. yüzyılın ortalarında Juan-Juan (Avar) Kağanlığı'na bağlı yaşayan Türk boylarının siyasi birliğini sağlamak için harekete geçti.",
+      "546 yılında Juan-Juanlara karşı ayaklanan kalabalık Töles boylarını savaşmadan kendi saflarına katarak gücünü katladı; ardından Batı Wei Devleti ile diplomatik ittifak kurarak dış dengeleri lehine çevirdi.",
+      "552 yılında Juan-Juan Kağanı Anagui'nin ordusunu büyük bir bozguna uğratarak asırlık baskıya son verdi; kutsal merkez Ötüken'e yerleşip 'İl Kağan' unvanını aldı ve tarihte 'Türk' adını resmi devlet unvanı olarak kullanan Birinci Göktürk Kağanlığı'nı ilan etti.",
+      "Devletin batı kanadının yönetimini kardeşi İstemi Yabgu'ya emanet ederek Orta Asya'nın doğusundan batısına uzanan eşgüdümlü bir imparatorluk sistemi kurdu ve 552 yılı sonlarında vefat etti."
     ],
     dusunceleri: [
-      "Bumin Kağan, siyasi bağımsızlığın ekonomik üretim gücü ve teşkilat disipliniyle desteklenmesi gerektiğine inanmış; boylar arasındaki dağınıklığı ortak devlet töresi etrafında birleştirmiştir.",
-      "İkili devlet teşkilatı sayesinde geniş coğrafyaların merkezden kopmadan eşgüdüm içinde yönetilmesini mümkün kılmıştır."
+      "Bumin Kağan, siyasi bağımsızlığın ancak ekonomik üretim ve teknolojik üstünlükle kalıcı olacağına inanmış; Altay madenlerinde işlenen demir silahları bozkır siyasetinin belirleyici gücü haline getirmiştir.",
+      "Boylar arasındaki parçalanmışlığı gidermek için kılıçtan önce ikna ve diplomasiyi kullanmış, Töles boylarını kan dökmeden birleştirerek millet olma bilincini pekiştirmiştir.",
+      "Geniş coğrafyaların tek merkezden hantallaşmadan yönetilebilmesi için doğuda kağan, batıda yabgu esasına dayalı ikili teşkilat geleneğini kurumsallaştırmıştır."
     ],
     eserleri: [
       {
         tur: "Devlet Kuruluşu • MS 552",
-        baslik: "Birinci Göktürk Kağanlığı ve İkili Teşkilat",
-        aciklama: "Türk adını ilk kez devlet unvanına taşıyan ve doğu-batı kanat yönetimiyle sonraki Türk devletlerine model olan siyasi yapı."
+        baslik: "Birinci Göktürk Kağanlığı",
+        aciklama: "Türk adını tarihte ilk kez siyasi kimlik ve devlet unvanı olarak tescilleyen, Ötüken merkezli cihan devleti."
+      },
+      {
+        tur: "İdari & Ekonomik Yapı",
+        baslik: "İkili Teşkilat ve Altay Demir Sanayisi",
+        aciklama: "Devletin doğu-batı kanat yönetimiyle koordine edildiği idari sistem ile bozkırın en gelişmiş metalürji ve silah üretim altyapısı."
       }
     ],
     sozleri: [
       "Kendi töresini kuran ve bağımsızlığını kazanan millet, bozkırın gerçek efendisi olur.",
       "Bozkır boyları tek çatı altında birleşmedikçe dış baskılardan kurtulamaz.",
-      "Demiri işleyen el, bağımsızlığın kılıcını da döver."
+      "Demiri işleyen el, bağımsızlığın kılıcını da döver.",
+      "Ötüken'de töre yaşadığı sürece Türk adı yeryüzünden silinmez."
     ],
     kaynakca: [
       "İbrahim Kafesoğlu, Türk Millî Kültürü, Ötüken Neşriyat, İstanbul.",
       "Ahmet Taşağıl, Gök-Türkler I-II-III, Türk Tarih Kurumu Yayınları, Ankara.",
-      "Muharrem Ergin, Orhun Abideleri, Boğaziçi Yayınları, İstanbul."
+      "Muharrem Ergin, Orhun Abideleri, Boğaziçi Yayınları, İstanbul.",
+      "Osman Fikri Sertkaya, Göktürk Tarihinin Meseleleri, TKAE Yayınları, Ankara."
     ]
   },
 
@@ -165,29 +202,34 @@ const SAHSIYETLER = [
     },
     anaSoz: "Tutsak yaşamaktansa atalarımızın yolunda istiklal için can vermek yeğdir.",
     biyografi: [
-      "Doğu Göktürk Kağanlığı'nın fetret ve esaret dönemine girdiği yıllarda Göktürk hanedan mensubu bir bey (Chieh-she-shuai) olarak yetişen Kürşad, milletinin tutsaklık altında erimesine razı olmamıştır.",
-      "639 yılında yanındaki kırk arkadaşıyla birlikte başlattığı ihtilal girişimi, sayıca çok üstün kuvvetlere karşı verilmiş tarihi bir başkaldırı olarak İkinci Göktürk Kağanlığı'nın kuruluşuna giden ruhu ateşlemiştir."
+      "Doğu Göktürk Kağanlığı'nın 630 yılında Çin egemenliğine girmesinin ardından başlayan fetret ve esaret yıllarında, Göktürk hanedan mensubu bir tegin (Çin yıllıklarındaki adıyla Chieh-she-shuai) olarak saray muhafız kıtasında görev yaptı.",
+      "Milletinin yabancı topraklarda kimliğini yitirmesine ve esaret altında yaşamasına razı olmayan Kürşad, kendisine sadık kırk Göktürk beyi ile gizlice örgütlenerek bağımsızlık planı hazırladı.",
+      "639 yılının Mayıs ayında şiddetli bir fırtınanın çıkması üzerine İmparator Tai-tsung'un saraydan ayrılmamasına rağmen plandan vazgeçmedi; kırk çerisiyle birlikte Ciu-çeng Sarayı'na doğrudan baskın düzenleyerek muhafız kıtalarını yarıp geçti.",
+      "Sayıca katbekat üstün ordular karşısında Wei Irmağı kıyısına kadar çarpışarak şehit düşen Kürşad ve arkadaşlarının bu sarsıcı eylemi, Çin sarayını Göktürkleri kuzeye, eski yurtlarına geri göndermek zorunda bıraktı ve İkinci Göktürk Kağanlığı'nın kuruluş ateşini yaktı."
     ],
     dusunceleri: [
-      "Kürşad'ın hareketi, şartlar ne kadar umutsuz görünürse görünsün bağımsızlık iradesinin asla teslim olmayacağı düşüncesine dayanır.",
-      "Onun gözünde hürriyet, bedeli canla ödense bile gelecek nesillere bırakılacak en büyük mirastır."
+      "Kürşad'ın hareketi, şartlar ne kadar umutsuz ve imkânsız görünürse görünsün bağımsızlık iradesinin asla teslim olmayacağı ilkesine dayanır.",
+      "Onun gözünde hürriyet, bedeli canla ödense bile bir milletin onurunu ve varoluş bilincini diri tutan en yüce değerdir.",
+      "Eylemiyle yalnızca anlık bir askeri baskın değil, esareti kanıksamaya başlayan topluma sarsıcı bir uyanış çağrısı yapmıştır."
     ],
     eserleri: [
       {
         tur: "Tarihi Kıyam • MS 639",
         baslik: "Kırk Çeri İhtilali",
-        aciklama: "Göktürk esaret döneminin kırılma noktasını oluşturan ve Türk bağımsızlık bilincinin sembolü haline gelen tarihi direniş."
+        aciklama: "Göktürk esaret döneminin kırılma noktasını oluşturan, Türklerin Ötüken'e dönüş sürecini başlatan ve istiklal bilincinin sembolü haline gelen tarihi direniş."
       }
     ],
     sozleri: [
       "Tutsak yaşamaktansa atalarımızın yolunda istiklal için can vermek yeğdir.",
       "Kırk çeriyle de olsa esaret zincirini kırmaya ant içtik.",
-      "Türk boyun eğmez; ölüme yürür ama esarete rıza göstermez."
+      "Türk boyun eğmez; ölüme yürür ama esarete rıza göstermez.",
+      "Yurdumuz Ötüken'e dönmeden kılıcımız kınına girmeyecektir."
     ],
     kaynakca: [
       "Ahmet Taşağıl, Gök-Türkler II, Türk Tarih Kurumu Yayınları, Ankara.",
       "Saadettin Gömeç, Kök Türk Tarihi, Berikan Yayınevi, Ankara.",
-      "Liu Mau-tsai, Çin Kaynaklarına Göre Doğu Türkleri, Selenge Yayınları."
+      "Liu Mau-tsai, Çin Kaynaklarına Göre Doğu Türkleri, Selenge Yayınları, İstanbul.",
+      "Nihal Atsız, Bozkurtların Ölümü (Tarihî Roman ve Kaynak Değerlendirmesi), Ötüken Neşriyat."
     ]
   },
 
@@ -213,29 +255,40 @@ const SAHSIYETLER = [
     },
     anaSoz: "Bilge kağanı olan milletin sırtı yere gelmez.",
     biyografi: [
-      "İlteriş Kağan, Kapgan Kağan ve Bilge Kağan dönemlerinde devletin en üst kademesinde görev yapan Bilge Tonyukuk, İkinci Doğu Göktürk Kağanlığı'nın kuruluşunda ve ayakta kalmasında kilit rol oynamıştır.",
-      "Hem savaş meydanlarında ordulara komuta etmiş hem de diplomatik hamleleri ve öngörüleriyle devletin düşman ittifaklarını dağıtmıştır."
+      "646 yılı civarında dünyaya gelen ve Çin saray çevresinde iyi bir eğitim alarak komşu imparatorluğun siyaset ve savaş yöntemlerini yakından tanıyan Bilge Tonyukuk, Kutluk (İlteriş) Kağan'ın başlattığı bağımsızlık hareketine katılarak İkinci Doğu Göktürk Kağanlığı'nın kuruluşunda başrolü üstlendi.",
+      "İlteriş Kağan, Kapgan Kağan ve Bilge Kağan dönemlerinde başvezir (Aygucı) ve başkomutan olarak görev yaptı; Kögmen Dağları'nı aşarak Kırgızları itaat altına aldı, Türgiş ve On-Ok seferleriyle Maveraünnehir'e kadar uzanan batı sınırlarını güvenceye kavuşturdu.",
+      "Çin, Kıtay ve Oğuz ittifaklarının Göktürk Devleti'ni kuşatma planlarını istihbarat ve önleyici saldırı hamleleriyle boşa çıkardı.",
+      "720–725 yılları arasında kendi hayat tecrübesini ve devlet yönetimi ilkelerini gelecek nesillere aktarmak amacıyla Tola Irmağı vadisindeki Bayan Çor mevkiinde iki taş kitabe diktirdi."
     ],
     dusunceleri: [
-      "Tonyukuk, bozkır toplumunun yaşam tarzına aykırı düşen yerleşik sur şehirlerinin Türkleri savunmasız bırakacağını savunarak hareket kabiliyetini korumanın hayati olduğunu vurgulamıştır.",
-      "Ona göre güç yalnızca kılıçta değil, düşmanı tanımakta, zamanlamayı doğru kurmakta ve akıl ile cesareti birleştirmekte yatar."
+      "Tonyukuk, bozkır toplumunun yaşam tarzına ve askeri hareketliliğine aykırı düşen surlarla çevrili yerleşik şehirlerin Türkleri savunmasız bırakacağını savunmuş; Bilge Kağan'ı şehir kurma ve Budizm/Taoizm tapınakları inşa etme fikrinden vazgeçirerek kültürel kimliği korumuştur.",
+      "Ona göre gerçek strateji, düşman orduları henüz birleşmeden ayrı ayrı vurmak, istihbaratı sürekli diri tutmak ve sayı azlığını akıl, sürat ve coğrafya bilgisiyle avantaja çevirmektir.",
+      "Devlet yönetiminde hükümdar ile bilge danışman arasındaki uyumun her türlü dış tehdidi aşabileceğini savunmuştur."
     ],
     eserleri: [
       {
         tur: "Taş Yazıt • MS 720–725",
-        baslik: "Tonyukuk Yazıtları",
-        aciklama: "Türk tarihinin ilk siyasetname ve hatırat örneği sayılan, devlet yönetimi ve askeri strateji dersleri içeren iki taş kitabe."
+        baslik: "Bilge Tonyukuk Yazıtları",
+        aciklama: "Türk tarihinin ilk siyasetname, askeri strateji ve hatırat metni kabul edilen; Göktürk alfabesiyle yazılmış 62 satırlık iki anıtsal kitabe."
+      },
+      {
+        tur: "Devlet Aklı & Strateji • MS 682–726",
+        baslik: "İkinci Göktürk Kağanlığı Devlet Doktrini",
+        aciklama: "Önleyici sefer stratejisi, istihbarat ağı ve bozkır kültürünü asimilasyona karşı koruyan devlet politikaları."
       }
     ],
     sozleri: [
       "Bilge kağanı olan milletin sırtı yere gelmez.",
       "Düşman çok, biz azız; fakat akıl ve tedbir ile sayı üstünlüğünü bozarız.",
-      "Sur içine kapanırsak bizi kuşatırlar; bozkırda hareket halinde kalırsak yenilmez oluruz."
+      "Sur içine kapanırsak bizi kuşatırlar; bozkırda hareket halinde kalırsak yenilmez oluruz.",
+      "Yufka olanı delmek kolaydır, ince olanı kırmak kolaydır; yufka kalın olursa delinmesi zor olur.",
+      "Gündüz oturmadım, gece uyumadım; kızıl kanımı döktüm, kara terimi akıttım."
     ],
     kaynakca: [
       "Muharrem Ergin, Orhun Abideleri, Boğaziçi Yayınları, İstanbul.",
       "Talat Tekin, Tunyukuk Yazıtı, Simurg Yayınları, Ankara.",
-      "Cengiz Alyılmaz, Orhun Yazıtlarının Bugünkü Durumu, Kurmay Yayınları."
+      "Cengiz Alyılmaz, Orhun Yazıtlarının Bugünkü Durumu, Kurmay Yayınları, Ankara.",
+      "Ahmet Taşağıl, 'Tonyukuk', TDV İslâm Ansiklopedisi, Cilt 41."
     ]
   },
 
@@ -261,29 +314,40 @@ const SAHSIYETLER = [
     },
     anaSoz: "Ey Türk! Üstte mavi gök çökmedikçe, altta yağız yer delinmedikçe, senin ilini ve töreni kim bozabilir?",
     biyografi: [
-      "683 yılında dünyaya gelen Bilge Kağan, İkinci Doğu Göktürk Kağanlığı’nı kardeşi Kül Tigin ve bilge veziri Tonyukuk ile birlikte yeniden dirilterek Türk devlet geleneğini zirveye taşımıştır.",
-      "Hükümdarlığı boyunca yalnızca askeri seferlerle sınırları genişletmekle kalmamış; aç milleti doyurmayı, çıplak milleti giydirmeyi ve dağınık boyları tek bir töre etrafında toplamayı hükümdarlığın temel görevi saymıştır."
+      "683 yılında İkinci Doğu Göktürk Kağanlığı'nın kurucusu Kutluk (İlteriş) Kağan'ın büyük oğlu olarak dünyaya gelen Bögü/Mo-ki-lien, amcası Kapgan Kağan döneminde henüz on dört yaşındayken 'Şad' unvanıyla Tarduş boylarının başına geçerek devlet idaresi ve askerî komutanlık tecrübesi kazandı.",
+      "716 yılında Kapgan Kağan'ın öldürülmesinin ardından devlette baş gösteren taht kavgaları ve boy isyanları sırasında kardeşi Kül Tigin'in kararlı hamlesiyle Ötüken tahtına oturdu. Bilge Vezir Tonyukuk'u başdanışman, Kül Tigin'i ise başkomutan tayin ederek dağılma noktasına gelen kağanlığı kısa sürede yeniden ayağa kaldırdı.",
+      "Hükümdarlığı boyunca Dokuz Oğuz, Karluk, Türgiş ve Kıtay boylarını yeniden merkezî otoriteye bağladı; 720 yılında Çin İmparatoru Xuanzong'un oluşturduğu çok cepheli kuşatma ittifakını Tonyukuk'un stratejik hamleleriyle bozguna uğratarak Çin ile eşit şartlarda barış ve sınır ticareti antlaşmaları imzaladı.",
+      "731 yılında kardeşi Kül Tigin'in, ardından Bilge Tonyukuk'un vefatıyla en yakın yol arkadaşlarını kaybetmesine rağmen devlet düzenini son nefesine kadar korudu ve 734 yılında zehirlenerek hayatını kaybetti; oğlu Tengri Kağan tarafından 735 yılında adına Orhun Vadisi'nde ölümsüz yazıt diktirildi."
     ],
     dusunceleri: [
-      "Bilge Kağan’a göre bir devletin bekası yalnızca kılıç gücüne değil, halk ile kağan arasındaki karşılıklı sorumluluğa ve töreye bağlılığa dayanır.",
-      "Dış politikada komşu imparatorlukların süslü sözlerine ve ipek hediyelerine aldanmamak gerektiğini vurgulayarak milletini kültürel asimilasyona karşı uyanık olmaya çağırmıştır."
+      "Bilge Kağan, devlet yönetimini hükümdar ile halk arasındaki karşılıklı sorumluluk ve sosyal refah sözleşmesi olarak tanımlamıştır. Orhun Yazıtları'nda 'aç milleti doyurdum, çıplak milleti giydirdim, az milleti çok kıldım' ifadeleriyle sosyal devlet anlayışının tarihteki en erken ve açık beyanını ortaya koymuştur.",
+      "Dış politikada komşu imparatorlukların 'tatlı sözüne ve yumuşak ipekli kumaşlarına' aldanmanın Türk boylarını bölüp kimliksizleştirdiğini vurgulamış; milletin kendi töresinden ve kutsal merkez Ötüken'den kopmadığı sürece yıkılmayacağını savunmuştur.",
+      "Hükümdarın hatalarını dahi milleti önünde açık yüreklilikle muhasebe etmesi, onun iktidarı kişisel kibir aracı değil gelecek nesillere hesap verilecek kutsal bir emanet saydığını gösterir."
     ],
     eserleri: [
       {
         tur: "Taş Yazıt • MS 735",
-        baslik: "Bilge Kağan Yazıtı",
-        aciklama: "Orhun Vadisi’nde dikilen ve Türk tarihinin, devlet felsefesinin ve millet olma bilincinin birinci ağızdan aktarıldığı anıtsal kitabe."
+        baslik: "Bilge Kağan Yazıtı (Bengü Taş)",
+        aciklama: "Orhun Vadisi'nde dikilen, Yollıg Tigin tarafından Göktürk alfabesiyle taşa kazınan ve Türk devlet felsefesi ile millet olma bilincinin birinci ağızdan aktarıldığı anıtsal kitabe."
+      },
+      {
+        tur: "Devlet İdaresi • MS 716–734",
+        baslik: "Ötüken Merkezli Sosyal Devlet ve Töre Düzeni",
+        aciklama: "Boylar arası iç çatışmaları sona erdiren, ticaret yollarını güvenceye alan ve halkın ekonomik kalkınmasını kağanlığın birincil görevi sayan idari model."
       }
     ],
     sozleri: [
       "Ey Türk! Üstte mavi gök çökmedikçe, altta yağız yer delinmedikçe, senin ilini ve töreni kim bozabilir?",
       "Türk milleti için gece uyumadım, gündüz oturmadım. Küçük kardeşim Kül Tigin ile ölesiye bitesiye çalıştım.",
-      "Titreyip kendine dön! Üstte gök basmasa, altta yer delinmese Türk milleti, ilini töreni kim bozabilirdi?"
+      "Titreyip kendine dön! Üstte gök basmasa, altta yer delinmese Türk milleti, ilini töreni kim bozabilirdi?",
+      "Aç, fakir milleti hep toplattım; fakir milleti zengin kıldım, az milleti çok kıldım.",
+      "Ötüken ormanında oturup kervanlar gönderirsen hiçbir sıkıntın olmaz; orada oturursan ebedî il tutarak yaşarsın."
     ],
     kaynakca: [
       "Muharrem Ergin, Orhun Abideleri, Boğaziçi Yayınları, İstanbul.",
       "Talat Tekin, Orhon Yazıtları, Türk Dil Kurumu Yayınları, Ankara.",
-      "Osman Fikri Sertkaya, Göktürk Tarihinin Meseleleri, TKAE Yayınları."
+      "Osman Fikri Sertkaya, Göktürk Tarihinin Meseleleri, TKAE Yayınları, Ankara.",
+      "Ahmet Taşağıl, 'Bilge Kağan', TDV İslâm Ansiklopedisi, Cilt 6."
     ]
   },
 
@@ -309,29 +373,39 @@ const SAHSIYETLER = [
     },
     anaSoz: "Türk milleti yok olmasın diye gece uyumadım, gündüz oturmadım.",
     biyografi: [
-      "684 yılında doğan Kül Tigin, henüz on altı yaşından itibaren Göktürk ordularının en ön safında savaşarak isyan eden boyları itaat altına almış ve devletin sınırlarını güvenceye kavuşturmuştur.",
-      "716 yılında ağabeyi Bilge Kağan'ın tahta geçmesini sağlayarak devleti iç karışıklıklardan kurtarmış, 731 yılındaki vefatına kadar ordunun başkomutanlığını yürütmüştür."
+      "684 yılında Kutluk (İlteriş) Kağan'ın ikinci oğlu olarak doğan Kül Tigin, babasını henüz yedi yaşındayken kaybettikten sonra amcası Kapgan Kağan'ın himayesinde bozkır savaş sanatları ve süvari disipliniyle yetişti.",
+      "Henüz on altı yaşındayken Çogay Kuzı ve Kara Kum seferlerinde ordunun ön safında çarpışarak olağanüstü cesaretiyle tanındı; Kırgız, Türgiş, Karluk ve On-Ok seferlerinde bizzat yönettiği hücumlarla Göktürk sınırlarını yeniden Altaylardan Seyhun boylarına kadar genişletti.",
+      "716 yılında Kapgan Kağan'ın ölümünün ardından baş gösteren otorite boşluğunda devletin parçalanmasını önlemek için harekete geçti; iç karışıklıkları bastırarak kendi taht hakkından feragat etti ve ağabeyi Bilge Kağan'ı tahta oturtup ordunun başkomutanlığını üstlendi.",
+      "731 yılında kırk yedi yaşında hayatını kaybeden Kül Tigin için ağabeyi Bilge Kağan tarafından 732 yılında Orhun Vadisi'nde görkemli bir anıt mezar külliyesi ve dört cepheli Bengü Taş diktirildi."
     ],
     dusunceleri: [
-      "Kül Tigin için devletin birliği her türlü şahsi makamın üzerindedir; kağanlık hakkı bulunmasına rağmen tahtı ağabeyi Bilge Kağan'a bırakarak kardeşlik ve devlet sadakatinin en büyük örneğini vermiştir.",
-      "Savaş meydanında liderin askeriyle omuz omuza çarpışması gerektiğine inanmış, bizzat yönettiği hücumlarla ordusuna cesaret vermiştir."
+      "Kül Tigin için devletin birliği ve hanedan içi nizam, her türlü şahsi iktidar arzusunun üzerindedir. Askerî gücün tamamını elinde bulundurmasına rağmen tahtı ağabeyi Bilge Kağan'a devretmesi, Türk devlet geleneğinde meşruiyet ve kardeşlik sadakatinin en yüksek örneğini oluşturur.",
+      "Savaş meydanında komutanın geride duran bir izleyici değil, ordusunun en önünde tehlikeyi ilk göğüsleyen önder olması gerektiğine inanmış; yazıtında bizzat bindiği savaş atlarının adlarıyla anılacak kadar cephede çarpışmıştır.",
+      "Milletin bağımsızlığını korumanın yolunu sürekli teyakkuzda olmakta, iç fitneye fırsat vermemekte ve töreye sıkı sıkıya bağlı kalmakta görmüştür."
     ],
     eserleri: [
       {
         tur: "Taş Yazıt • MS 732",
         baslik: "Kül Tigin Yazıtı",
-        aciklama: "Ağabeyi Bilge Kağan tarafından Kül Tigin'in kahramanlıklarını ve Türk milletine bırakılan tarihi öğütleri ölümsüzleştirmek için diktirilen anıt."
+        aciklama: "Bilge Kağan tarafından kardeşi Kül Tigin'in kahramanlıklarını ve Türk milletine bırakılan tarihi uyarıları ölümsüzleştirmek amacıyla diktirilen 3,75 metre yüksekliğindeki anıt."
+      },
+      {
+        tur: "Askerî Liderlik • MS 700–731",
+        baslik: "İkinci Göktürk Ordusu Başkomutanlığı",
+        aciklama: "Kögmen Dağları kış geçişi ve Bolçu Meydan Muharebesi gibi zorlu seferlerde uygulanan yüksek manevra ve baskın harekâtları."
       }
     ],
     sozleri: [
       "Türk milleti yok olmasın diye gece uyumadım, gündüz oturmadım.",
       "Bozkırın birliği bozulmadıkça hiçbir güç Türk yurdunu sarsamaz.",
-      "Devlet için at sırtında geçen ömür, milletin ebedi hürriyetinin teminatıdır."
+      "Devlet için at sırtında geçen ömür, milletin ebedî hürriyetinin teminatıdır.",
+      "Kardeş kardeşe omuz verdikçe Ötüken'in sancağı asla yere düşmez."
     ],
     kaynakca: [
       "Muharrem Ergin, Orhun Abideleri, Boğaziçi Yayınları, İstanbul.",
       "Ahmet Taşağıl, Gök-Türkler III, Türk Tarih Kurumu Yayınları, Ankara.",
-      "V. Thomsen, Orhon Yazıtları Araştırmaları, Türk Dil Kurumu Yayınları."
+      "V. Thomsen, Orhon Yazıtları Araştırmaları, Türk Dil Kurumu Yayınları, Ankara.",
+      "Osman Fikri Sertkaya, 'Kül Tigin', TDV İslâm Ansiklopedisi, Cilt 26."
     ]
   },
 
@@ -357,29 +431,40 @@ const SAHSIYETLER = [
     },
     anaSoz: "Devleti ayakta tutan temel direk adalettir.",
     biyografi: [
-      "1017 yılında Balasagun'da doğan Yusuf Has Hacib, iyi bir eğitim aldıktan sonra 1069–1070 yıllarında Kâşgar'da tamamladığı Kutadgu Bilig adlı eserini Karahanlı hükümdarı Tavgaç Buğra Han'a sunmuştur.",
-      "Eserinin derinliği sebebiyle hükümdar tarafından kendisine 'Has Hacib' (başmabeyinci) unvanı verilmiş ve devletin en yüksek istişare makamına getirilmiştir."
+      "1017 yılında Karahanlıların önemli kültür merkezlerinden Balasagun'da seçkin bir ailede dünyaya gelen Yusuf Has Hacib; Arapça, Farsça, felsefe, matematik, astronomi ve siyaset ilimlerinde derin bir medrese eğitimi aldı.",
+      "Türk devlet geleneği ile İslam medeniyetinin ahlak ve hukuk ilkelerini birleştiren bir siyaset felsefesi eseri yazmaya karar vererek çalışmasına memleketi Balasagun'da başladı; ardından dönemin ilim başkenti Kâşgar'a giderek eserini on sekiz aylık yoğun bir emeğin sonunda 1069–1070 yıllarında tamamladı.",
+      "Hazırladığı 'Kutadgu Bilig' (Mutluluk Veren Bilgi) adlı eseri Karahanlı hükümdarı Tavgaç Uluğ Buğra Han'a sundu. Hükümdar, eserin edebi ve felsefi derinliğinden etkilenerek kendisine 'Has Hacib' (başmabeyinci / saray nazırı) unvanını verdi ve onu devletin en yüksek istişare makamına getirdi.",
+      "Kâşgar sarayında hem devlet işlerinde başdanışmanlık yapmış hem de ilim halkalarına rehberlik etmiş; 1077 yılı civarında Kâşgar'da vefat etmiştir."
     ],
     dusunceleri: [
-      "Yusuf Has Hacib'e göre devlet yönetimi dört temel değer üzerine kuruludur: Adalet (Kün Togdı), Saadet/Devlet (Ay Toldı), Akıl (Ögdülmiş) ve Akıbet/Kanaat (Odgurmış).",
-      "Hükümdarın halka karşı şefkatli, kanun önünde adil ve ilim ehline hürmetkâr olması gerektiğini savunarak birey ile devlet arasındaki ahlaki sözleşmeyi ortaya koymuştur."
+      "Yusuf Has Hacib'e göre hem bireyin dünya-ahiret mutluluğu hem de devletin kalıcılığı dört temel ilkenin uyumuna dayanır: Adalet/Kanun (Kün Togdı), Saadet/Devlet (Ay Toldı), Akıl/Bilgi (Ögdülmiş) ve Akıbet/Kanaat (Odgurmış). Eserini bu dört sembolik karakter arasındaki felsefi diyaloglar üzerine kurmuştur.",
+      "Kanun (töre) kavramını hükümdarın dahi üstünde tutmuş; güneşe benzettiği adaletin zengin-fakir, güçlü-zayıf ayrımı yapmadan herkese eşit ışık vermesi gerektiğini vurgulamıştır.",
+      "Halkın hükümdar üzerinde 'huzur, güvenlik ve adil para/vergi düzeni' hakkı bulunduğunu belirterek, devletin varlık sebebini tebaanın refahına bağlayan erken bir toplumsal sözleşme kuramı geliştirmiştir."
     ],
     eserleri: [
       {
-        tur: "Siyasetname & Mesnevi • 1069",
+        tur: "Siyasetname & Felsefi Mesnevi • 1069–1070",
         baslik: "Kutadgu Bilig",
-        aciklama: "6645 beyitten oluşan, Türk-İslam edebiyatının bilinen ilk siyasetnamesi ve devlet felsefesi şaheseri."
+        aciklama: "6645 beyit ve 173 dörtlükten oluşan; Karahanlı Türkçesiyle kaleme alınmış, Türk-İslam edebiyatının bilinen ilk siyasetnamesi ve devlet felsefesi şaheseri."
+      },
+      {
+        tur: "Devlet İdaresi • 1070–1077",
+        baslik: "Karahanlı Saray Başmabeyinciliği (Has Haciblik)",
+        aciklama: "Hükümdar ile halk ve bürokrasi arasındaki adalet, protokol ve istişare mekanizmasını temsil eden yüksek devlet görevi."
       }
     ],
     sozleri: [
       "Devleti ayakta tutan temel direk adalettir.",
       "Akıl senin için iyi ve yeminli bir dosttur; bilgi senin için çok merhametli bir kardeştir.",
-      "İnsan iki şeyle ölümsüzleşir: Biri iyi nam, biri güzel söz."
+      "İnsan iki şeyle ölümsüzleşir: Biri iyi nam, biri güzel söz.",
+      "Memleket tutmak için çok asker ve ordu lazımdır; askeri beslemek için de çok mal ve servete ihtiyaç vardır. Bu malı elde etmek için halkın zengin olması gerekir; halkın zengin olması için de doğru kanunlar konulmalıdır.",
+      "Bilgisiz insan kör gibidir; bilgi meşalesini yak ki yolunu bulasın."
     ],
     kaynakca: [
       "Reşit Rahmeti Arat, Kutadgu Bilig I-II-III, Türk Dil Kurumu Yayınları, Ankara.",
       "Halil İnalcık, Kutadgu Bilig'de Türk ve İran Siyaset Nazariye ve Gelenekleri, Türk Kültürü Araştırmaları.",
-      "Mustafa Kaçalin, 'Yûsuf Has Hâcib', TDV İslâm Ansiklopedisi, Cilt 44."
+      "Mustafa Kaçalin, 'Yûsuf Has Hâcib', TDV İslâm Ansiklopedisi, Cilt 44.",
+      "İbrahim Kafesoğlu, Kutadgu Bilig ve Kültür Tarihimizdeki Yeri, Kültür Bakanlığı Yayınları."
     ]
   },
 
@@ -405,29 +490,40 @@ const SAHSIYETLER = [
     },
     anaSoz: "Türk dilini öğreniniz; çünkü onların uzun sürecek bir saltanatları vardır.",
     biyografi: [
-      "11. yüzyılda Karahanlı hanedanına mensup bir ailede yetişen Kâşgarlı Mahmud, iyi bir medrese eğitiminin ardından Türk illerini boy boy gezerek lehçeleri, atasözlerini, destan parçalarını ve halk kültürünü yerinde derlemiştir.",
-      "Bağdat’ta kaleme aldığı ölümsüz eseriyle Türkçenin Arapça ile yarışabilecek zenginlikte ve köklü bir medeniyet dili olduğunu ilmi delilleriyle ortaya koymuştur."
+      "11. yüzyılın ilk yarısında Karahanlı hanedanına mensup Barsganlı Hüseyin bin Muhammed'in oğlu olarak dünyaya gelen Kâşgarlı Mahmud, Kâşgar medreselerinde döneminin en kapsamlı dil, edebiyat ve İslami ilimler eğitimini aldı.",
+      "Selçuklu fetihleriyle Türklerin İslam dünyasının siyasi liderliğini üstlendiği bir çağda, Türkçenin zenginliğini ve gramer kurallarını ortaya koymak amacıyla yıllar süren bir saha araştırmasına çıktı; Seyhun boylarından bozkırlara, şehirlerden obalara kadar Türk boylarının yaşadığı coğrafyaları gezerek lehçeleri, atasözlerini (sav), şiirleri (koşuk) ve ağıtları (sagu) bizzat derledi.",
+      "Daha sonra dönemin ilim ve hilafet merkezi Bağdat'a giderek 25 Ocak 1072'de yazımına başladığı 'Dîvânü Lugâti't-Türk' adlı eserini dört kez gözden geçirip 10 Şubat 1074 tarihinde tamamladı ve Abbasi Halifesi Muktedî-Biemrillâh'a sundu.",
+      "Ömrünün son yıllarında memleketi Kâşgar yakınlarındaki Opal kasabasına dönerek kurduğu Mahmudiye Medresesi'nde öğrenci yetiştirdi ve 1102 yılı civarında burada vefat etti."
     ],
     dusunceleri: [
-      "Kâşgarlı Mahmud, dili bir milletin hafızası ve kimliğinin ana taşıyıcısı olarak görür; kelimelerin yalnızca sözlük anlamını değil, kullanıldığı coğrafyayı ve toplumsal hayatı da kayıt altına alır.",
-      "Eğitimde somut örnekler, atasözleri ve şiirler üzerinden öğretimi esas alarak dil bilgisini yaşayan kültürle birleştirmiştir."
+      "Kâşgarlı Mahmud, dili yalnızca bir iletişim aracı değil, bir milletin tarihî hafızası, dünya görüşü ve ortak kimliğinin ana taşıyıcısı olarak görür. Kelimeleri açıklarken yalnızca sözlük karşılığı vermekle yetinmemiş; o kelimenin hangi boyda nasıl telaffuz edildiğini, hangi atasözü ve destan parçasında geçtiğini, hatta dönemin giyim, yemek, tıp ve savaş kültürünü ansiklopedik bir titizlikle kaydetmiştir.",
+      "Arapça ile Türkçeyi 'yarış atları gibi at başı giden' iki büyük dil olarak tanımlayarak Türkçenin bilim ve edebiyat dili olarak yeterliliğini karşılaştırmalı dil bilimi yöntemiyle ispatlamıştır.",
+      "Eserinin sonuna eklediği renkli ve dairevî dünya haritasıyla Türk illerini merkez alarak coğrafya bilimini dil ve kültür araştırmalarıyla bütünleştirmiştir."
     ],
     eserleri: [
       {
-        tur: "Ansiklopedik Sözlük • 1072–1074",
+        tur: "Ansiklopedik Sözlük & Dil Bilimi • 1072–1074",
         baslik: "Dîvânü Lugâti't-Türk",
-        aciklama: "Türkçenin bilinen ilk sözlüğü, dil bilgisi kitabı, halk edebiyatı antolojisi ve ilk Türk dünyası haritasını barındıran temel başvuru eseri."
+        aciklama: "Sekiz bini aşkın Türkçe madde başı, lehçe karşılaştırmaları, halk edebiyatı örnekleri ve bilinen ilk Türk dünyası haritasını içeren temel başvuru kaynağı."
+      },
+      {
+        tur: "Gramer İncelemesi • 11. Yüzyıl",
+        baslik: "Kitâbü Cevâhiri'n-Nahv fî Lugâti't-Türk",
+        aciklama: "Kâşgarlı Mahmud'un Dîvân'da atıfta bulunduğu, Türk dilinin sözdizimi ve gramer kurallarını müstakil olarak inceleyen dil bilgisi eseri."
       }
     ],
     sozleri: [
       "Türk dilini öğreniniz; çünkü onların uzun sürecek bir saltanatları vardır.",
       "Erdemin başı dildir.",
-      "Kuş kanadı ile, er atı ile."
+      "Kuş kanadı ile, er atı ile.",
+      "Türk lehçelerinin her birini en duru kaynağından dinleyip kayda geçirdim ki bu kitap ebedî bir yadigâr kalsın.",
+      "Ağılda oğlak doğsa ovada otu biter."
     ],
     kaynakca: [
       "Besim Atalay, Divanü Lûgat-it-Türk Tercümesi I-IV, Türk Dil Kurumu Yayınları, Ankara.",
-      "Ahmet Bican Ercilasun - Ziyat Akkoyunlu, Kâşgarlı Mahmud: Dîvânu Lugâti't-Türk, TDK Yayınları.",
-      "Mustafa S. Kaçalin, 'Kâşgarlı Mahmud', TDV İslâm Ansiklopedisi, Cilt 25."
+      "Ahmet Bican Ercilasun - Ziyat Akkoyunlu, Kâşgarlı Mahmud: Dîvânu Lugâti't-Türk, TDK Yayınları, Ankara.",
+      "Mustafa S. Kaçalin, 'Kâşgarlı Mahmud', TDV İslâm Ansiklopedisi, Cilt 25.",
+      "Reşat Genç, Kâşgarlı Mahmud'a Göre XI. Yüzyılda Türk Dünyası, TKAE Yayınları, Ankara."
     ]
   },
 
@@ -453,29 +549,39 @@ const SAHSIYETLER = [
     },
     anaSoz: "İlim ve sanat ehli olmayan bir saray, ruhsuz bir bedene benzer.",
     biyografi: [
-      "998 yılında Gazne tahtına oturan Gazneli Mahmud, Türk-İslam tarihinde 'Sultan' unvanını kullanan ilk hükümdar olmuş ve devletini Horasan'dan Kuzey Hindistan'a uzanan büyük bir imparatorluğa dönüştürmüştür.",
-      "Hindistan üzerine düzenlediği on yedi seferle İslamiyet'in bölgede yayılmasına öncülük ederken, Gazne şehrini devrin en parlak kültür ve mimari merkezlerinden biri haline getirmiştir."
+      "971 yılında Gazne'de Sebük Tegin'in büyük oğlu olarak dünyaya gelen Mahmud, genç yaşından itibaren babasıyla birlikte Horasan ve Hindistan seferlerine katılarak askerî sevk ve idarede yetişti; 998 yılında kardeşini bertaraf ederek Gazneli tahtına oturdu.",
+      "999 yılında Sâmânî Devleti'nin yıkılmasının ardından Horasan'a hâkim olarak Abbasi Halifesi Kâdir-Billâh'tan 'Yemînü'd-Devle' unvanını aldı ve Türk-İslam tarihinde 'Sultan' unvanını kullanan ilk hükümdar oldu.",
+      "1001–1026 yılları arasında Kuzey Hindistan üzerine düzenlediği on yedi büyük seferle Pencap ve Ganj havzasına kadar ilerledi; böylece İslamiyet'in Hindistan alt kıtasında kalıcı biçimde yayılmasının yolunu açtı.",
+      "1030 yılındaki vefatına kadar sınırları Maveraünnehir'den İran'a ve Kuzey Hindistan'a uzanan büyük bir imparatorluk yönetti; başkent Gazne'yi medreseler, kütüphaneler, camiler ve su kemerleriyle donattı."
     ],
     dusunceleri: [
-      "Gazneli Mahmud, askeri fetihlerin ancak ilim ve kültür yatırımlarıyla kalıcı olabileceğine inanmış; sarayında Bîrûnî ve Firdevsî gibi devrin en büyük âlim ve şairlerini himaye etmiştir.",
-      "Devlet idaresinde mutlak adaleti ve güçlü merkezi otoriteyi savunarak tebaanın güvenliğini her şeyin önünde tutmuştur."
+      "Gazneli Mahmud, askerî zaferlerin ancak güçlü bir kültür ve ilim hamiliğiyle medeniyete dönüşebileceğine inanmış; sarayında Bîrûnî, Firdevsî, Unsurî ve Utbî gibi devrin en büyük âlim ve şairlerini himaye etmiştir.",
+      "Hindistan seferleri sırasında dahi Bîrûnî'nin Hint bilimi, astronomisi ve felsefesi üzerine araştırma yapmasına imkân tanıyarak bilimsel merakı desteklemiştir.",
+      "Devlet idaresinde merkezî otoriteyi, düzenli istihbarat teşkilatını (sâhib-i berîd) ve hukuk önünde eşitliği esas almış; halkın şikâyetlerini doğrudan dinleyen adalet divanları kurmuştur."
     ],
     eserleri: [
       {
         tur: "Kültür & İlim Himayesi • MS 998–1030",
         baslik: "Gazne İlim ve Sanat Akademisi",
-        aciklama: "Bîrûnî başta olmak üzere yüzlerce bilim insanı ve şairin eser verdiği, kütüphaneler ve medreselerle donatılmış kültür merkezi."
+        aciklama: "Bîrûnî başta olmak üzere dört yüze yakın âlim ve şairin eser verdiği, zengin kütüphanelerle donatılmış kültür merkezi."
+      },
+      {
+        tur: "Mimari & Şehircilik • MS 1018",
+        baslik: "Arûsü'l-Felek Camii ve Gazne İmarı",
+        aciklama: "Döneminin en görkemli mimari yapılarından biri olan Arûsü'l-Felek Camii, medreseler ve sulama bentleriyle Gazne'nin mimari dönüşümü."
       }
     ],
     sozleri: [
       "İlim ve sanat ehli olmayan bir saray, ruhsuz bir bedene benzer.",
       "Adalet mülkün ve sultanlığın en sağlam kalesidir.",
-      "Zafer ancak sabır, disiplin ve kararlılıkla kazanılır."
+      "Zafer ancak sabır, disiplin ve kararlılıkla kazanılır.",
+      "Hükümdar, tebaasının geceleri evinde korkusuzca uyumasından sorumludur."
     ],
     kaynakca: [
       "Erdoğan Merçil, Gazneliler Devleti Tarihi, Türk Tarih Kurumu Yayınları, Ankara.",
       "C. E. Bosworth, The Ghaznavids: Their Empire in Afghanistan and Eastern Iran, Edinburgh University Press.",
-      "Abdülkerim Özaydın, 'Mahmûd-ı Gaznevî', TDV İslâm Ansiklopedisi, Cilt 27."
+      "Abdülkerim Özaydın, 'Mahmûd-ı Gaznevî', TDV İslâm Ansiklopedisi, Cilt 27.",
+      "Muhammed Nâzım, The Life and Times of Sultan Mahmud of Ghazna, Cambridge University Press."
     ]
   },
 
@@ -501,29 +607,39 @@ const SAHSIYETLER = [
     },
     anaSoz: "Kendime bir saray yapıp yanında bir mescit inşa etmezsem Allah'tan hayâ ederim.",
     biyografi: [
-      "990 yılı civarında dünyaya gelen Tuğrul Bey, kardeşi Çağrı Bey ile birlikte Oğuz boylarını Horasan'da teşkilatlandırarak 23 Mayıs 1040 tarihinde Dandanakan Meydan Muharebesi'ni kazanmış ve Büyük Selçuklu Devleti'ni resmen kurmuştur.",
-      "1055 yılında Bağdat'a girerek Abbasi Halifeliğini Büveyhî baskısından kurtarmış; kendisine 'Doğunun ve Batının Sultanı' unvanı tevcih edilerek Türk-İslam dünyasının siyasi liderliğini üstlenmiştir."
+      "990 yılı civarında Oğuzların Kınık boyuna mensup Mikâil'in oğlu olarak dünyaya gelen Tuğrul Bey, dedesi Selçuk Bey ve kardeşi Çağrı Bey ile birlikte Maveraünnehir'den Horasan'a uzanan zorlu yurt arayışı sürecinde boylarını teşkilatlandırdı.",
+      "1035 yılında Horasan'a geçerek Nesa ve Serahs zaferlerini kazandı; 1038'de Nişabur'a girerek adına ilk hutbeyi okuttu ve 23 Mayıs 1040 tarihinde Gazneli Sultanı Mesud'u Dandanakan Meydan Muharebesi'nde kesin bir yenilgiye uğratarak Büyük Selçuklu Devleti'ni resmen kurdu.",
+      "Kurultay kararının ardından batıya yönelerek İran ve Azerbaycan'ı fethetti; kardeşi Çağrı Bey ve Selçuklu şehzadelerini Anadolu üzerine keşif ve fetih akınlarıyla görevlendirerek Türkleşme sürecini başlattı.",
+      "1055 yılında Abbasi Halifesi Kâim-Biemrillâh'ın daveti üzerine Bağdat'a girerek Büveyhî baskısına son verdi; halife tarafından iki taç giydirilerek 'Rüknü'd-Dünyâ ve'd-Dîn' ve 'Doğunun ve Batının Sultanı' unvanlarıyla İslam dünyasının siyasi lideri ilan edildi ve 1063 yılında Rey'de vefat etti."
     ],
     dusunceleri: [
-      "Tuğrul Bey, göçebe Türkmen topluluklarını yerleşik devlet disiplinine zarar vermeden yeni yurtlara yönlendirmiş; hem Anadolu akınlarının önünü açmış hem de şehirlerin imarını korumuştur.",
-      "İktidarın meşruiyetini adalet, dindarlık ve imar faaliyetlerinde görmüştür."
+      "Tuğrul Bey, göçebe Türkmen kitlelerinin enerjisini yerleşik şehir ve tarım hayatına zarar vermeden stratejik sınır bölgelerine (özellikle Anadolu'ya) yönlendirerek hem devlet içi düzeni hem de fetih dinamizmini korumuştur.",
+      "Türk devlet geleneğindeki kardeşlik dayanışması ve istişare kültürünü Çağrı Bey ile kurduğu kusursuz iş birliğiyle yaşatmış; kendi çocuğu olmadığı için yeğeni Alparslan'ı veliaht tayin ederek hanedan birliğini güvenceye almıştır.",
+      "Fethedilen şehirlerin imarını, adaletli vergilendirmeyi ve ilim kurumlarının inşasını hükümdarlığın temel görevi saymıştır."
     ],
     eserleri: [
       {
         tur: "Devlet Kuruluşu • 1040",
         baslik: "Büyük Selçuklu İmparatorluk Teşkilatı",
-        aciklama: "Türk devlet geleneği ile İslam hukuk ve idare kurumlarını sentezleyen, Rey ve İsfahan merkezli devlet yapısı."
+        aciklama: "Türk devlet geleneği ile İslam hukuk ve idare kurumlarını sentezleyen; Rey ve İsfahan merkezli büyük cihan devleti yapısı."
+      },
+      {
+        tur: "Siyasi Vizyon • 1040–1063",
+        baslik: "Anadolu Fetih Stratejisi ve Bağdat Himayesi",
+        aciklama: "Türkmen boylarını Anadolu'ya yönlendiren iskân siyaseti ile Abbasi Halifeliğini siyasi baskıdan kurtaran koruyucu liderlik."
       }
     ],
     sozleri: [
       "Kendime bir saray yapıp yanında bir mescit inşa etmezsem Allah'tan hayâ ederim.",
       "Birlik içinde hareket eden oklar kırılmaz; dağılan boylar ise rüzgâra kapılır.",
-      "Fethedilen şehirleri yağmalamak değil, imar edip adaletle yaşatmak esastır."
+      "Fethedilen şehirleri yağmalamak değil, imar edip adaletle yaşatmak esastır.",
+      "Halkın duası ve adaletin nuru, sultanın ordusundan daha güçlü bir kalkandır."
     ],
     kaynakca: [
       "Osman Turan, Selçuklular Tarihi ve Türk-İslâm Medeniyeti, Ötüken Neşriyat, İstanbul.",
       "Faruk Sümer, Oğuzlar (Türkmenler), Türk Dünyası Araştırmaları Vakfı, İstanbul.",
-      "Mehmet Altay Köymen, Büyük Selçuklu İmparatorluğu Tarihi, TTK Yayınları, Ankara."
+      "Mehmet Altay Köymen, Büyük Selçuklu İmparatorluğu Tarihi I: Kuruluş Devri, TTK Yayınları, Ankara.",
+      "Ali Sevim, 'Tuğrul Bey', TDV İslâm Ansiklopedisi, Cilt 41."
     ]
   },
 
@@ -534,10 +650,10 @@ const SAHSIYETLER = [
     kategoriler: ["Devlet Adamları", "Komutanlar"],
     altBaslik: "Malazgirt Zaferi ile Anadolu'nun kapılarını Türklere açan Büyük Selçuklu hükümdarı",
     gorsel: "alparslan.png",
-    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%231B627D' d='M245 65 C300 65 330 110 320 170 L345 390 L190 390 L215 170 C205 115 220 65 245 65 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><circle cx='255' cy='115' r='48' fill='%231B627D'/><path fill='%231B627D' d='M185 390 L215 180 L295 180 L325 390 Z'/></svg>",
     sahneGorsel: "alparslan-sahne.jpg",
     sahneAciklama: "26 Ağustos 1071 Malazgirt Ovası ve Hilal Taktiği ile kazanılan tarihi zafer",
-    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E3ECEF'/><path d='M0 195 Q240 165 480 195 T720 180 L720 260 L0 260 Z' fill='%23B4CAD2'/></svg>",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E3ECEF'/><path d='M0 200 Q360 150 720 200 L720 260 L0 260 Z' fill='%231B627D' opacity='0.22'/></svg>",
     tema: {
       arkaPlan: "#EEF3F5",
       solPanel: "#E2EBEF",
@@ -549,29 +665,39 @@ const SAHSIYETLER = [
     },
     anaSoz: "Size öyle bir vatan aldım ki ebediyen sizin olacaktır.",
     biyografi: [
-      "1064 yılında Büyük Selçuklu tahtına çıkan Sultan Alparslan, Ani ve Kars kalelerini fethederek Anadolu'ya yönelik stratejik adımlar atmış, 26 Ağustos 1071'de Malazgirt Meydan Muharebesi'nde Bizans ordusunu yenilgiye uğratmıştır.",
-      "Zaferin ardından komutanlarını Anadolu'nun fethi ve imarıyla görevlendirerek Türkiye tarihinin temellerini atmıştır."
+      "1029 yılında Çağrı Bey'in oğlu olarak dünyaya gelen Muhammed Alparslan, gençlik yıllarından itibaren Horasan valiliği görevini üstlenerek devlet idaresi ve sınır savunmasında yetişti. Amcası Tuğrul Bey'in 1063 yılındaki vefatının ardından veziri Nizamülmülk'ün desteğiyle taht mücadelesini kazanarak 1064 yılında Büyük Selçuklu tahtına oturdu.",
+      "İktidarının ilk yılında Kafkasya ve Doğu Anadolu üzerine sefer düzenleyerek o güne dek aşılamaz sayılan Ani Kalesi ile Kars'ı fethetti; bu başarısı üzerine Abbasi Halifesi tarafından kendisine 'Ebü'l-Feth' (Fetihlerin Babası) unvanı verildi. Ardından Kirman, Fars ve Maveraünnehir bölgelerinde merkezî otoriteyi pekiştirerek imparatorluğun iç bütünlüğünü sağladı.",
+      "Bizans İmparatoru IV. Romen Diyojen'in büyük bir orduyla Doğu Anadolu'ya ilerlemesi üzerine Mısır seferini yarıda kesip süratle kuzeye yöneldi. 26 Ağustos 1071 Cuma günü Malazgirt Ovası'nda uyguladığı sahte ricat ve hilal taktiğiyle kendisinden sayıca çok üstün olan Bizans ordusunu kuşatarak kesin bir zafer kazandı ve İmparator Diyojen'i esir aldı.",
+      "Zaferin hemen ardından komutanlarını Anadolu'nun fethi ve iskânıyla görevlendirerek Artuklu, Saltuklu, Mengüceklı ve Danişmendli beyliklerinin kuruluş sürecini başlattı. 1072 yılında Karahanlılar üzerine düzenlediği Maveraünnehir seferi sırasında Berzem Kalesi komutanı Yusuf el-Hârizmî'nin saldırısı sonucu ağır yaralanarak şehit düştü."
     ],
     dusunceleri: [
-      "Sultan Alparslan, savaş meydanında askeriyle aynı kefeni giyip aynı safta çarpışmayı liderliğin gereği görmüş; zaferden sonra esir düşen Bizans İmparatoru Romen Diyojen'e gösterdiği insani muameleyle Türk devlet geleneğinin asaletini sergilemiştir.",
-      "Veziri Nizamülmülk ile birlikte kurduğu Nizamiye Medreseleri aracılığıyla ilmi hayatı devlet güvencesi altına almıştır."
+      "Sultan Alparslan, komutanlık makamını askerlerinden ayrıcalıklı bir üstünlük alanı değil, ortak kader ve fedakârlık sorumluluğu olarak görmüştür. Malazgirt Meydan Muharebesi öncesinde beyaz elbisesini giyip atının kuyruğunu bağlayarak ordusunun en önünde çarpışmaya girmesi, liderlikte güven ve cesaretin somut göstergesidir.",
+      "Zafer sonrasında esir düşen Bizans İmparatoru Romen Diyojen'i bağışlayıp kendisine hükümdarlara yakışır biçimde muamele etmesi, Türk devlet geleneğindeki merhamet, hukuk ve diplomasi asaletini ortaya koyar.",
+      "Askerî fetihlerin kalıcı olabilmesi için ilim ve düşünce hayatının kurumsallaşması gerektiğine inanmış; veziri Nizamülmülk ile birlikte Bağdat başta olmak üzere büyük şehirlerde Nizamiye Medreselerini kurdurarak yükseköğretimi devlet himayesine almıştır."
     ],
     eserleri: [
       {
-        tur: "Yükseköğretim Kurumu • 1067",
-        baslik: "Nizamiye Medreseleri",
-        aciklama: "Bağdat başta olmak üzere imparatorluğun dört bir yanında kurulan ve döneminin ilk kapsamlı üniversite teşkilatı sayılan eğitim kurumları."
+        tur: "Eğitim & Bilim Kurumu • 1067",
+        baslik: "Nizamiye Medreseleri Teşkilatı",
+        aciklama: "İmparatorluğun başlıca merkezlerinde açılan, öğrencilere ücretsiz eğitim ve barınma imkânı sunan, döneminin ilk sistemli yükseköğretim ağı."
+      },
+      {
+        tur: "Tarihî Dönüm Noktası • 26 Ağustos 1071",
+        baslik: "Malazgirt Zaferi ve Anadolu'nun Yurt Edinilmesi",
+        aciklama: "Anadolu'nun siyasi ve kültürel çehresini kalıcı biçimde değiştiren, Türkmen boylarının Anadolu'ya yerleşmesini sağlayan askerî ve stratejik harekât."
       }
     ],
     sozleri: [
       "Size öyle bir vatan aldım ki ebediyen sizin olacaktır.",
       "Bugün burada ne emreden bir sultan ne de emir alan bir asker vardır; ben de sizlerden biri olarak sizinle birlikte savaşacağım.",
-      "Adaletle hükmetmeyen sultanın saltanatı uzun sürmez."
+      "Adaletle hükmetmeyen sultanın saltanatı uzun sürmez.",
+      "Düşmanımız ne kadar kalabalık olursa olsun, birliğimiz ve inancımız bozulmadıkça zafer bizimdir."
     ],
     kaynakca: [
       "İbrahim Kafesoğlu, 'Alparslan', TDV İslâm Ansiklopedisi, Cilt 2.",
-      "Faruk Sümer - Ali Sevim, İslâm Kaynaklarına Göre Malazgirt Savaşı, TTK Yayınları, Ankara.",
-      "Osman Turan, Selçuklular Tarihi ve Türk-İslâm Medeniyeti, Ötüken Neşriyat."
+      "Faruk Sümer - Ali Sevim, İslâm Kaynaklarına Göre Malazgirt Savaşı, Türk Tarih Kurumu Yayınları, Ankara.",
+      "Osman Turan, Selçuklular Tarihi ve Türk-İslâm Medeniyeti, Ötüken Neşriyat, İstanbul.",
+      "Mehmet Altay Köymen, Büyük Selçuklu İmparatorluğu Tarihi: Alp Arslan ve Zamanı, TTK Yayınları, Ankara."
     ]
   },
 
@@ -582,10 +708,10 @@ const SAHSIYETLER = [
     kategoriler: ["Devlet Adamları", "Komutanlar"],
     altBaslik: "Büyük Selçuklu Devleti'ni sınırları ve medeniyet hamleleriyle zirveye taşıyan hükümdar",
     gorsel: "meliksah.png",
-    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%231E6B7B' d='M245 65 C300 65 330 110 320 170 L345 390 L190 390 L215 170 C205 115 220 65 245 65 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><circle cx='255' cy='115' r='48' fill='%231E6B7B'/><path fill='%231E6B7B' d='M185 390 L215 180 L295 180 L325 390 Z'/></svg>",
     sahneGorsel: "meliksah-sahne.jpg",
     sahneAciklama: "İsfahan Rasathanesi, Celâlî Takvimi ve Büyük Selçuklu'nun en geniş sınırları",
-    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E3ECEE'/><circle cx='360' cy='115' r='64' fill='none' stroke='%231E6B7B' stroke-width='3'/></svg>",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E3ECEE'/><circle cx='360' cy='125' r='62' fill='none' stroke='%231E6B7B' stroke-width='3'/></svg>",
     tema: {
       arkaPlan: "#EEF3F4",
       solPanel: "#E2EAEC",
@@ -597,29 +723,39 @@ const SAHSIYETLER = [
     },
     anaSoz: "Devletin sınırları kılıçla çizilir, ancak ilim ve adaletle korunur.",
     biyografi: [
-      "1072 yılında babası Sultan Alparslan'ın vefatının ardından tahta çıkan Melikşah, Büyük Selçuklu İmparatorluğu'na en parlak devrini yaşatarak sınırları Kaşgar'dan Akdeniz kıyılarına kadar ulaştırmıştır.",
-      "Ülke genelinde kervansaraylar, köprüler, hastaneler ve medreseler inşa ettirerek ticaret yollarını güvenli hale getirmiş ve halkın refah seviyesini yükseltmiştir."
+      "1055 yılında İsfahan'da Sultan Alparslan'ın oğlu olarak doğan Celâlüddevle Melikşah, çocukluk ve gençlik yıllarında babasının seferlerine katılarak devlet tecrübesi kazandı. 1072 yılında babasının şehit düşmesinin ardından henüz on yedi yaşındayken Büyük Selçuklu tahtına çıktı ve amcası Kavurd'un isyanını bastırarak iç birliği sağladı.",
+      "Yirmi yıllık saltanatı boyunca Büyük Selçuklu İmparatorluğu'na siyasi, askerî ve kültürel açıdan en parlak devrini yaşattı. Doğuda Karahanlıları itaat altına alıp sınırları Kaşgar ve Çin hududuna kadar genişletirken, batıda Suriye, Filistin, Hicaz ve Yemen'de Selçuklu hâkimiyetini tesis etti.",
+      "Süleyman Şah'ın İznik merkezli Anadolu fetihlerini destekleyerek Türk varlığının Marmara kıyılarına ulaşmasını sağladı; kendisi de bizzat ordusuyla Suriye üzerinden Akdeniz kıyılarına ulaşarak kılıcını denize daldırdı ve sembolik olarak cihan hâkimiyetini ilan etti.",
+      "Ülke genelinde kervansaraylar, köprüler, sulama kanalları, hastaneler ve medreseler inşa ettirerek ticaret yollarını güvenli hale getirdi; 1092 yılında Bağdat'ta hayatını kaybettiğinde arkasında üç kıtaya yayılan müreffeh bir imparatorluk bıraktı."
     ],
     dusunceleri: [
-      "Melikşah, devlet yönetiminde liyakatli vezirlerle istişareye ve bilimsel çalışmalara büyük önem vermiş; Ömer Hayyam başkanlığındaki astronomi heyetine İsfahan Rasathanesi'ni kurdurmuştur.",
-      "İktidarın halkın huzuru için var olduğuna inanmış, haksız vergileri kaldırarak sosyal adaleti güçlendirmiştir."
+      "Melikşah, güçlü bir devletin yalnızca askerî başarılarla değil, bilimsel araştırmalar ve bayındırlık yatırımlarıyla kalıcı olabileceğine inanmıştır. Ömer Hayyam ve devrin önde gelen astronomlarını İsfahan'da toplayarak kurdurduğu rasathanede güneş yılı esaslı Celâlî Takvimi'ni hazırlatması, bilime verdiği kurumsal desteğin en somut kanıtıdır.",
+      "Devlet idaresinde tecrübeli veziri Nizamülmülk ile kurduğu uyum sayesinde liyakat temelli bürokrasiyi güçlendirmiş; ülkede asayişi bozan eşkıyalığı ortadan kaldırarak tüccar ve yolcular için güvenli bir ekonomi ortamı oluşturmuştur.",
+      "İktidarın halkın refahı için var olduğunu savunarak keyfî vergileri kaldırmış, vakıf kurumları aracılığıyla yoksulların ve yolcuların ihtiyaçlarının karşılanmasını teşvik etmiştir."
     ],
     eserleri: [
       {
-        tur: "Astronomi & Bilim • 1079",
-        baslik: "Celâlî Takvimi",
-        aciklama: "Sultan Melikşah'ın emriyle Ömer Hayyam ve ekibi tarafından hazırlanan, güneş yılı esaslı yüksek hassasiyetli takvim sistemi."
+        tur: "Astronomi & Takvim Sistemi • 1079",
+        baslik: "Celâlî Takvimi ve İsfahan Rasathanesi",
+        aciklama: "Sultan Melikşah'ın himayesinde Ömer Hayyam başkanlığındaki heyet tarafından hazırlanan, hata payı Gregoryen takviminden dahi düşük olan güneş takvimi."
+      },
+      {
+        tur: "Bayındırlık & Ticaret • 1072–1092",
+        baslik: "Selçuklu Kervansarayları ve Sulama Kanalları",
+        aciklama: "Horasan'dan Bağdat ve Suriye'ye uzanan ticaret güzergâhlarında inşa edilen hanlar, köprüler ve tarımsal üretimi artıran su tesisleri."
       }
     ],
     sozleri: [
       "Devletin sınırları kılıçla çizilir, ancak ilim ve adaletle korunur.",
       "Tebaanın huzuru ve yolların güvenliği hükümdarın en büyük sorumluluğudur.",
-      "Medreseler çoğaldıkça cehalet dağılır, devlet güçlenir."
+      "Medreseler çoğaldıkça cehalet dağılır, devlet güçlenir.",
+      "Kılıcımız Akdeniz'in sularına ulaştıysa, adaletimiz de en ücra köylere kadar ulaşmalıdır."
     ],
     kaynakca: [
       "İbrahim Kafesoğlu, Sultan Melikşah Devrinde Büyük Selçuklu İmparatorluğu, Ötüken Neşriyat, İstanbul.",
       "Abdülkerim Özaydın, 'Melikşah', TDV İslâm Ansiklopedisi, Cilt 29.",
-      "Aydın Sayılı, The Observatory in Islam, Türk Tarih Kurumu Yayınları, Ankara."
+      "Aydın Sayılı, The Observatory in Islam, Türk Tarih Kurumu Yayınları, Ankara.",
+      "Osman Turan, Selçuklular Tarihi ve Türk-İslâm Medeniyeti, Ötüken Neşriyat, İstanbul."
     ]
   },
 
@@ -630,10 +766,10 @@ const SAHSIYETLER = [
     kategoriler: ["Bilgeler", "Devlet Adamları"],
     altBaslik: "Nizamiye Medreseleri ve Siyâsetnâme ile Türk-İslam devlet aklını kalıcı kılan büyük vezir",
     gorsel: "nizamulmulk.png",
-    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%23236275' d='M245 68 C295 68 325 112 315 168 L335 390 L195 390 L215 168 C205 115 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><circle cx='255' cy='115' r='48' fill='%23236275'/><path fill='%23236275' d='M185 390 L215 180 L295 180 L325 390 Z'/></svg>",
     sahneGorsel: "nizamulmulk-sahne.jpg",
     sahneAciklama: "Bağdat Nizamiye Medresesi ve Selçuklu devlet bürokrasisi",
-    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E4ECEE'/><path d='M235 190 Q360 100 485 190 Z' fill='%23236275' opacity='0.25'/></svg>",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E4ECEE'/><path d='M235 190 Q360 100 485 190 Z' fill='%23236275' opacity='0.24'/></svg>",
     tema: {
       arkaPlan: "#EFF3F4",
       solPanel: "#E3EBED",
@@ -645,29 +781,45 @@ const SAHSIYETLER = [
     },
     anaSoz: "Devlet küfür ile ayakta durabilir, fakat zulüm ile asla ayakta kalamaz.",
     biyografi: [
-      "1018 yılında Tus'ta doğan Nizamülmülk (Hasan b. Ali), Sultan Alparslan ve Sultan Melikşah dönemlerinde yaklaşık otuz yıl boyunca Büyük Selçuklu İmparatorluğu'nun başvezirliğini yürütmüştür.",
-      "İkta sistemini düzenleyerek askeri ve mali yapıyı sağlamlaştırmış; İmâm Gazzâlî gibi büyük âlimlerin ders verdiği Nizamiye Medreselerini imparatorluğun başlıca şehirlerinde kurmuştur."
+      "1018 yılında Horasan'ın Tus şehrinde doğan Hasan bin Ali (Nizamülmülk), genç yaşta hadis, fıkıh, edebiyat ve tarih tahsili gördü; ilk bürokrasi tecrübesini Gazneli idaresinde kazandıktan sonra Selçuklu hizmetine girerek Çağrı Bey ve Sultan Alparslan'ın güvenini kazandı.",
+      "1063 yılında Büyük Selçuklu İmparatorluğu'nun başvezirliğine getirildi ve hem Sultan Alparslan hem de Sultan Melikşah dönemlerinde yaklaşık otuz yıl boyunca imparatorluğun idari, mali ve kültürel mimarlığını yürüttü.",
+      "Askerî ikta sistemini kurumsal kurallara bağlayarak hazineye yük olmadan güçlü bir daimî ordu beslenmesini sağladı; ayrıca Bağdat, Nişabur, İsfahan, Belh, Herat ve Basra gibi merkezlerde kurduğu Nizamiye Medreseleri ile döneminin en büyük eğitim hamlesini gerçekleştirdi.",
+      "Devlet idaresine dair tecrübelerini topladığı 'Siyâsetnâme' adlı eserini tamamladıktan kısa süre sonra, 1092 yılında Nihavend yakınlarında Bâtınî bir fedainin suikastı sonucu hayatını kaybetti."
     ],
     dusunceleri: [
-      "Nizamülmülk, devletin kalıcılığını adaletli yargı, liyakatli memur atamaları, güçlü istihbarat (berîd teşkilatı) ve düzenli vakıf kurumlarına bağlar.",
-      "Eğitimi devletin temel görevi haline getirerek ücretsiz barınma ve burs imkânlarıyla binlerce öğrencinin yetişmesini sağlamıştır."
+      "Nizamülmülk, devlet yönetiminin merkezine adalet, istişare, liyakat ve düzenli denetim ilkelerini yerleştirmiştir. Ona göre hükümdar ne kadar güçlü olursa olsun, zalim memurların halka eziyet etmesine göz yumarsa devletin temeli içeriden çöker.",
+      "Eğitimi yalnızca bireysel bir çaba olarak değil, devletin birliğini ve toplumsal huzuru koruyan stratejik bir kamu hizmeti olarak ele almış; medrese öğrencilerine maaş ve yurt imkânı tanıyarak İmam Gazzâlî gibi büyük mütefekkirlerin yetişmesine zemin hazırlamıştır.",
+      "Devlet makamlarının rüşvet veya kayırmayla değil ehliyetle dağıtılması gerektiğini savunmuş, istihbarat (berîd) ve mezâlim divanları aracılığıyla taşradaki yöneticilerin sürekli denetlenmesini şart koşmuştur."
     ],
     eserleri: [
       {
-        tur: "Devlet Yönetimi • 1091",
+        tur: "Siyaset Felsefesi & Devlet İdaresi • 1091",
         baslik: "Siyâsetnâme (Siyerü'l-Mülûk)",
-        aciklama: "Sultan Melikşah'ın isteği üzerine kaleme alınan; hükümdarlık ahlakı, adalet, ordu, maliye ve bürokrasi ilkelerini anlatan klasik eser."
+        aciklama: "Sultan Melikşah'ın isteği üzerine kaleme alınan; hükümdarlık ahlakı, yargı bağımsızlığı, maliye, ordu ve bürokrasi düzenini anlatan klasik başyapıt."
+      },
+      {
+        tur: "Eğitim & Vakıf Sistemi • 1067",
+        baslik: "Nizamiye Medreseleri ve Vakıf Düzeni",
+        aciklama: "Yükseköğretimi kurumsallaştıran, müderris ve öğrencilere vakıf gelirleriyle maaş bağlayan eğitim modeli."
+      },
+      {
+        tur: "Maliye & Ordu Teşkilatı",
+        baslik: "Selçuklu İkta Sistemi Düzenlemesi",
+        aciklama: "Tarımsal üretimi sürdürürken devlete hazır süvari kuvveti sağlayan ve daha sonra Osmanlı tımar sistemine örnek olan toprak-askerlik düzeni."
       }
     ],
     sozleri: [
       "Devlet küfür ile ayakta durabilir, fakat zulüm ile asla ayakta kalamaz.",
       "Bir işi ehli olmayana vermek, devlete yapılabilecek en büyük kötülüktür.",
-      "Hükümdar haftada iki gün mazlumları bizzat dinlemeli ve zalimden hakkı almalıdır."
+      "Hükümdar haftada iki gün mazlumları bizzat dinlemeli ve zalimden hakkı almalıdır.",
+      "Âlimlerin kapısına gitmeyen hükümdar, devletin aklını eksik bırakmış olur.",
+      "Hazineyi doldurmanın yolu halkı ezmek değil, üretimi ve adaleti çoğaltmaktır."
     ],
     kaynakca: [
       "Nizamülmülk, Siyâsetnâme (Haz. Mehmet Altay Köymen), Türk Tarih Kurumu Yayınları, Ankara.",
       "Abdülkerim Özaydın, 'Nizâmülmülk', TDV İslâm Ansiklopedisi, Cilt 33.",
-      "Mehmet Altay Köymen, Büyük Selçuklu İmparatorluğu Tarihi: Alp Arslan ve Zamanı, TTK Yayınları."
+      "Mehmet Altay Köymen, Büyük Selçuklu İmparatorluğu Tarihi: Alp Arslan ve Zamanı, TTK Yayınları, Ankara.",
+      "İbrahim Kafesoğlu, Türk Millî Kültürü, Ötüken Neşriyat, İstanbul."
     ]
   },
 
@@ -678,7 +830,7 @@ const SAHSIYETLER = [
     kategoriler: ["Devlet Adamları", "Komutanlar"],
     altBaslik: "Anadolu Selçuklu Devleti'ni siyasi, ticari ve mimari açıdan altın çağına taşıyan hükümdar",
     gorsel: "alaeddin-keykubad.png",
-    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%231D6872' d='M245 65 C300 65 330 110 320 170 L345 390 L190 390 L215 170 C205 115 220 65 245 65 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><circle cx='255' cy='115' r='48' fill='%231D6872'/><path fill='%231D6872' d='M185 390 L215 180 L295 180 L325 390 Z'/></svg>",
     sahneGorsel: "alaeddin-keykubad-sahne.jpg",
     sahneAciklama: "Sultanhanı Kervansarayı, Alanya tersanesi ve Anadolu ticaret yolları ağı",
     varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E3ECEC'/><path d='M220 190 L260 120 L460 120 L500 190 Z' fill='%231D6872' opacity='0.24'/></svg>",
@@ -693,29 +845,44 @@ const SAHSIYETLER = [
     },
     anaSoz: "Yolları güvenli ve kervansarayları mamur olmayan bir memleket kalkınamaz.",
     biyografi: [
-      "1220 yılında tahta çıkan I. Alâeddin Keykubad, Alanya'yı fethederek tersane kurmuş, Kırım'daki Suğdak limanına sefer düzenleyerek Karadeniz ve Akdeniz ticaretini Anadolu'ya bağlamıştır.",
-      "1230 Yassıçemen Zaferi ile doğu sınırlarını güvenceye almış; Konya, Sivas ve Kayseri surlarını yenileterek yaklaşan Moğol tehlikesine karşı savunma tedbirleri geliştirmiştir."
+      "1192 yılında I. Gıyaseddin Keyhüsrev'in oğlu olarak dünyaya gelen Alâeddin Keykubad, Tokat melikliği döneminde devlet yönetimi ve komutanlık tecrübesi edindikten sonra 1220 yılında Anadolu Selçuklu tahtına çıktı.",
+      "İktidarının ilk yıllarında Akdeniz kıyısındaki stratejik Kalonoros kalesini fethederek adını Alâiye (Alanya) olarak değiştirdi ve burada kurduğu tersane ile Anadolu Selçuklularını Akdeniz'de güçlü bir deniz devleti haline getirdi; ardından Suğdak seferi ile Kırım limanlarını Karadeniz ticaret ağına bağladı.",
+      "Doğudan yaklaşan Moğol tehlikesine karşı hem Konya, Sivas ve Kayseri surlarını tahkim ettirdi hem de 1230 Yassıçemen Zaferi ile doğu sınırlarını güvenceye aldı. Moğol kağanıyla diplomatik temas kurarak Anadolu'yu istiladan koruyan akılcı bir denge siyaseti izledi.",
+      "Halkı tarafından 'Uluğ Keykubad' olarak anılan hükümdar, 1237 yılında Kayseri'de verdiği bir ziyafet sırasında zehirlenerek hayatını kaybetti."
     ],
     dusunceleri: [
-      "I. Alâeddin Keykubad, Anadolu'yu uluslararası ticaretin merkezi haline getirmek için devlet sigortası uygulamasını başlatmış ve kervansaray ağını ülke geneline yaymıştır.",
-      "İlim ve tasavvuf ehlini Konya'ya davet ederek Anadolu'nun büyük bir kültür havzasına dönüşmesine öncülük etmiştir."
+      "I. Alâeddin Keykubad, Anadolu'yu Doğu ile Batı arasındaki uluslararası ticaretin merkezi haline getirmek amacıyla dünyanın bilinen ilk devlet sigortası uygulamalarından birini hayata geçirmiş; ticaret yolları üzerinde eşkıyalığa veya korsanlığa uğrayan tüccarların zararını devlet hazinesinden karşılamıştır.",
+      "Kervanların güvenli konaklaması için her bir günlük yürüyüş mesafesinde kale görünümünde anıtsal kervansaraylar inşa ettirerek ekonomik kalkınma ile mimari estetiği birleştirmiştir.",
+      "Moğol istilası önünden kaçan âlim, mutasavvıf ve sanatkârları (başta Mevlânâ'nın ailesi olmak üzere) Konya'ya davet ederek Anadolu'nun Türk-İslam kültürünün ana yurdu olmasını sağlamıştır."
     ],
     eserleri: [
       {
-        tur: "Mimari & Ticaret Ağı • 1229",
-        baslik: "Sultanhanı Kervansarayları ve Alanya Tersanesi",
-        aciklama: "Anadolu ticaret yollarını birbirine bağlayan anıtsal kervansaraylar ve Akdeniz'deki ilk Selçuklu tersanesi."
+        tur: "Ticaret & Mimari Ağı • 1229",
+        baslik: "Aksaray ve Kayseri Sultanhanı Kervansarayları",
+        aciklama: "Anadolu ticaret güzergâhlarında tüccarlara ücretsiz konaklama, yemek ve güvenlik sağlayan anıtsal Selçuklu mimarisi şaheserleri."
+      },
+      {
+        tur: "Denizcilik & Savunma • 1221",
+        baslik: "Alanya Tersanesi ve Kızılkule",
+        aciklama: "Anadolu Selçuklularının Akdeniz'deki ilk tersanesi ve liman güvenliğini sağlayan sekizgen savunma kulesi."
+      },
+      {
+        tur: "Saray Mimarisi • 1226",
+        baslik: "Beyşehir Kubadâbâd Sarayı",
+        aciklama: "Beyşehir Gölü kıyısında inşa edilen ve Selçuklu çini sanatının en zengin figürlü örneklerini barındıran yazlık saray külliyesi."
       }
     ],
     sozleri: [
       "Yolları güvenli ve kervansarayları mamur olmayan bir memleket kalkınamaz.",
       "Tüccarın zararı devletin hazinesinden karşılanır ki memlekete bereket aksın.",
-      "İlim adamlarına kucak açan şehirler, surlardan daha sağlam korunur."
+      "İlim adamlarına kucak açan şehirler, surlardan daha sağlam korunur.",
+      "Barışla çözülebilecek meselede kılıca sarılmak, ancak akılla çözülemediğinde ise tereddüt etmek hatadır."
     ],
     kaynakca: [
       "Osman Turan, Selçuklular Zamanında Türkiye, Ötüken Neşriyat, İstanbul.",
-      "İbn Bîbî, El-Evâmirü'l-Alâiyye fi'l-Umûri'l-Alâiyye, Türk Tarih Kurumu Yayınları.",
-      "Erdoğan Merçil, 'Keykubad I', TDV İslâm Ansiklopedisi, Cilt 25."
+      "İbn Bîbî, El-Evâmirü'l-Alâiyye fi'l-Umûri'l-Alâiyye, Türk Tarih Kurumu Yayınları, Ankara.",
+      "Erdoğan Merçil, 'Keykubad I', TDV İslâm Ansiklopedisi, Cilt 25.",
+      "Ali Sevim - Yaşar Yücel, Türkiye Tarihi I: Fetih, Selçuklu ve Beylikler Dönemi, TTK Yayınları."
     ]
   },
 
@@ -726,10 +893,10 @@ const SAHSIYETLER = [
     kategoriler: ["Bilgeler"],
     altBaslik: "Mesnevî ile insan sevgisini, hikmeti ve manevi derinliği asırlar ötesine taşıyan büyük mütefekkir",
     gorsel: "mevlana.png",
-    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%232B665D' d='M245 70 C295 70 325 115 315 170 L345 390 L185 390 L215 170 C205 115 220 70 245 70 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><circle cx='255' cy='115' r='48' fill='%232B665D'/><path fill='%232B665D' d='M185 390 L215 180 L295 180 L325 390 Z'/></svg>",
     sahneGorsel: "mevlana-sahne.jpg",
     sahneAciklama: "Konya'da ilim ve irfan halkaları ve Mesnevî'nin yazılışı",
-    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E5ECEA'/><path d='M330 65 L390 65 L405 190 L315 190 Z' fill='%232B665D' opacity='0.35'/></svg>",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E5ECEA'/><circle cx='360' cy='130' r='55' fill='%232B665D' opacity='0.22'/></svg>",
     tema: {
       arkaPlan: "#F2F6F5",
       solPanel: "#E5ECEA",
@@ -741,34 +908,45 @@ const SAHSIYETLER = [
     },
     anaSoz: "Ya olduğun gibi görün, ya göründüğün gibi ol.",
     biyografi: [
-      "1207 yılında Belh'te doğan Mevlânâ Celâleddîn-i Rûmî, babası Sultânü'l-Ulemâ Bahaeddin Veled ile birlikte Anadolu'ya gelerek Sultan I. Alâeddin Keykubad'ın davetiyle Konya'ya yerleşmiştir.",
-      "Medrese müderrisliğiyle başlayan ilmi hayatını derin bir tasavvuf ve hikmet yolculuğuyla birleştirmiş; eserleriyle Anadolu'nun manevi inşasında kurucu bir rol oynamıştır."
+      "1207 yılında Horasan'ın Belh şehrinde 'Sultânü'l-Ulemâ' unvanıyla tanınan Bahâeddin Veled'in oğlu olarak dünyaya gelen Muhammed Celâleddîn, Moğol istilası öncesinde ailesiyle birlikte çıktığı uzun yolculukta Nişabur, Bağdat, Mekke ve Şam üzerinden Anadolu'ya ulaştı.",
+      "Sultan I. Alâeddin Keykubad'ın daveti üzerine 1228 yılında başkent Konya'ya yerleşen ailesiyle birlikte burayı ilim ve irfan merkezi haline getirdi. Babasının vefatından sonra Halep ve Şam medreselerinde tefsir, hadis, fıkıh ve edebiyat tahsilini tamamlayarak Konya medreselerinde müderrislik yaptı.",
+      "1244 yılında Şems-i Tebrîzî ile karşılaşması, onun ilmi birikimini derin bir manevi arayış ve hikmet tecrübesiyle birleştiren dönüm noktası oldu. Talebesi Hüsâmeddin Çelebi'nin teşvikiyle altı ciltlik ölümsüz eseri 'Mesnevî'yi kaleme aldı.",
+      "Moğol baskısı ve siyasi çalkantılarla sarsılan Anadolu toplumuna manevi direnç ve kardeşlik ruhu kazandıran Mevlânâ, 17 Aralık 1273 tarihinde Konya'da hayata veda etti."
     ],
     dusunceleri: [
-      "Mevlânâ, insanı kâinatın özü olarak görür; ayrıştırıcı önyargılar yerine sevgi, tevazu, merhamet ve nefis terbiyesiyle olgunlaşmayı esas alır.",
-      "Hikâyeler ve semboller üzerinden kurduğu anlatım diliyle en derin felsefi ve ahlaki hakikatleri her seviyedeki insana ulaştırmıştır."
+      "Mevlânâ'nın düşünce dünyasının merkezinde insanın kendi özünü tanıması, kibir ve bencillikten arınarak ilahi aşka ve evrensel merhamete ulaşması yer alır. Farklı dil, köken ve toplumsal tabakalardan gelen insanları aynı hikmet halkasında birleştirerek toplumsal barışın manevi temelini kurmuştur.",
+      "Aklı ve bilgiyi değerli görmekle birlikte, kuru bilgi yığınının insanı olgunlaştırmayacağını; bilginin ahlak, tevazu ve sevgiyle yoğrulması gerektiğini vurgulamıştır.",
+      "En karmaşık felsefi ve psikolojik meseleleri günlük hayattan seçtiği canlı hikâyeler ve sembollerle anlatarak hikmeti herkesin anlayabileceği bir gönül diline dönüştürmüştür."
     ],
     eserleri: [
       {
-        tur: "Tasavvuf & Hikmet • 6 Cilt",
+        tur: "Hikmet & Tasavvuf • 6 Cilt",
         baslik: "Mesnevî-i Ma'nevî",
-        aciklama: "Yaklaşık yirmi altı bin beyitten oluşan, ahlak, hikmet ve insan psikolojisini temsili hikâyelerle işleyen başyapıt."
+        aciklama: "Yaklaşık yirmi altı bin beyitten oluşan; ahlak, insan psikolojisi, hikmet ve ilahi aşkı sembolik hikâyelerle işleyen dünya edebiyatı klasiği."
       },
       {
-        tur: "Sohbetler & Mektuplar",
-        baslik: "Fîhi Mâ Fîh ve Dîvân-ı Kebîr",
-        aciklama: "Mevlânâ'nın ilim meclislerindeki sohbetlerini derleyen Fîhi Mâ Fîh ile coşkun şiirlerini barındıran Dîvân-ı Kebîr."
+        tur: "Şiir Külliyatı",
+        baslik: "Dîvân-ı Kebîr",
+        aciklama: "Gazel ve rubailerden oluşan, coşkun lirizmi ve derin felsefi imgeleriyle klasik edebiyatın zirve eserlerinden biri."
+      },
+      {
+        tur: "Sohbet & Mektuplar",
+        baslik: "Fîhi Mâ Fîh ve Mektûbât",
+        aciklama: "Mevlânâ'nın ilim meclislerindeki sohbetlerini derleyen Fîhi Mâ Fîh ile dönemin devlet adamlarına adalet ve merhamet öğütlediği mektupları."
       }
     ],
     sozleri: [
       "Ya olduğun gibi görün, ya göründüğün gibi ol.",
       "Dünle beraber gitti cancağızım, ne kadar söz varsa düne ait; şimdi yeni şeyler söylemek lazım.",
-      "Kardeşim sen düşünceden ibaretsin; geriye kalan et ve kemiksin."
+      "Kardeşim sen düşünceden ibaretsin; geriye kalan et ve kemiksin.",
+      "Nice insanlar gördüm üzerinde elbise yok; nice elbiseler gördüm içinde insan yok.",
+      "Aynı dili konuşanlar değil, aynı duyguları paylaşanlar anlaşabilir."
     ],
     kaynakca: [
-      "Abdülbaki Gölpınarlı, Mevlânâ Celâleddin: Hayatı, Felsefesi, Eserleri, İnkılâp Kitabevi.",
+      "Abdülbaki Gölpınarlı, Mevlânâ Celâleddin: Hayatı, Felsefesi, Eserleri, İnkılâp Kitabevi, İstanbul.",
       "Reşat Öngören, 'Mevlânâ Celâleddîn-i Rûmî', TDV İslâm Ansiklopedisi, Cilt 29.",
-      "Şefik Can, Konularına Göre Açıklamalı Mesnevî Tercümesi, Ötüken Neşriyat."
+      "Şefik Can, Konularına Göre Açıklamalı Mesnevî Tercümesi, Ötüken Neşriyat, İstanbul.",
+      "Ahmet Eflâkî, Âriflerin Menkıbeleri (Çev. Tahsin Yazıcı), Kabalcı Yayınevi."
     ]
   },
 
@@ -779,10 +957,10 @@ const SAHSIYETLER = [
     kategoriler: ["Bilgeler"],
     altBaslik: "Arı duru Türkçesiyle Anadolu'nun gönül dilini kuran büyük halk bilgesi ve şair",
     gorsel: "yunus-emre.png",
-    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%238C582A' d='M245 72 C292 72 320 115 312 170 L332 390 L195 390 L215 170 C205 115 220 72 245 72 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><circle cx='255' cy='115' r='48' fill='%238C582A'/><path fill='%238C582A' d='M185 390 L215 180 L295 180 L325 390 Z'/></svg>",
     sahneGorsel: "yunus-emre-sahne.jpg",
     sahneAciklama: "Sakarya boylarından Anadolu'ya yayılan Türkçe irfan ve gönül dili",
-    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23EFE8DE'/><path d='M0 190 Q200 155 400 185 T720 170 L720 260 L0 260 Z' fill='%23D5C6B3'/></svg>",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23EFE8DE'/><path d='M0 195 Q360 155 720 195 L720 260 L0 260 Z' fill='%238C582A' opacity='0.20'/></svg>",
     tema: {
       arkaPlan: "#F7F3EC",
       solPanel: "#EDE6DA",
@@ -794,29 +972,40 @@ const SAHSIYETLER = [
     },
     anaSoz: "İlim ilim bilmektir, ilim kendin bilmektir; sen kendini bilmezsin, ya nice okumaktır.",
     biyografi: [
-      "13. yüzyılın ikinci yarısı ile 14. yüzyılın başlarında Eskişehir Sivrihisar yöresinde yaşayan Yunus Emre, Tapduk Emre dergâhında yetişmiş ve Moğol istilası sonrası sarsılan Anadolu toplumuna umut ve birlik aşılamıştır.",
-      "Arapça ve Farsçanın yazı dili olarak baskın olduğu bir çağda Türkçeyi en yüksek edebi ve felsefi anlatım gücüne ulaştırmıştır."
+      "1240 yılı civarında Eskişehir'in Sivrihisar yöresindeki Sarıköy'de dünyaya gelen Yunus Emre, Anadolu Selçuklu Devleti'nin dağılma sürecine girdiği, Moğol baskısı ve kıtlıkların halkı bunalttığı çalkantılı bir dönemde yetişti.",
+      "İyi bir medrese eğitimi almasının ardından Nallıhan yöresindeki Tapduk Emre dergâhına bağlanarak uzun yıllar nefis terbiyesi, sabır ve hizmet yolunda pişti; Hacı Bektaş-ı Velî geleneğiyle de manevi bağ kurarak Anadolu irfanının merkezinde yer aldı.",
+      "Anadolu'nun pek çok yöresini dolaşarak söylediklerini halkın günlük konuştuğu duru Türkçe ile dile getirdi; medrese çevresinde Arapça ve Farsçanın ağırlıkta olduğu bir çağda Türkçeyi en ince felsefi ve tasavvufi kavramları taşıyabilen bir edebiyat diline dönüştürdü.",
+      "1320 yılı civarında vefat eden Yunus Emre'nin şiirleri yüzyıllar boyunca Anadolu'dan Balkanlar'a kadar tekke, meydan ve evlerde okunarak Türk kültür birliğinin en güçlü harcı oldu."
     ],
     dusunceleri: [
-      "Yunus Emre'ye göre ilmin gayesi insanın kendini tanıması, kibir ve kinden arınarak yaratılan her varlığa sevgiyle yaklaşmasıdır.",
-      "Gönül kırmayı en büyük yıkım, gönül yapmayı ise en yüce ibadet sayarak toplumsal barışın ahlaki temelini özetlemiştir."
+      "Yunus Emre'ye göre gerçek bilgi insanın kibirlenmesi için değil, kendi aczini ve varlık gayesini kavraması içindir. Okumanın ve ilmin ölçüsünü insanın kendini bilmesinde ve ahlakını güzelleştirmesinde görür.",
+      "İnsan sevgisini her türlü biçimciliğin üstünde tutmuş; gönül kırmayı en ağır yıkım, gönül yapmayı ise en yüce erdem olarak tanımlayarak toplumsal dayanışmanın ahlaki temelini kurmuştur.",
+      "Ölüm korkusunu aşan sevgi anlayışıyla hayatın geçiciliğine karşı kalıcı olanın güzel ahlak, doğruluk ve paylaşılan muhabbet olduğunu vurgulamıştır."
     ],
     eserleri: [
       {
         tur: "Edebiyat & Tasavvuf • 1307",
-        baslik: "Risâletü'n-Nushiyye ve Yunus Emre Divanı",
-        aciklama: "Ahlaki öğütleri mesnevi nazım şekliyle işleyen Risâletü'n-Nushiyye ile sade Türkçenin zirvesi olan ilahi ve şiirlerin yer aldığı Divan."
+        baslik: "Risâletü'n-Nushiyye (Öğütler Kitabı)",
+        aciklama: "Akıl, kanaat, sabır, doğruluk ve öfke kontrolü gibi ahlaki kavramları temsili hikâyelerle anlatan 573 beyitlik mesnevi."
+      },
+      {
+        tur: "Türkçe Şiir Külliyatı",
+        baslik: "Yunus Emre Divanı",
+        aciklama: "Hece ve aruz vezniyle yazılmış, yalın Türkçenin estetik ve felsefi zirvesini temsil eden yüzlerce ilahi ve şiir derlemesi."
       }
     ],
     sozleri: [
       "İlim ilim bilmektir, ilim kendin bilmektir; sen kendini bilmezsin, ya nice okumaktır.",
       "Gelin tanış olalım, işi kolay kılalım; sevelim sevilelim, dünya kimseye kalmaz.",
-      "Yaratılanı hoş gör, Yaratandan ötürü."
+      "Yaratılanı hoş gör, Yaratandan ötürü.",
+      "Söz ola kese savaşı, söz ola bitire başı; söz ola ağılı aşı bal ile yağ ede bir söz.",
+      "Bölüşürsek tok oluruz, bölünürsek yok oluruz."
     ],
     kaynakca: [
-      "Mehmed Fuad Köprülü, Türk Edebiyatında İlk Mutasavvıflar, Diyanet İşleri Başkanlığı Yayınları.",
+      "Mehmed Fuad Köprülü, Türk Edebiyatında İlk Mutasavvıflar, Diyanet İşleri Başkanlığı Yayınları, Ankara.",
       "Mustafa Tatçı, Yunus Emre Divanı: İnceleme-Metin, H Yayınları, İstanbul.",
-      "Haşim Şahin, 'Yûnus Emre', TDV İslâm Ansiklopedisi, Cilt 43."
+      "Haşim Şahin, 'Yûnus Emre', TDV İslâm Ansiklopedisi, Cilt 43.",
+      "Abdülbaki Gölpınarlı, Yunus Emre ve Tasavvuf, İnkılâp Kitabevi, İstanbul."
     ]
   },
 
@@ -842,29 +1031,45 @@ const SAHSIYETLER = [
     },
     anaSoz: "Devlet işlerinin onda dokuzu meşveret, tedbir ve danışma; geri kalan biri ise kılıçtır.",
     biyografi: [
-      "1336 yılında Keş (Şehr-i Sebz) yakınlarında doğan Emir Timur, 1370 yılında Maveraünnehir'de hâkimiyeti kurarak İran'dan Hindistan'a, Kafkasya'dan Anadolu'ya kadar uzanan büyük bir imparatorluk inşa etmiştir.",
-      "Hayatı boyunca çıktığı hiçbir meydan savaşını kaybetmeyen Timur, başkent Semerkant'ı devrin en ihtişamlı mimari eserleri, rasathaneleri ve ilim merkezleriyle donatarak Timurlu Rönesansı'nın temellerini atmıştır."
+      "9 Nisan 1336 tarihinde Semerkant yakınlarındaki Keş (Şehr-i Sebz) şehrinde Barlas boyuna mensup Emir Turagay'ın oğlu olarak dünyaya gelen Timur, Çağatay Hanlığı'nın parçalanma sürecine girdiği çalkantılı yıllarda olağanüstü savaşçılığı ve liderlik kabiliyetiyle öne çıktı; Sistan çarpışmasında aldığı yaralar sebebiyle 'Aksak Timur' (Timurlenk) lakabıyla anıldı.",
+      "1370 yılında Belh'te toplanan kurultayda Maveraünnehir'in tek hâkimi ilan edilerek Semerkant'ı başkent yaptı. Ardından Harezm, İran, Azerbaycan, Irak, Altın Orda ve Kuzey Hindistan üzerine düzenlediği büyük seferlerle Asya'nın siyasi haritasını yeniden çizdi ve çıktığı hiçbir meydan savaşını kaybetmedi.",
+      "1402 Ankara Meydan Muharebesi'nde Osmanlı Sultanı Yıldırım Bayezid'i mağlup ettikten sonra yönünü Çin üzerine düzenleyeceği büyük sefere çevirdi; ancak ordusuyla ilerlerken 18 Şubat 1405 tarihinde Otrar'da hastalanarak hayatını kaybetti.",
+      "Savaş meydanlarındaki sertliğine karşılık fethettiği bölgelerdeki âlimleri, mimarları, hattatları ve sanatkârları Semerkant'ta toplayarak medreseler, kütüphaneler, camiler ve bahçelerle donattığı başkentinde 'Timurlu Rönesansı' olarak anılan parlak bir bilim ve sanat çağını başlattı."
     ],
     dusunceleri: [
-      "Timur, askeri dehasını istihbarat, lojistik planlama ve meşveret geleneğiyle birleştirmiş; kanunların hükümdar dahil herkesi bağlaması gerektiğini savunmuştur.",
-      "İlim insanlarına, mimarlara ve zanaatkârlara verdiği değerle Semerkant'ı Asya'nın en parlak kültür başkenti haline getirmiştir."
+      "Timur, askerî dehasını tesadüflere değil geniş kapsamlı istihbarat ağına, lojistik planlamaya, sahte ricat ve kuşatma manevralarına dayandırmıştır. Ona göre bir sefer zaferi, ordular karşılaşmadan önce kurultaydaki meşveret ve tedbir masasında kazanılır.",
+      "Devlet idaresinde Cengiz Han yasası ile İslam hukuku ve Türk devlet geleneğini uzlaştırmış; kanun ve adaletin yalnızca halka değil bizzat şehzadelere ve yüksek rütbeli komutanlara da tavizsiz biçimde uygulanmasını şart koşmuştur.",
+      "İmparatorluğun kalıcılığını mimari anıtlar ve ilim kurumlarıyla özdeşleştirmiş; Semerkant'ta inşa ettirdiği Registan çevresi yapıları, Bibi Hanım Camii ve Gür-i Emir gibi eserlerle güç estetiğini taşa ve çiniye işlemiştir."
     ],
     eserleri: [
       {
         tur: "Devlet Hukuku & Hatırat",
         baslik: "Tüzükât-ı Timur",
-        aciklama: "Timur'un devlet yönetimi, ordu teşkilatı, adalet ilkeleri ve siyasi tecrübelerini aktardığı meşhur kanunname ve hatırat eseri."
+        aciklama: "Timur'un devlet yönetimi, ordu teşkilatı, adalet ilkeleri, meşveret kuralları ve siyasi tecrübelerini birinci ağızdan aktardığı kanunname ve hatırat eseri."
+      },
+      {
+        tur: "Mimari & Şehircilik • 1370–1405",
+        baslik: "Semerkant İmarı ve Şehr-i Sebz Ak Saray",
+        aciklama: "Mavi çinili kubbeleri, anıtsal taçkapıları ve ilim merkezleriyle Orta Asya mimarisine damga vuran Timurlu başkent yapıları."
+      },
+      {
+        tur: "Askerî Strateji • 1370–1405",
+        baslik: "Timurlu Ordu ve İstihbarat Teşkilatı",
+        aciklama: "Onluk düzene dayalı süvari birlikleri, öncü keşif kolları ve kıtalar arası haberleşme menzillerinden oluşan yüksek hareket kabiliyetli ordu yapısı."
       }
     ],
     sozleri: [
       "Devlet işlerinin onda dokuzu meşveret, tedbir ve danışma; geri kalan biri ise kılıçtır.",
       "Bir ülkeyi fethetmek kolay, onu adaletle yönetmek zordur.",
-      "Büyük işler ancak büyük hedefler koyanların eseridir."
+      "Büyük işler ancak büyük hedefler koyanların eseridir.",
+      "Eğer gücümüzden şüphe eden varsa, inşa ettirdiğimiz eserlere baksın.",
+      "Adaletin olmadığı yerde ne ordu düzeni kalır ne de hazine bereketi."
     ],
     kaynakca: [
       "İsmail Aka, Timur ve Devleti, Türk Tarih Kurumu Yayınları, Ankara.",
       "Hayrunnisa Alan, Bozkırdan Cennet Bahçesine Timurlular, Ötüken Neşriyat, İstanbul.",
-      "Mustafa Kafalı, 'Timur', TDV İslâm Ansiklopedisi, Cilt 41."
+      "Mustafa Kafalı, 'Timur', TDV İslâm Ansiklopedisi, Cilt 41.",
+      "Beatrice Forbes Manz, The Rise and Rule of Tamerlane, Cambridge University Press."
     ]
   },
 
@@ -890,29 +1095,44 @@ const SAHSIYETLER = [
     },
     anaSoz: "Dinler dağılır, krallıklar yıkılır; fakat bilim insanlarının eserleri ebediyen yaşar.",
     biyografi: [
-      "1394 yılında Sultaniye'de doğan ve asıl adı Muhammed Taragay olan Uluğ Bey, uzun yıllar Semerkant valiliği ve Timurlu hükümdarlığı yapmış; sarayını devrin en büyük matematik ve astronomi akademisine dönüştürmüştür.",
-      "Kadızâde-i Rûmî, Gıyâseddin Cemşîd el-Kâşî ve Ali Kuşçu ile birlikte Semerkant Medresesi ve Rasathanesi'ni kurarak on yılı aşkın süren sistematik gökyüzü gözlemleri yürütmüştür."
+      "22 Mart 1394 tarihinde Sultaniye'de Timurlu hükümdarı Şahruh'un oğlu olarak dünyaya gelen ve asıl adı Muhammed Taragay olan Uluğ Bey, henüz on beş yaşındayken Semerkant ve Maveraünnehir valiliğine tayin edildi; 1447'de babasının vefatının ardından Timurlu tahtına geçti.",
+      "Yaklaşık kırk yıl süren Semerkant yöneticiliği boyunca sarayını devrin en büyük bilim merkezine dönüştürdü; Kadızâde-i Rûmî, Gıyâseddin Cemşîd el-Kâşî ve öğrencisi Ali Kuşçu başta olmak üzere yetmişe yakın matematikçi ve astronomu bir araya getirdi.",
+      "1417–1420 yıllarında Registan Meydanı'nda dönemin en gelişmiş yükseköğretim kurumu olan Uluğ Bey Medresesi'ni, 1421 yılında ise yaklaşık kırk metre yarıçaplı dev mermer meridyen yayına sahip Semerkant Rasathanesi'ni kurarak on yılı aşkın kesintisiz gökyüzü gözlemleri yürüttü.",
+      "Bilim tarihine altın harflerle geçen 'Zîc-i Uluğ Bey'i tamamladıktan sonra devlet içi taht çekişmeleri ve oğlu Abdüllatif'in isyanı sonucunda 27 Ekim 1449 tarihinde Semerkant yakınlarında öldürüldü."
     ],
     dusunceleri: [
-      "Uluğ Bey, bilimsel bilginin tahmine değil doğrudan gözleme, kesin matematiksel hesaplamalara ve deneysel doğrulamaya dayanması gerektiğini savunmuştur.",
-      "Hükümdarlık makamını ilmin hamisi ve bizzat uygulayıcısı olarak kullanmış; hesapladığı bir yıl uzunluğunu bugünkü modern değerden yalnızca saniyeler farkla tespit etmiştir."
+      "Uluğ Bey, bilimsel araştırmanın geçmiş otoritelerin kitaplarını tekrar etmekle değil, doğrudan uzun süreli gözlem, hassas ölçüm aletleri ve yüksek matematiksel hesaplamalarla ilerleyebileceğini savunmuştur.",
+      "Siyasi iktidarların geçiciliğine karşılık bilimsel keşiflerin insanlığın ortak ve ölümsüz mirası olduğuna inanmış; bir yıldız yılının uzunluğunu 365 gün 6 saat 10 dakika 8 saniye olarak hesaplayarak bugünkü modern değerden yalnızca 58 saniyelik bir farkla tespit etmiştir.",
+      "Sinüs ve tanjant değerlerini ondalık basamaklarda olağanüstü hassasiyetle hesaplatarak trigonometriyi astronominin bağımsız ve kesin bir matematik aracı haline getirmiştir."
     ],
     eserleri: [
       {
-        tur: "Astronomi & Matematik • 1437",
+        tur: "Astronomi & Trigonometri • 1437–1449",
         baslik: "Zîc-i Uluğ Bey (Zîc-i Gürgânî)",
-        aciklama: "1018 yıldızın konumunu yüksek hassasiyetle belirleyen, trigonometri cetvelleri içeren ve yüzyıllarca Doğu ile Batı'da temel başvuru kaynağı olan astronomi eseri."
+        aciklama: "Batlamyus'tan sonra gökyüzü haritasını baştan sona yeniden ölçen, 1018 yıldızın koordinatlarını ve trigonometri cetvellerini içeren başyapıt."
+      },
+      {
+        tur: "Bilim Kurumu • 1421",
+        baslik: "Semerkant Rasathanesi",
+        aciklama: "Üç katlı dairesel mimarisi ve yer altına gömülü dev Fahri sekstantıyla İslam ve dünya astronomi tarihinin en gelişmiş gözlemevi."
+      },
+      {
+        tur: "Yükseköğretim Kurumu • 1417–1420",
+        baslik: "Semerkant Uluğ Bey Medresesi",
+        aciklama: "Uluğ Bey'in de bizzat derslere katıldığı, matematik ve astronomi ağırlıklı öğretimiyle yüzlerce bilgin yetiştiren akademi."
       }
     ],
     sozleri: [
       "Dinler dağılır, krallıklar yıkılır; fakat bilim insanlarının eserleri ebediyen yaşar.",
       "İlim tahsil etmek her kadın ve erkek için en yüce vazifedir.",
-      "Gözlem ve hesaba dayanmayan hiçbir hüküm kesinlik taşımaz."
+      "Gözlem ve hesaba dayanmayan hiçbir hüküm kesinlik taşımaz.",
+      "Gökyüzünün düzenini anlamak, aklın yaratılıştaki hikmete ulaşmasıdır."
     ],
     kaynakca: [
-      "Aydın Sayılı, Uluğ Bey ve Semerkand'daki İlim Faaliyeti Hakkında Gıyasüddin-i Kâşî'nin Mektubu, TTK Yayınları.",
-      "V. V. Barthold, Uluğ Beg ve Zamanı (Çev. İsmail Aka), Türk Tarih Kurumu Yayınları.",
-      "Yavuz Unat, 'Uluğ Bey', TDV İslâm Ansiklopedisi, Cilt 42."
+      "Aydın Sayılı, Uluğ Bey ve Semerkand'daki İlim Faaliyeti Hakkında Gıyasüddin-i Kâşî'nin Mektubu, TTK Yayınları, Ankara.",
+      "V. V. Barthold, Uluğ Beg ve Zamanı (Çev. İsmail Aka), Türk Tarih Kurumu Yayınları, Ankara.",
+      "Yavuz Unat, 'Uluğ Bey', TDV İslâm Ansiklopedisi, Cilt 42.",
+      "Sevim Tekeli, 16'ncı Asırda Osmanlılarda Saat ve Takiyüddin'in 'Mekanik Saat Konstrüksüyonuna Dair En Parlak Yıldızlar' Adlı Eseri (Semerkant Geleneği Bölümü), TTK Yayınları."
     ]
   },
 
@@ -938,29 +1158,39 @@ const SAHSIYETLER = [
     },
     anaSoz: "İnsanı yaşat ki devlet yaşasın düsturundan asla ayrılma.",
     biyografi: [
-      "1258 yılında Söğüt'te doğan Osman Gazi, babası Ertuğrul Gazi'den devraldığı uç beyliğini basiretli siyaseti ve gaza ruhuyla büyüterek 1299 yılında bağımsız Osmanlı Beyliği'nin temellerini atmıştır.",
-      "Karacahisar, Bilecik, Yarhisar ve İnegöl fetihleriyle Marmara havzasına yönelmiş; pazar yerlerinde uyguladığı adaletli kurallar sayesinde gayrimüslim tebaanın dahi güvenini kazanmıştır."
+      "1258 yılında Söğüt'te Oğuzların Kayı boyuna mensup Ertuğrul Gazi'nin oğlu olarak dünyaya gelen Osman Bey, Bizans sınırındaki uç bölgesinde alplik geleneği ve gaza terbiyesiyle yetişti; 1281 yılında babasının vefatı üzerine aşiretin başına geçti.",
+      "Anadolu'daki Ahî teşkilatının manevi lideri Şeyh Edebali ile kurduğu yakın bağ ve kızı Bala Hatun ile yaptığı evlilik, Kayı boyuna Anadolu'nun zanaatkâr, âlim ve derviş çevrelerinin güçlü desteğini kazandırdı.",
+      "Kulacahisar, Karacahisar, Bilecik, Yarhisar ve İnegöl'ü fethederek Marmara havzasına doğru ilerledi; 1299 yılında beyliğin bağımsızlığını ilan edip adına hutbe okuttu ve 1302 Bapheus (Koyunhisar) Zaferi ile Bizans merkez ordusunu mağlup ederek tarih sahnesine kurucu bir devlet olarak çıktı.",
+      "Ömrünün son yıllarında Bursa'yı kuşatma altına alarak fethin zeminini hazırladı ve 1324 yılında vefat ettiğinde geride hiçbir şahsi servet bırakmadan altı asır yaşayacak bir cihan devletinin sağlam çekirdeğini oğlu Orhan Gazi'ye emanet etti."
     ],
     dusunceleri: [
-      "Osman Gazi, kayınpederi Şeyh Edebali'nin temsil ettiği Ahilik ahlakını devlet yönetiminin merkezine yerleştirmiş; fethin kılıçtan önce gönül ve adaletle kalıcı olacağını göstermiştir.",
-      "Vefat ettiğinde geride şahsi hazine bırakmamış olması, onun devleti şahsi zenginlik aracı değil kutsal bir emanet olarak gördüğünün kanıtıdır."
+      "Osman Gazi, devlet kuruculuğunu kaba kuvvetle toprak ele geçirmekten ziyade adalet, güven ve gönül kazanma sanatı olarak görmüştür. Karacahisar pazarında hakkını arayan gayrimüslim bir tüccar lehine kendi tebaasını cezalandırması, bölgedeki yerli halkın Osmanlı idaresini güven kapısı olarak benimsemesini sağlamıştır.",
+      "Kayınpederi Şeyh Edebali'nin 'İnsanı yaşat ki devlet yaşasın' öğüdünü yönetim felsefesinin temeli haline getirmiş; fethedilen yerlerde halkın malına, inancına ve ticari özgürlüğüne dokunmayan istimâlet siyasetini başlatmıştır.",
+      "Komşu Türkmen beylikleriyle kardeş kavgasına girmek yerine tüm enerjisini Bizans ucundaki gaza hedefine yönlendirerek hem meşruiyetini güçlendirmiş hem de Anadolu'dan gelen alplerin cazibe merkezi olmuştur."
     ],
     eserleri: [
       {
         tur: "Devlet Kuruluşu • 1299",
-        baslik: "Osmanlı Beyliği ve Adalet Nizamı",
-        aciklama: "Altı asır sürecek cihan devletinin temelini oluşturan, ahilik ve gaza ahlakına dayalı kurucu idare geleneği."
+        baslik: "Osmanlı Beyliği ve İlk Hutbe Düzeni",
+        aciklama: "Karacahisar'da Dursun Fakih'in okuduğu hutbe ve kadı tayiniyle başlayan, bağımsız yargı ve idareye dayalı kurucu devlet yapısı."
+      },
+      {
+        tur: "Yönetim & Toplum Ahlakı • 1281–1324",
+        baslik: "Ahilik ve İstimâlet (Hoşgörü) Siyaseti",
+        aciklama: "Pazar güvenliğini, esnaf dayanışmasını ve gayrimüslim tebaanın hukuki korumasını esas alan erken Osmanlı yönetim geleneği."
       }
     ],
     sozleri: [
       "İnsanı yaşat ki devlet yaşasın düsturundan asla ayrılma.",
       "Adaletle hükmet, kimseyi incitme; halkın duası devletin en sağlam surudur.",
-      "Gayemiz kuru bir cihangirlik davası değil, nizam ve adaleti yaymaktır."
+      "Gayemiz kuru bir cihangirlik davası değil, nizam ve adaleti yaymaktır.",
+      "Oğul, benden sonra zulme rıza gösterme; adaleti elden bırakanın devleti payidar olmaz."
     ],
     kaynakca: [
       "Halil İnalcık, Osmanlı İmparatorluğu Klasik Çağ (1300–1600), Yapı Kredi Yayınları, İstanbul.",
       "Feridun Emecen, 'Osman I', TDV İslâm Ansiklopedisi, Cilt 33.",
-      "Âşıkpaşazâde, Osmanoğulları'nın Tarihi (Haz. Kemal Yavuz - M. A. Yekta Saraç), Gökkubbe Yayınları."
+      "Âşıkpaşazâde, Osmanoğulları'nın Tarihi (Haz. Kemal Yavuz - M. A. Yekta Saraç), Gökkubbe Yayınları, İstanbul.",
+      "Halil İnalcık, Kuruluş Dönemi Osmanlı Sultanları (1302–1481), İSAM Yayınları, İstanbul."
     ]
   },
 
@@ -986,29 +1216,44 @@ const SAHSIYETLER = [
     },
     anaSoz: "Bir beyliği kalıcı bir devlete dönüştüren şey düzenli ordu, adil yargı ve ilim kurumlarıdır.",
     biyografi: [
-      "1326 yılında Bursa'yı fethederek Osmanlı'nın ilk başkentini kuran Orhan Gazi, ardından İznik ve İzmit'i topraklarına katmış, Çimpe Kalesi'nin alınmasıyla Osmanlı'nın Rumeli'ye geçişini başlatmıştır.",
-      "İlk Osmanlı parasını bastırmış, vezirlik makamını oluşturmuş ve Yaya ile Müsellem adıyla ilk düzenli orduyu teşkilatlandırmıştır."
+      "1281 yılında Söğüt'te Osman Gazi'nin oğlu olarak dünyaya gelen Orhan Bey, babasının son yıllarında ordunun fiilî komutasını üstlendi ve 6 Nisan 1326 tarihinde Bursa'yı fethederek Osmanlı Devleti'nin ilk başkentini kurdu.",
+      "1329 Pelekanon (Maltepe) Zaferi ile Bizans İmparatoru III. Andronikos'u mağlup ederek 1331'de İznik'i, 1337'de ise İzmit'i topraklarına kattı; Karesioğulları Beyliği'ni Osmanlı'ya bağlayarak Marmara kıyılarına ve donanma tecrübesine ulaştı.",
+      "1353 yılında oğlu Süleyman Paşa komutasında Çimpe Kalesi'nin alınmasıyla Osmanlı'nın Rumeli'ye geçişini ve Balkanlar'daki iskân hareketini başlattı.",
+      "38 yıllık saltanatında ilk gümüş Osmanlı akçesini bastırdı, vezirlik ve divan teşkilatını kurdu ve 1362 yılında vefat ettiğinde küçük bir uç beyliğini iki kıtada toprağı bulunan kurumsal bir devlete dönüştürmüştü."
     ],
     dusunceleri: [
-      "Orhan Gazi, aşiret yapısından kurumsal bir devlete geçişin ancak eğitim, hukuk ve düzenli maliye ile mümkün olacağını görmüş; İznik'te ilk Osmanlı medresesini açarak Davud-ı Kayserî gibi büyük âlimleri başmüderris tayin etmiştir.",
-      "İstişare meclislerine verdiği önemle devlet kararlarını ortak akılla şekillendirmiştir."
+      "Orhan Gazi, göçebe aşiret kuvvetleriyle uzun süreli kale kuşatmaları ve geniş sınır savunması yapılamayacağını görerek 'Yaya ve Müsellem' adıyla tarihin ilk düzenli ve maaşlı Osmanlı ordusunu kurmuştur.",
+      "Devlet idaresinde ilim adamlarının rehberliğini vazgeçilmez saymış; 1331'de İznik'te açtığı ilk Osmanlı medresesinin başına devrin büyük filozofu Davud-ı Kayserî'yi getirerek yükseköğretim geleneğini başlatmıştır.",
+      "Fethedilen şehirlerde vakıf imaretleri, bedestenler ve camiler inşa ettirerek sosyal yardımlaşma ile ticari hayatı birbirine bağlamıştır."
     ],
     eserleri: [
       {
-        tur: "Eğitim & Kurum • 1331",
+        tur: "Eğitim & Bilim Kurumu • 1331",
         baslik: "İznik Orhaniye Medresesi",
-        aciklama: "Osmanlı Devleti'nin ilk yükseköğretim kurumu olarak kurulan ve Anadolu'da ilmi geleneği kurumsallaştıran medrese."
+        aciklama: "Osmanlı Devleti'nin ilk medresesi olarak kurulan ve Anadolu'da kurumsal akademi geleneğinin başlangıcını oluşturan ilim merkezi."
+      },
+      {
+        tur: "Askerî Teşkilat • 1328",
+        baslik: "Yaya ve Müsellem Ordusu",
+        aciklama: "Aşiret kuvvetlerinin yanında sefer zamanı maaş alan, barış zamanı kendilerine ayrılan toprakları işleyen ilk düzenli Osmanlı askeri sınıfı."
+      },
+      {
+        tur: "İktisat & İdare • 1327",
+        baslik: "İlk Osmanlı Akçesi ve Divan Teşkilatı",
+        aciklama: "Bursa'da bastırılan ilk bağımsız Osmanlı parası ile Alaeddin Paşa ve Çandarlı Kara Halil'in şekillendirdiği vezirlik-divan bürokrasisi."
       }
     ],
     sozleri: [
       "Bir beyliği kalıcı bir devlete dönüştüren şey düzenli ordu, adil yargı ve ilim kurumlarıdır.",
       "Fethedilen her beldede önce cami, medrese ve imaret inşa edilmelidir.",
-      "Devlet işlerinde istişareyi elden bırakmayan yanılmaz."
+      "Devlet işlerinde istişareyi elden bırakmayan yanılmaz.",
+      "Bursa bizim taht merkezimiz, İznik ise ilim ocağımız olacaktır."
     ],
     kaynakca: [
       "Halil İnalcık, Kuruluş Dönemi Osmanlı Sultanları (1302–1481), İSAM Yayınları, İstanbul.",
       "Fahameddin Başar, 'Orhan Gazi', TDV İslâm Ansiklopedisi, Cilt 33.",
-      "İsmail Hakkı Uzunçarşılı, Osmanlı Tarihi I, Türk Tarih Kurumu Yayınları, Ankara."
+      "İsmail Hakkı Uzunçarşılı, Osmanlı Tarihi I, Türk Tarih Kurumu Yayınları, Ankara.",
+      "Elizabeth A. Zachariadou, Osmanlı Beyliği (1300–1389), Tarih Vakfı Yurt Yayınları, İstanbul."
     ]
   },
 
@@ -1034,29 +1279,44 @@ const SAHSIYETLER = [
     },
     anaSoz: "Balkanlar'da kalıcı olmanın yolu kılıçtan önce gönülleri fethetmek ve adalet dağıtmaktır.",
     biyografi: [
-      "1362 yılında tahta çıkan Sultan I. Murad (Hüdavendigâr), Edirne'yi fethederek başkent yapmış ve Rumeli'de sistemli iskân politikası uygulayarak Balkanlar'ı kalıcı bir yurt haline getirmiştir.",
-      "Tımar sistemini yaygınlaştırmış, Yeniçeri Ocağı'nı kurmuş ve 1389 Birinci Kosova Zaferi'nin ardından savaş meydanını gezerken şehit düşmüştür."
+      "1326 yılında Bursa'da Orhan Gazi ve Nilüfer Hatun'un oğlu olarak dünyaya gelen Murad, ağabeyi Süleyman Paşa'nın vefatının ardından Rumeli fetihlerinin başına geçti ve 1362 yılında tahta çıkarak Edirne'yi fethedip devletin yeni başkenti yaptı.",
+      "1364 Sırpsındığı ve 1371 Çirmen zaferleriyle Balkan devletlerinin ittifaklarını dağıtarak Makedonya, Bulgaristan ve Sırbistan içlerine kadar Osmanlı hâkimiyetini yaydı; Anadolu'dan getirdiği Türkmen ailelerini sistemli biçimde Rumeli'ye yerleştirerek bölgeyi kalıcı bir yurt haline getirdi.",
+      "Anadolu'da ise Germiyanoğulları ve Hamitoğulları topraklarını evlilik ve satın alma yoluyla barışçıl biçimde Osmanlı'ya kattı; böylece iki kıtada dengeli bir büyüme politikası yürüttü.",
+      "15 Haziran 1389 tarihinde Birinci Kosova Meydan Muharebesi'nde büyük bir Haçlı ittifakını kesin yenilgiye uğrattıktan sonra savaş meydanını gezerken yaralı bir Sırp askeri olan Milos Obiliç'in hançer darbesiyle şehit düştü ve savaş meydanında şehit düşen ilk Osmanlı padişahı oldu."
     ],
     dusunceleri: [
-      "I. Murad, fethedilen topraklardaki yerli halkın inanç ve mülkiyet haklarını güvence altına alan istimâlet (hoşgörü) politikasıyla Balkanlar'da kalıcı bir huzur düzeni kurmuştur.",
-      "Devlet teşkilatında kazaskerlik, defterdarlık ve sadrazamlık makamlarını sistemleştirerek merkezi yönetimi güçlendirmiştir."
+      "I. Murad, fethedilen Balkan topraklarında yerli halkın dinî özgürlüğünü, kiliselerini ve mülkiyet haklarını güvence altına alan istimâlet siyasetini kurumsallaştırmış; feodal derebeylerin ağır vergileri altında ezilen Balkan köylülerine adil bir hukuk düzeni sunmuştur.",
+      "Devletin büyümesiyle birlikte aşiret geleneğinden merkezi imparatorluk bürokrasisine geçişi tamamlamış; Veziriazamlık, Kazaskerlik, Defterdarlık ve Rumeli Beylerbeyliği makamlarını oluşturarak yönetim iş bölümünü netleştirmiştir.",
+      "Toprak ve askerlik düzenini birleştiren Tımar Sistemi ile Yeniçeri Ocağı'nı kurarak Osmanlı'nın yüzyıllar sürecek askerî ve mali istikrarının temelini atmıştır."
     ],
     eserleri: [
       {
-        tur: "Devlet Teşkilatı • 1362–1389",
-        baslik: "Kapıkulu Ocağı ve Tımar Düzeni",
-        aciklama: "Osmanlı'nın hem askeri gücünü hem de tarımsal ve mali istikrarını yüzyıllar boyunca ayakta tutan kurumsal sistem."
+        tur: "Askerî & İdari Sistem • 1362–1389",
+        baslik: "Yeniçeri Ocağı ve Tımar Sistemi",
+        aciklama: "Padişaha doğrudan bağlı merkez ordusu Kapıkulu Ocakları ile tarımsal üretimi ve taşra süvari kuvvetini birlikte yöneten tımar düzeni."
+      },
+      {
+        tur: "Bürokrasi & Devlet Hukuku",
+        baslik: "Kazaskerlik, Defterdarlık ve Rumeli Beylerbeyliği",
+        aciklama: "Yargı, maliye ve eyalet yönetimini ihtisas makamlarına ayıran ve merkezi otoriteyi güçlendiren kurumsal devlet yapısı."
+      },
+      {
+        tur: "Mimari • 1365–1385",
+        baslik: "Bursa Hüdavendigâr Camii ve Külliyesi",
+        aciklama: "Alt katı cami, üst katı medrese olarak tasarlanan özgün mimarisiyle erken Osmanlı yapı sanatının en dikkat çekici eseri."
       }
     ],
     sozleri: [
       "Balkanlar'da kalıcı olmanın yolu kılıçtan önce gönülleri fethetmek ve adalet dağıtmaktır.",
       "Bu can bu tende oldukça milletimin ve devletimin selameti için çalışacağım.",
-      "Devlet nizamı, askerin disiplini ve reayanın huzuru ile kaimdir."
+      "Devlet nizamı, askerin disiplini ve reayanın huzuru ile kaimdir.",
+      "İslam'ın ve devletin selameti için gerekirse bu meydanda şehit olmayı Rabbimden niyaz ederim."
     ],
     kaynakca: [
       "Halil İnalcık, 'Murad I', TDV İslâm Ansiklopedisi, Cilt 31.",
       "Ömer Lütfi Barkan, Osmanlı İmparatorluğunda Ziraî Ekonominin Hukukî ve Malî Esasları, İstanbul Üniversitesi Yayınları.",
-      "İsmail Hakkı Uzunçarşılı, Osmanlı Devleti Teşkilâtından Kapukulu Ocakları, TTK Yayınları."
+      "İsmail Hakkı Uzunçarşılı, Osmanlı Devleti Teşkilâtından Kapukulu Ocakları, TTK Yayınları, Ankara.",
+      "Halil İnalcık, Kuruluş Dönemi Osmanlı Sultanları (1302–1481), İSAM Yayınları, İstanbul."
     ]
   },
 
@@ -1082,29 +1342,44 @@ const SAHSIYETLER = [
     },
     anaSoz: "Devletin bekası için sürat ve kararlılık en büyük silahtır.",
     biyografi: [
-      "1389 Kosova Meydan Muharebesi'nin ardından tahta çıkan I. Bayezid, ordusunu Balkanlar'dan Anadolu'ya olağanüstü bir hızla intikal ettirme kabiliyeti sebebiyle 'Yıldırım' unvanını almıştır.",
-      "1396 yılında Avrupa'nın en seçkin şövalyelerinden oluşan büyük Haçlı ordusunu Niğbolu'da bozguna uğratmış, İstanbul'u ilk kez ciddi biçimde kuşatarak Anadolu Hisarı'nı inşa ettirmiştir."
+      "1360 yılında Edirne'de Sultan I. Murad'ın oğlu olarak dünyaya gelen Bayezid, Kütahya sancakbeyliği ve Kosova Meydan Muharebesi'ndeki olağanüstü hücum hızıyla 'Yıldırım' unvanını aldı; 1389'da babasının şehadeti üzerine savaş meydanında tahta çıktı.",
+      "İktidarının ilk yıllarında Batı ve Orta Anadolu beyliklerini birleştirerek Anadolu Türk siyasi birliğini büyük ölçüde sağladı ve Kütahya merkezli Anadolu Beylerbeyliği'ni kurdu; ardından İstanbul'u kuşatma altına alarak Boğaz'ın Karadeniz bağlantısını kesmek için Güzelcehisar'ı (Anadolu Hisarı) inşa ettirdi.",
+      "25 Eylül 1396 tarihinde Macar Kralı Sigismund önderliğinde Fransa, İngiltere ve Almanya'nın en seçkin şövalyelerinden oluşan büyük Haçlı ordusunu Niğbolu Meydan Muharebesi'nde ağır bir bozguna uğratarak Avrupa'nın Osmanlı'yı Balkanlar'dan atma girişimini durdurdu.",
+      "1402 Ankara Meydan Muharebesi'nde Emir Timur'un ordusu karşısında son anına kadar çarpıştıktan sonra esir düştü ve 8 Mart 1403 tarihinde Akşehir'de hayatını kaybetti."
     ],
     dusunceleri: [
-      "Yıldırım Bayezid, Anadolu'daki siyasi parçalanmışlığa son vererek merkezi ve güçlü bir imparatorluk yapısı kurmayı hedeflemiştir.",
-      "Bursa Ulu Camii ve Darüşşifası gibi büyük vakıf eserleriyle devletin imar ve sosyal hizmet anlayışını geliştirmiştir."
+      "Yıldırım Bayezid, Osmanlı Devleti'ni iki kıtada gevşek bağlı uç beyliği yapısından çıkararak merkeziyetçi bir imparatorluğa dönüştürmeyi hedeflemiş; fethettiği beyliklerin başına doğrudan merkezden atanan sancakbeyleri ve kadılar görevlendirmiştir.",
+      "Askerî stratejide temel ilkesi sürat, baskın ve ordusunu mevsim tanımaksızın Rumeli'den Anadolu'ya hızla intikal ettirerek düşman ittifaklarının birleşmesini önlemekti.",
+      "Niğbolu ganimetleriyle inşa ettirdiği Bursa Ulu Camii ve Osmanlı'nın ilk hastanesi olan Bursa Yıldırım Darüşşifası ile devletin sosyal sağlık ve imar sorumluluğunu kurumsallaştırmıştır."
     ],
     eserleri: [
       {
-        tur: "Mimari & Savunma • 1395–1399",
-        baslik: "Anadolu Hisarı ve Bursa Ulu Camii",
-        aciklama: "İstanbul Boğazı'nın kontrolü için inşa edilen Güzelcehisar ile Osmanlı mimarisinin çok kubbeli ilk anıtsal eseri olan Bursa Ulu Camii."
+        tur: "Savunma Mimarisi • 1395",
+        baslik: "Anadolu Hisarı (Güzelcehisar)",
+        aciklama: "İstanbul Boğazı'nın en dar noktasında Bizans'a Karadeniz'den gelecek yardımları engellemek amacıyla inşa edilen stratejik kale."
+      },
+      {
+        tur: "Anıtsal Mimari • 1396–1399",
+        baslik: "Bursa Ulu Camii",
+        aciklama: "Niğbolu Zaferi'nin anısına yaptırılan, yirmi kubbeli mimarisi ve ünlü hat levhalarıyla erken Osmanlı mimarisinin zirve eseri."
+      },
+      {
+        tur: "Sağlık & Sosyal Hizmet • 1399",
+        baslik: "Bursa Yıldırım Külliyesi ve Darüşşifası",
+        aciklama: "Osmanlı Devleti'nin ilk hastanesi (darüşşifa) ile cami, medrese ve imaretten oluşan kapsamlı sosyal hizmet kompleksi."
       }
     ],
     sozleri: [
       "Devletin bekası için sürat ve kararlılık en büyük silahtır.",
       "Anadolu birliği sağlanmadan cihan devleti olunmaz.",
-      "Hükümdar, ordusunun en önünde yürüyen ve tehlikeyi ilk göğüsleyen kişidir."
+      "Hükümdar, ordusunun en önünde yürüyen ve tehlikeyi ilk göğüsleyen kişidir.",
+      "Niğbolu'da kılıcımızın hakkıyla kazandığımız zafer, İslam âleminin onurudur."
     ],
     kaynakca: [
       "Halil İnalcık, 'Bayezid I', TDV İslâm Ansiklopedisi, Cilt 5.",
-      "Feridun Emecen, İlk Osmanlılar ve Batı Anadolu Beylikler Dünyası, Kitabevi Yayınları.",
-      "Mükrimin Halil Yinanç, 'Bayezid I', İslâm Ansiklopedisi, MEB Yayınları."
+      "Feridun Emecen, İlk Osmanlılar ve Batı Anadolu Beylikler Dünyası, Kitabevi Yayınları, İstanbul.",
+      "Mükrimin Halil Yinanç, 'Bayezid I', İslâm Ansiklopedisi, MEB Yayınları.",
+      "İsmail Hakkı Uzunçarşılı, Osmanlı Tarihi I, Türk Tarih Kurumu Yayınları, Ankara."
     ]
   },
 
@@ -1130,29 +1405,39 @@ const SAHSIYETLER = [
     },
     anaSoz: "Yıkılan bir binayı yeniden ayağa kaldırmak, sıfırdan yapmaktan daha büyük maharet ister.",
     biyografi: [
-      "1402 Ankara Savaşı sonrasında on bir yıl süren Fetret Devri'ne 1413 yılında son veren Sultan I. Mehmed (Çelebi), parçalanan Osmanlı birliğini sabır ve kararlılıkla yeniden tesis etmiştir.",
-      "Bu tarihi başarısı sebebiyle tarihçiler tarafından Osmanlı Devleti'nin 'İkinci Kurucusu' olarak anılmış, hem Anadolu'da hem de Rumeli'de devlet otoritesini yeniden sağlamıştır."
+      "1389 yılı civarında Edirne'de Sultan Yıldırım Bayezid ve Devlet Hatun'un oğlu olarak dünyaya gelen Mehmed Çelebi, genç yaşta Amasya sancakbeyliğine atanarak idarecilik tecrübesi kazandı. 1402 Ankara Savaşı'nın ardından babasının esir düşmesi ve Anadolu beyliklerinin yeniden kurulmasıyla başlayan on bir yıllık Fetret Devri'nde Amasya-Tokat hattını devletin direniş merkezi haline getirdi.",
+      "Kardeşleri İsa, Süleyman ve Musa Çelebilerle giriştiği zorlu saltanat mücadelesini sabırlı ittifaklar ve disiplinli askerî harekâtlarla yönetti; 5 Temmuz 1413 tarihinde Samakov yakınlarındaki Çamurluova Muharebesi'ni kazanarak parçalanan Osmanlı topraklarını yeniden tek merkezde birleştirdi ve tarihçiler tarafından devletin 'İkinci Kurucusu' olarak adlandırıldı.",
+      "Tahta çıktıktan sonra Anadolu'da saray ve tımar düzenini yeniden kurdu, Venedik ile ilk deniz muharebesini gerçekleştirdi ve Şeyh Bedreddin ayaklanması ile Düzmece Mustafa hadisesi gibi iç sarsıntıları bastırarak kamu düzenini güvenceye aldı.",
+      "Devletin yaralarını sarmak için gece gündüz çalışan Sultan I. Mehmed, 26 Mayıs 1421 tarihinde Edirne'de vefat etti ve vasiyeti üzerine Bursa'da inşa ettirdiği Yeşil Türbe'ye defnedildi."
     ],
     dusunceleri: [
-      "Çelebi Mehmed, zor dönemlerde aceleci maceralar yerine temkinli diplomasiyi, iç barışı ve ekonomik toparlanmayı esas almıştır.",
-      "Bursa'da inşa ettirdiği Yeşil Camii ve Yeşil Türbe ile Osmanlı çini ve mimari sanatında yeni bir estetik dönem başlatmıştır."
+      "Çelebi Mehmed, devletin en ağır kriz dönemlerinde maceracı fetih siyaseti yerine iç birliği onarmaya, komşu devletlerle dengeli barış antlaşmaları yapmaya ve ekonomik yaraları sarmaya öncelik vermiştir. Bizans İmparatoru II. Manuel ile kurduğu temkinli diplomasi sayesinde hem Anadolu'da hem de Rumeli'de toparlanma için gereken zamanı kazanmıştır.",
+      "Yönetimde merhamet ile otoriteyi dengelemiş; Fetret Devri'nde rakip kardeşlerinin yanında yer alan pek çok devlet adamını ve tımar beyini affederek devlet kadrolarının dağılmasını önlemiştir.",
+      "Bursa'da mimar Hacı İvaz Paşa'ya inşa ettirdiği Yeşil Külliye ile siyasi istikrarın kültür ve sanat hamlesiyle taçlandırılması gerektiğini göstermiştir."
     ],
     eserleri: [
       {
-        tur: "Mimari & Sanat • 1419",
-        baslik: "Bursa Yeşil Külliyesi",
-        aciklama: "Camisi, medresesi, imareti ve eşsiz çini işçiliğine sahip türbesiyle Osmanlı sanatının zarafetini simgeleyen külliye."
+        tur: "Mimari & Çini Sanatı • 1419–1421",
+        baslik: "Bursa Yeşil Camii ve Yeşil Türbe Külliyesi",
+        aciklama: "Camisi, medresesi, imareti ve eşsiz turkuaz-lacivert çini işçiliğine sahip türbesiyle Fetret Devri'nden çıkışın ve yeniden doğuşun mimari sembolü."
+      },
+      {
+        tur: "Devlet İdaresi • 1413–1421",
+        baslik: "Osmanlı Merkezi Otoritesinin Yeniden Tesisi",
+        aciklama: "Anadolu ve Rumeli eyalet düzenini, tımar kayıtlarını ve divan bürokrasisini Ankara Savaşı sonrasında yeniden işler hale getiren idari reformlar."
       }
     ],
     sozleri: [
       "Yıkılan bir binayı yeniden ayağa kaldırmak, sıfırdan yapmaktan daha büyük maharet ister.",
       "Devleti dağılmaktan kurtaran asıl güç sabır ve basirettir.",
-      "Barış ve istikrar olmadan ne ticaret gelişir ne de halk huzur bulur."
+      "Barış ve istikrar olmadan ne ticaret gelişir ne de halk huzur bulur.",
+      "Devletin dirliği için şahsi kırgınlıkları bir kenara bırakıp ehil olan herkesi hizmete katmak gerekir."
     ],
     kaynakca: [
       "Halil İnalcık, 'Mehmed I', TDV İslâm Ansiklopedisi, Cilt 28.",
-      "Dimitris J. Kastritsis, Bayezid'in Oğulları: 1402-1413 Osmanlı İç Savaşında İmparatorluk İnşası ve Temsil, Kitap Yayınevi.",
-      "Ekrem Hakkı Ayverdi, Osmanlı Mi'mârîsinde Çelebi ve II. Sultan Murad Devri, İstanbul Fetih Cemiyeti."
+      "Dimitris J. Kastritsis, Bayezid'in Oğulları: 1402-1413 Osmanlı İç Savaşında İmparatorluk İnşası ve Temsil, Kitap Yayınevi, İstanbul.",
+      "Ekrem Hakkı Ayverdi, Osmanlı Mi'mârîsinde Çelebi ve II. Sultan Murad Devri, İstanbul Fetih Cemiyeti.",
+      "İsmail Hakkı Uzunçarşılı, Osmanlı Tarihi I, Türk Tarih Kurumu Yayınları, Ankara."
     ]
   },
 
@@ -1178,29 +1463,39 @@ const SAHSIYETLER = [
     },
     anaSoz: "İlim ve irfan meclisleri olmayan bir saray eksiktir.",
     biyografi: [
-      "1421 yılında tahta çıkan Sultan II. Murad, 1444 Varna ve 1448 İkinci Kosova zaferleriyle Avrupa'nın Türkleri Balkanlar'dan çıkarma umutlarını kesin olarak sona erdirmiştir.",
-      "Oğlu II. Mehmed'in (Fatih) çok yönlü bir hükümdar olarak yetişmesi için devrin en seçkin âlimlerini görevlendirmiş, devlet dara düştüğünde ise yeniden ordunun başına geçerek ülkeyi korumuştur."
+      "1404 yılında Amasya'da Çelebi Mehmed'in oğlu olarak dünyaya gelen Murad, Amasya valiliği sırasında hem Anadolu'nun ilim çevreleriyle iç içe yetişti hem de sınır güvenliğini yönetti. 1421 yılında henüz on yedi yaşındayken tahta çıkarak saltanatının ilk yıllarındaki iç ayaklanmaları bastırdı ve 1422'de İstanbul'u kuşattı.",
+      "Anadolu'daki beylikleri barışçıl yollarla Osmanlı birliğine kattıktan sonra Balkanlar'da Haçlı ittifaklarıyla mücadele etti; 1444 yılında imzaladığı Edirne-Segedin Antlaşması'nın ardından dünya tarihinde eşine az rastlanır bir kararla tahtı kendi isteğiyle oğlu II. Mehmed'e bırakarak Manisa'ya çekildi.",
+      "Haçlı ordusunun antlaşmayı bozup Osmanlı topraklarına saldırması üzerine devlet erkânının davetiyle yeniden ordunun başına geçti ve 10 Kasım 1444 tarihinde Varna Meydan Muharebesi'nde büyük Haçlı ordusunu bozguna uğrattı. 1446'da yeniden tahta dönerek 17–20 Ekim 1448 tarihlerindeki İkinci Kosova Zaferi ile Avrupa'nın Türkleri Balkanlar'dan çıkarma umutlarını kesin olarak sona erdirdi.",
+      "Oğlu II. Mehmed'in çağının en donanımlı hükümdarı olarak yetişmesini sağlayan Sultan II. Murad, 3 Şubat 1451 tarihinde Edirne'de hayatını kaybetti."
     ],
     dusunceleri: [
-      "II. Murad, Türkçenin bilim ve edebiyat dili olarak gelişmesine büyük önem vermiş; pek çok eserin Türkçeye tercüme edilmesini ve telif edilmesini bizzat teşvik etmiştir.",
-      "Makam hırsından uzak durarak devletin selametini şahsi huzurunun önünde tutmuştur."
+      "II. Murad, Türkçenin bir ilim, tarih ve edebiyat dili olarak yükselmesi için bilinçli bir kültür politikası yürütmüştür. Sarayında haftanın belirli günlerinde şair ve âlimlerle meclisler kurmuş; Mercimek Ahmed'e 'Kâbusnâme'yi, Yazıcıoğlu Ali'ye ise 'Tevârîh-i Âl-i Selçuk'u sade ve anlaşılır bir Türkçeyle kaleme aldırtmıştır.",
+      "İktidarı kişisel bir tutku olarak görmemiş, devlet barışa kavuştuğunda tahttan feragat edebilecek olgunluğu, devlet tehlikeye düştüğünde ise yeniden cepheye koşacak sorumluluk bilincini birlikte sergilemiştir.",
+      "Kayı boyu geleneğine ve Oğuz tarihine duyduğu özel ilgiyle Osmanlı hanedanının köklü tarih bilincini canlandırmıştır."
     ],
     eserleri: [
       {
-        tur: "Kültür & İmar • 1437",
-        baslik: "Edirne Üç Şerefeli Camii ve Kültür Meclisleri",
-        aciklama: "Osmanlı mimarisinde merkezi kubbe anlayışına geçişi müjdeleyen eser ve Türkçe telif-tercüme hareketi."
+        tur: "Mimari Şaheser • 1437–1447",
+        baslik: "Edirne Üç Şerefeli Camii ve Muradiye Külliyesi",
+        aciklama: "Altıgen planlı geniş merkezî kubbesiyle klasik Osmanlı cami mimarisinin müjdecisi sayılan Edirne Üç Şerefeli Camii ile Bursa ve Edirne Muradiye külliyeleri."
+      },
+      {
+        tur: "Kültür & Dil Hamlesi • 1421–1451",
+        baslik: "Edirne Sarayı Türkçe Telif ve Tercüme Hareketi",
+        aciklama: "Siyasetname, tarih ve tasavvuf klasiklerinin anlaşılır Türkçeyle yazılmasını teşvik eden kültür himayesi programı."
       }
     ],
     sozleri: [
       "İlim ve irfan meclisleri olmayan bir saray eksiktir.",
       "Devleti yönetirken adaleti ve âlimlerin sözünü daima baş tacı et.",
-      "Devlet dara düştüğünde yeniden kılıç kuşanmak hükümdarlık görevidir."
+      "Devlet dara düştüğünde yeniden kılıç kuşanmak hükümdarlık görevidir.",
+      "Kitapların Türkçeye kazandırılması, milletin irfanını aydınlatan en hayırlı hizmettir."
     ],
     kaynakca: [
       "Halil İnalcık, Fatih Devri Üzerinde Tetkikler ve Vesikalar I, Türk Tarih Kurumu Yayınları, Ankara.",
       "Halil İnalcık, 'Murad II', TDV İslâm Ansiklopedisi, Cilt 31.",
-      "İsmail Hakkı Uzunçarşılı, Osmanlı Tarihi I, Türk Tarih Kurumu Yayınları."
+      "İsmail Hakkı Uzunçarşılı, Osmanlı Tarihi I, Türk Tarih Kurumu Yayınları, Ankara.",
+      "Colin Imber, The Crusade of Varna, 1443–45, Ashgate Publishing."
     ]
   },
 
@@ -1226,32 +1521,43 @@ const SAHSIYETLER = [
     },
     anaSoz: "Ya ben İstanbul’u alırım ya İstanbul beni!",
     biyografi: [
-      "1432 yılında Edirne’de doğan II. Mehmed, devrin en seçkin âlimlerinden fen, tarih, felsefe ve dil eğitimi alarak henüz 21 yaşında İstanbul’u fethetmiş ve Orta Çağ’ı kapatıp Yeni Çağ’ı açmıştır.",
-      "Fethin hemen ardından şehri bir ilim ve kültür merkezine dönüştürmüş; doğudan ve batıdan bilginleri, sanatçıları ve mühendisleri İstanbul’a davet etmiştir."
+      "30 Mart 1432 tarihinde Edirne'de Sultan II. Murad ve Hüma Hatun'un oğlu olarak dünyaya gelen II. Mehmed; Akşemseddin, Molla Gürânî ve Molla Hüsrev gibi devrin en seçkin âlimlerinden fen, matematik, tarih, felsefe ve çok dilli edebiyat eğitimi aldı. Henüz on iki yaşındayken ilk kez tahta çıkarak erken yaşta devlet sorumluluğuyla tanıştı ve Şubat 1451'de ikinci kez Osmanlı tahtına oturdu.",
+      "Tahta geçer geçmez İstanbul'un fethi için bilimsel ve askerî hazırlıklara girişti; 1452 yılında Boğazkesen (Rumeli) Hisarı'nı dört ay gibi kısa bir sürede inşa ettirdi ve balistik hesaplarına bizzat katıldığı şahi toplarını döktürdü. 6 Nisan 1453'te başlayan kuşatmada donanma gemilerini karadan kızaklarla Haliç'e indirerek 29 Mayıs 1453 tarihinde İstanbul'u fethetti; Orta Çağ'ı kapatıp Yeni Çağ'ı açarak 'Fatih' ve 'Kayser-i Rûm' unvanlarını aldı.",
+      "Otuz yıllık saltanatında Sırbistan, Mora, Bosna, Arnavutluk, Amasra, Sinop, Trabzon (1461) ve Kırım'ı (1475) imparatorluk sınırlarına katarak Karadeniz'i bir Türk gölü haline getirdi; 1473 Otlukbeli Zaferi ile Doğu Anadolu güvenliğini sağladı.",
+      "İtalya seferi kapsamında Otranto'yu fethettikten sonra yeni bir büyük sefer için ordusuyla yola çıktığı sırada 3 Mayıs 1481 tarihinde Gebze yakınlarındaki Hünkâr Çayırı'nda hayatını kaybetti."
     ],
     dusunceleri: [
-      "Fatih Sultan Mehmed, devlet yönetiminde akılcı kanunlaştırmayı ve liyakati esas almış; Sahn-ı Semân Medreseleri ile yükseköğretimi kurumsal bir yapıya kavuşturmuştur.",
-      "Askeri dehasını mühendislik ve top döküm teknolojisiyle birleştirerek çağının savaş ve kuşatma anlayışını kökten değiştirmiştir."
+      "Fatih Sultan Mehmed, fethi bir yıkım değil yeni bir başkent ve evrensel bir medeniyet merkezi inşası olarak tasarlamıştır. İstanbul'un fethinin hemen ardından farklı inanç ve kültürlerden toplulukların dinî özgürlüklerini ve ticari hayatlarını güvence altına alarak şehri yeniden imar etmiştir.",
+      "İlim ve aklın üstünlüğüne sarsılmaz bir inanç beslemiş; Ali Kuşçu gibi büyük bilginleri İstanbul'a davet etmiş, Fatih Külliyesi bünyesinde kurduğu Sahn-ı Semân Medreseleri ile yükseköğretimi sekiz ihtisas fakültesi düzeninde kurumsallaştırmıştır.",
+      "Devlet idaresinde mutlak merkeziyetçiliği, liyakati ve yazılı kanun hâkimiyetini esas alarak hazırlattığı 'Kanunnâme-i Âl-i Osman' ile Osmanlı devlet hukukunu sistemleştirmiştir."
     ],
     eserleri: [
       {
-        tur: "Devlet Hukuku",
+        tur: "Devlet Hukuku • 1477",
         baslik: "Kanunnâme-i Âl-i Osman",
-        aciklama: "Osmanlı devlet teşkilatını, protokol kurallarını ve merkezi idare esaslarını sistemleştiren temel kanun metni."
+        aciklama: "Osmanlı devlet teşkilatını, protokol kurallarını, cezai hükümleri ve merkezi idare esaslarını sistemleştiren temel kanun metni."
+      },
+      {
+        tur: "Yükseköğretim & Mimari • 1463–1470",
+        baslik: "Fatih Külliyesi ve Sahn-ı Semân Medreseleri",
+        aciklama: "Döneminin en ileri üniversite teşkilatı olan sekiz yüksek medrese, kütüphane, darüşşifa ve imaretten oluşan dev bilim ve sosyal hizmet kompleksi."
       },
       {
         tur: "Edebiyat • Avnî Mahlası",
         baslik: "Avnî Divanı",
-        aciklama: "Fatih Sultan Mehmed’in 'Avnî' mahlasıyla kaleme aldığı, klasik Türk şiirinin inceliklerini taşıyan gazel ve şiirleri."
+        aciklama: "Fatih Sultan Mehmed'in 'Avnî' mahlasıyla kaleme aldığı, klasik Türk şiirinin inceliklerini ve cihan hükümdarının iç dünyasını yansıtan divan eseri."
       }
     ],
     sozleri: [
       "Ya ben İstanbul’u alırım ya İstanbul beni!",
       "İmkânın sınırını görmek için imkânsızı denemek gerekir.",
-      "Bir şehri imar edip halkını mutlu kılmak, en büyük fetihtir."
+      "Bir şehri imar edip halkını mutlu kılmak, en büyük fetihtir.",
+      "Yapmak istediklerimi sakalımın bir teli bilseydi, onu koparır yakardım.",
+      "Hüner bir şehir bünyâd etmektir, reâyâ kalbin âbâd etmektir."
     ],
     kaynakca: [
       "Halil İnalcık, 'Mehmed II', TDV İslâm Ansiklopedisi, Cilt 28.",
+      "Halil İnalcık, Fatih Devri Üzerinde Tetkikler ve Vesikalar I, Türk Tarih Kurumu Yayınları, Ankara.",
       "Franz Babinger, Fatih Sultan Mehmed ve Zamanı, Oğlak Yayıncılık, İstanbul.",
       "Abdülkadir Özcan, Kanunnâme-i Âl-i Osman, Kitabevi Yayınları, İstanbul."
     ]
@@ -1279,34 +1585,44 @@ const SAHSIYETLER = [
     },
     anaSoz: "Matematik ve astronomi, aklın evrendeki düzeni kavramasının en duru yoludur.",
     biyografi: [
-      "15. yüzyılın başında Semerkant'ta doğan Ali Kuşçu, Uluğ Bey'in yanında yetişerek Semerkant Rasathanesi'nin müdürlüğünü üstlenmiş; ardından Fatih Sultan Mehmed'in özel daveti üzerine İstanbul'a gelerek Ayasofya Medresesi başmüderrisliğine atanmıştır.",
-      "İstanbul'un enlem ve boylam derecesini bugünkü değerine çok yakın biçimde yeniden hesaplamış ve Osmanlı medreselerinde matematik ile astronomi öğretimini yeniden yapılandırmıştır."
+      "15. yüzyılın başlarında Semerkant'ta Uluğ Bey'in doğancıbaşısı Muhammed'in oğlu olarak dünyaya gelen Alâeddin Ali bin Muhammed (Ali Kuşçu), genç yaşta Kadızâde-i Rûmî ve Gıyâseddin Cemşîd el-Kâşî'den matematik ve astronomi dersleri aldı; ilmi bilgisini derinleştirmek için gizlice Kirman'a giderek Ay'ın safhalarını açıklayan ünlü risalesini yazıp Semerkant'a döndü.",
+      "Uluğ Bey'in büyük takdirini kazanarak Semerkant Rasathanesi'nin müdürlüğüne getirildi ve 'Zîc-i Uluğ Bey'in tamamlanmasında başrol oynadı. 1449'da Uluğ Bey'in öldürülmesinin ardından önce Tebriz'e giderek Akkoyunlu hükümdarı Uzun Hasan'ın sarayında büyük saygı gördü.",
+      "Uzun Hasan tarafından barış elçisi olarak İstanbul'a gönderildiğinde Fatih Sultan Mehmed'in özel daveti üzerine 1472 yılı civarında kalıcı olarak İstanbul'a yerleşti ve yüksek maaşla Ayasofya Medresesi başmüderrisliğine tayin edildi.",
+      "İstanbul'un enlem ve boylam derecesini bugünkü değerine çok yakın biçimde yeniden ölçen, güneş saatleri tasarlayan ve Molla Hüsrev ile birlikte Sahn-ı Semân Medreselerinin ders programını hazırlayan Ali Kuşçu, 16 Aralık 1474 tarihinde İstanbul'da vefat etti."
     ],
     dusunceleri: [
-      "Ali Kuşçu, astronomiyi Aristoteles fiziğinin varsayımlarından bağımsızlaştırarak saf gözlem ve matematik temeline oturtmayı savunmuş; bu yaklaşımıyla Kopernik öncesi bilim tarihinde önemli bir kırılma noktası oluşturmuştur.",
-      "Bilimsel eserlerini hem uzmanlar hem de öğrenciler için anlaşılır ve sistematik bir dille kaleme almıştır."
+      "Ali Kuşçu, astronomi bilimini Aristotelesçi doğa felsefesinin varsayımlarından bağımsızlaştırarak doğrudan gözleme ve saf matematiksel modellere dayandırmayı savunmuştur. Dünya'nın hareketi ihtimalini fizik ilkeleri açısından tartışarak Kopernik öncesi bilim tarihinde kritik bir düşünsel kırılma yaratmıştır.",
+      "Semerkant matematik-astronomi ekolünün birikimini İstanbul'a taşıyarak Osmanlı medreselerinde riyâziyât (matematik ve astronomi) eğitimini kurumsal bir geleneğe dönüştürmüş; Mirim Çelebi gibi sonraki kuşak Osmanlı bilginlerinin yetişmesini sağlamıştır.",
+      "Bilimsel metinlerin açık, sistemli ve öğretici bir üslupla yazılmasına büyük özen göstermiş, hem ileri düzey astronomi eserleri hem de temel ders kitapları kaleme almıştır."
     ],
     eserleri: [
       {
         tur: "Astronomi • 1473",
         baslik: "Risâle fi'l-Hey'e (El-Fethiyye)",
-        aciklama: "Otlukbeli Zaferi günü Fatih Sultan Mehmed'e sunulan, gök cisimlerinin hareketlerini ve yerin ölçülerinin hesaplanmasını inceleyen astronomi eseri."
+        aciklama: "Otlukbeli Zaferi günü tamamlanarak Fatih Sultan Mehmed'e sunulan; gök cisimlerinin hareketlerini, mesafelerini ve yerin ölçülerini inceleyen başyapıt."
       },
       {
-        tur: "Matematik",
+        tur: "Matematik & Hesap • 1472",
         baslik: "Er-Risâletü'l-Muhammediyye",
-        aciklama: "Hesap, cebir ve geometri konularını sistematik biçimde ele alan ve Osmanlı medreselerinde uzun yıllar okutulan matematik kitabı."
+        aciklama: "Aritmetik, cebir ve geometri konularını sistematik biçimde ele alan ve Osmanlı medreselerinde yüzyıllarca temel ders kitabı olarak okutulan eser."
+      },
+      {
+        tur: "Kelâm & Felsefe",
+        baslik: "Şerhu Tecrîdi'l-Kelâm",
+        aciklama: "Nasîrüddin-i Tûsî'nin eserine yazdığı, fizik, metafizik ve astronomi meselelerini derinlemesine tartışan şerh çalışması."
       }
     ],
     sozleri: [
       "Matematik ve astronomi, aklın evrendeki düzeni kavramasının en duru yoludur.",
       "Gözlemle doğrulanmayan eski kabuller bilimin ilerlemesini durdurur.",
-      "İlim hangi diyarda parlıyorsa, âlimin vatanı orasıdır."
+      "İlim hangi diyarda parlıyorsa, âlimin vatanı orasıdır.",
+      "Hesap ve hendese bilmeyen, tabiatın inceliklerini tam olarak kavrayamaz."
     ],
     kaynakca: [
       "A. Süheyl Ünver, Türk Pozitif İlimler Tarihinden Bir Bahis: Ali Kuşçu, İstanbul Üniversitesi Yayınları.",
       "Cengiz Aydın, 'Ali Kuşçu', TDV İslâm Ansiklopedisi, Cilt 2.",
-      "İhsan Fazlıoğlu, 'Ali Kuşçu'nun Bilim Anlayışı', Dîvân İlmî Araştırmalar."
+      "İhsan Fazlıoğlu, 'Ali Kuşçu'nun Bilim Anlayışı', Dîvân İlmî Araştırmalar, Sayı 14.",
+      "Adnan Adıvar, Osmanlı Türklerinde İlim, Remzi Kitabevi, İstanbul."
     ]
   },
 
@@ -1332,29 +1648,39 @@ const SAHSIYETLER = [
     },
     anaSoz: "Cesaret insanı zafere, kararsızlık tehlikeye, korkaklık ise ölüme götürür.",
     biyografi: [
-      "1512 yılında tahta çıkan I. Selim (Yavuz), sekiz yıllık kısa saltanatında Çaldıran, Mercidabık ve Ridaniye zaferleriyle Doğu Anadolu, Suriye, Filistin, Mısır ve Hicaz'ı Osmanlı topraklarına katmıştır.",
-      "İpek ve Baharat yollarının denetimini Osmanlı'ya kazandırarak devlet hazinesini ağzına kadar doldurmuş ve halifelik makamını İstanbul'a taşımıştır."
+      "10 Ekim 1470 tarihinde Amasya'da Sultan II. Bayezid ve Gülbahar Hatun'un oğlu olarak dünyaya gelen Selim, uzun yıllar Trabzon sancakbeyliği yaparak Doğu Anadolu ve Kafkasya siyasetini yakından izledi; Nisan 1512'de yeniçerilerin ve halkın desteğiyle Osmanlı tahtına çıktı.",
+      "Doğu sınırlarını tehdit eden Safevî tehlikesini ortadan kaldırmak için 23 Ağustos 1514 tarihinde Çaldıran Meydan Muharebesi'nde Şah İsmail'in ordusunu kesin bir yenilgiye uğratarak Tebriz'e girdi; ardından İdris-i Bitlisî'nin diplomatik desteğiyle Doğu ve Güneydoğu Anadolu'yu kalıcı olarak Osmanlı topraklarına kattı.",
+      "1516–1517 yıllarındaki Büyük Mısır Seferi kapsamında Mercidabık (24 Ağustos 1516) ve Sina Çölü'nü on üç günde geçerek kazandığı Ridaniye (22 Ocak 1517) zaferleriyle Memlük Devleti'ne son verdi; Suriye, Filistin, Mısır ve Hicaz'ı imparatorluğa bağlayarak 'Hâdimü'l-Haremeyni'ş-Şerîfeyn' unvanını aldı ve halifelik makamını İstanbul'a taşıdı.",
+      "Sekiz yıllık saltanatında imparatorluk topraklarını yaklaşık iki buçuk kat büyüten ve hazineyi ağzına kadar dolduran Yavuz Sultan Selim, yeni bir sefer hazırlığı sırasında 22 Eylül 1520 tarihinde Çorlu yakınlarında vefat etti."
     ],
     dusunceleri: [
-      "Yavuz Sultan Selim, devlet yönetiminde kesin kararlılığı, disiplini ve mali tedbiri esas almış; israftan uzak durarak kamu malını titizlikle korumuştur.",
-      "İlim insanlarına duyduğu derin saygının simgesi olarak, İbn Kemal'in atının ayağından sıçrayan çamurlu kaftanını vefatından sonra sandukasının üzerine örtülmesini vasiyet etmiştir."
+      "Yavuz Sultan Selim, devlet yönetiminde tereddütsüz kararlılığı, yüksek hareket hızını ve mali disiplini esas almıştır. İpek ve Baharat ticaret yollarının kontrolünü Osmanlı'ya kazandırarak imparatorluğun ekonomik bağımsızlığını yüzyıllar boyunca güvence altına almıştır.",
+      "Devlet hazinesini şahsi harcamalardan titizlikle ayırmış, sade giyinip gösterişten uzak durarak kamu malının kutsallığını bizzat yaşamıyla göstermiştir.",
+      "İlim ve sanat ehline duyduğu derin hürmetin simgesi olarak, Mısır seferinden dönerken Şeyhülislam İbn Kemal'in atının ayağından sıçrayan çamurlu kaftanını vefatından sonra sandukasının üzerine örtülmesini vasiyet etmiştir."
     ],
     eserleri: [
       {
         tur: "Edebiyat • Selîmî Mahlası",
         baslik: "Selîmî Divanı",
-        aciklama: "Yavuz Sultan Selim'in derin edebi birikimini ve duygu dünyasını yansıtan şiirlerinden oluşan divan eseri."
+        aciklama: "Yavuz Sultan Selim'in incelikli hayal dünyasını, devlet adamı vakarını ve klasik şiir hâkimiyetini yansıtan şiir külliyatı."
+      },
+      {
+        tur: "Jeopolitik & İktisat • 1514–1517",
+        baslik: "Doğu-Güney Bütünleşmesi ve Haliç Tersanesi Hamlesi",
+        aciklama: "İpek ve Baharat yollarını Osmanlı denetimine alan fetihler ile Akdeniz hâkimiyeti için kurulan büyük Haliç Tersanesi yatırımları."
       }
     ],
     sozleri: [
       "Cesaret insanı zafere, kararsızlık tehlikeye, korkaklık ise ölüme götürür.",
       "Kılıçlarımız parladıkça düşmanın gözü kamaşır; kınına girerse pas tutar.",
-      "Benim altınla doldurduğum hazineyi, benden sonra gelenler kendi mühürleriyle doldurabilirlerse kendi mühürleriyle mühürlesinler."
+      "Benim altınla doldurduğum hazineyi, benden sonra gelenler kendi mühürleriyle doldurabilirlerse kendi mühürleriyle mühürlesinler; aksi halde benim mührümle mühürlenmeye devam etsin.",
+      "Âlimin atının ayağından sıçrayan çamur bizim için şeref nişanıdır."
     ],
     kaynakca: [
       "Feridun Emecen, Yavuz Sultan Selim, Kapı Yayınları, İstanbul.",
       "Feridun Emecen, 'Selim I', TDV İslâm Ansiklopedisi, Cilt 36.",
-      "Selâhattin Tansel, Yavuz Sultan Selim, Türk Tarih Kurumu Yayınları, Ankara."
+      "Selâhattin Tansel, Yavuz Sultan Selim, Türk Tarih Kurumu Yayınları, Ankara.",
+      "Hoca Sâdeddin Efendi, Tâcü't-Tevârîh (Haz. İsmet Parmaksızoğlu), Kültür Bakanlığı Yayınları."
     ]
   },
 
@@ -1380,34 +1706,44 @@ const SAHSIYETLER = [
     },
     anaSoz: "Halk içinde muteber bir nesne yok devlet gibi / Olmaya devlet cihânda bir nefes sıhhat gibi.",
     biyografi: [
-      "1520–1566 yılları arasında kırk altı yıl hüküm sürerek Osmanlı tarihinin en uzun süre tahtta kalan padişahı olan I. Süleyman, Belgrad, Rodos, Mohaç, Bağdat ve Preveze zaferleriyle üç kıtada mutlak üstünlük kurmuştur.",
-      "Yaptığı kapsamlı hukuk düzenlemeleri ve adalet ilkelerine bağlılığı sebebiyle Doğu'da 'Kanuni', Batı'da ise 'Muhteşem' unvanlarıyla anılmıştır."
+      "6 Kasım 1494 tarihinde Trabzon'da Yavuz Sultan Selim ve Hafsa Sultan'ın oğlu olarak dünyaya gelen Süleyman, Manisa sancakbeyliği dönemindeki idari tecrübesinin ardından 30 Eylül 1520 tarihinde Osmanlı tahtına çıktı ve kırk altı yıl boyunca hüküm sürerek Osmanlı tarihinin en uzun süre tahtta kalan padişahı oldu.",
+      "İktidarının ilk yıllarında Orta Avrupa'nın kapısı sayılan Belgrad'ı (1521) ve Doğu Akdeniz'in kilit adası Rodos'u (1522) fethetti; 29 Ağustos 1526 tarihinde Mohaç Meydan Muharebesi'nde Macar ordusunu iki saat içinde mağlup ederek Orta Avrupa'da Osmanlı üstünlüğünü kurdu ve 1529'da Viyana'yı kuşattı.",
+      "Doğuda Irakeyn Seferi ile Bağdat ve Tebriz'i imparatorluk sınırlarına kattı; denizlerde ise Barbaros Hayreddin Paşa komutasındaki donanmayla 1538 Preveze Zaferi'ni kazanarak Akdeniz ve Kızıldeniz'de mutlak üstünlük sağladı.",
+      "On üçüncü sefer-i hümâyûnu olan Zigetvar Kuşatması sırasında, kalenin fethinden bir gün önce 7 Eylül 1566 tarihinde vefat etti."
     ],
     dusunceleri: [
-      "Kanuni Sultan Süleyman, imparatorluğun büyüklüğünü adil kanunların herkesi eşit biçimde kuşatmasında görmüş; Ebussuud Efendi ile birlikte örfi ve şer'i hukuku uyum içinde sistemleştirmiştir.",
-      "'Muhibbî' mahlasıyla yazdığı şiirlerde dünya saltanatının geçiciliğini ve insan sağlığı ile adaletin üstünlüğünü dile getirmiştir."
+      "Kanuni Sultan Süleyman, cihan devletinin gerçek gücünü hukuk düzeninde ve adaletin tavizsiz uygulanmasında görmüştür. Şeyhülislam Ebussuud Efendi ile birlikte örfî ve şer'î hukuku uyumlu biçimde sistemleştirerek yaptığı kapsamlı kanun düzenlemeleri sebebiyle kendi halkı tarafından 'Kanuni' unvanıyla anılmıştır.",
+      "Mimari, edebiyat ve sanatın en büyük hamilerinden biri olarak Mimar Sinan'a Süleymaniye Külliyesi başta olmak üzere imparatorluğun dört bir yanında kalıcı eserler inşa ettirmiş; Bâkî ve Fuzûlî gibi büyük şairleri desteklemiştir.",
+      "'Muhibbî' mahlasıyla yazdığı binlerce şiirde dünya saltanatının geçiciliğini, insan sağlığının değerini ve tebaaya karşı merhametin üstünlüğünü dile getirmiştir."
     ],
     eserleri: [
       {
-        tur: "Hukuk & Kanunname",
+        tur: "Hukuk & Kanunname • 1520–1566",
         baslik: "Kanunnâme-i Sultan Süleyman",
-        aciklama: "Ceza, vergi, arazi ve yönetim hukukunu devrin şartlarına göre düzenleyen kapsamlı Osmanlı kanun külliyatı."
+        aciklama: "Ceza, vergi, arazi, tımar ve yönetim hukukunu devrin ihtiyaçlarına göre düzenleyen ve imparatorluk genelinde hukuk birliği sağlayan kapsamlı kanun külliyatı."
       },
       {
         tur: "Edebiyat • Muhibbî Mahlası",
         baslik: "Muhibbî Divanı",
-        aciklama: "Kanuni Sultan Süleyman'ın kaleme aldığı ve Divan edebiyatının en hacimli şiir koleksiyonlarından biri olan divan."
+        aciklama: "İki bin yedi yüzü aşkın gazeliyle Divan edebiyatının en hacimli şiir koleksiyonlarından birini oluşturan edebî eser."
+      },
+      {
+        tur: "Mimari & Sosyal Külliye • 1550–1557",
+        baslik: "Süleymaniye Külliyesi ve Medreseleri",
+        aciklama: "Mimar Sinan tarafından inşa edilen; cami, tıp medresesi, darüşşifa, kütüphane ve imarethaneleriyle İstanbul siluetinin tacı olan ilim ve kültür merkezi."
       }
     ],
     sozleri: [
       "Halk içinde muteber bir nesne yok devlet gibi / Olmaya devlet cihânda bir nefes sıhhat gibi.",
       "Adalet, mülkün ve sultanlığın temelidir; kanun önünde herkes eşittir.",
-      "Büyük devletler yalnızca seferlerle değil, ilim, sanat ve hukuk düzeniyle yüzyıllara hükmeder."
+      "Büyük devletler yalnızca seferlerle değil, ilim, sanat ve hukuk düzeniyle yüzyıllara hükmeder.",
+      "Saltanat dedikleri ancak bir cihan kavgasıdır; asıl baki kalan gönüllerde bırakılan hoş sedadır."
     ],
     kaynakca: [
       "Feridun Emecen, 'Süleyman I', TDV İslâm Ansiklopedisi, Cilt 38.",
-      "Halil İnalcık, Osmanlı İmparatorluğu Klasik Çağ, Yapı Kredi Yayınları.",
-      "Coşkun Ak, Muhibbî Dîvânı, Kültür ve Turizm Bakanlığı Yayınları."
+      "Halil İnalcık, Osmanlı İmparatorluğu Klasik Çağ (1300–1600), Yapı Kredi Yayınları, İstanbul.",
+      "Coşkun Ak, Muhibbî Dîvânı, Kültür ve Turizm Bakanlığı Yayınları, Ankara.",
+      "Gülru Necipoğlu, Sinan Çağı: Osmanlı İmparatorluğu'nda Mimari Kültür, İstanbul Bilgi Üniversitesi Yayınları."
     ]
   },
 
@@ -1433,34 +1769,39 @@ const SAHSIYETLER = [
     },
     anaSoz: "Harita çizmek yalnızca kıyıların şeklini değil, rüzgârın, akıntının ve tecrübenin bilgisini kaydetmektir.",
     biyografi: [
-      "Gelibolu'da doğan ve amcası Kemal Reis'in yanında denizciliği öğrenen Pîrî Reis, Akdeniz'den Kızıldeniz ve Hint Okyanusu'na kadar uzanan seferlerde Osmanlı donanmasına komuta etmiştir.",
-      "1513 yılında çizdiği ve Amerika kıtasının doğu kıyılarını en erken ve doğru biçimde gösteren Dünya Haritası ile 1528 tarihli ikinci dünya haritasını Kanuni Sultan Süleyman'a sunmuştur."
+      "1465–1470 yılları arasında Gelibolu'da dünyaya gelen ve asıl adı Muhyiddin Pîrî olan Pîrî Reis, devrin ünlü Türk denizcisi olan amcası Kemal Reis'in yanında Akdeniz'in dört bir yanına düzenlenen seferlere katılarak denizcilik, yıldız gözlemi ve seyir tekniklerini bizzat açık denizlerde öğrendi.",
+      "1487–1510 yılları arasında İspanya kıyılarından Kuzey Afrika'ya, İtalya'dan Ege adalarına kadar uzanan harekâtlarda görev aldı; amcasının 1511'de vefatının ardından Gelibolu'ya çekilerek yıllarca tuttuğu seyir defterlerini, liman çizimlerini ve yerli-yabancı haritaları bir araya getirip 1513 yılında meşhur Dünya Haritası'nı tamamladı.",
+      "Yavuz Sultan Selim'in 1517 Mısır Seferi sırasında donanmasıyla İskenderiye'ye giderek 1513 tarihli Dünya Haritası'nı bizzat padişaha sundu; Kanuni Sultan Süleyman döneminde Rodos seferine katıldı, Makbul İbrahim Paşa'nın teşvikiyle genişlettiği 'Kitâb-ı Bahriye'yi ve 1528 tarihli ikinci dünya haritasını padişaha takdim etti.",
+      "İlerleyen yaşında Hint Kaptanlığı (Süveyş Kaptanı) görevine getirilerek Kızıldeniz, Basra Körfezi ve Umman Denizi'nde Portekiz donanmalarıyla mücadele etti; Maskat'ı fethettikten sonra Hürmüz kuşatması sırasında yaşanan siyasi anlaşmazlıklar neticesinde 1553 yılında Kahire'de idam edildi."
     ],
     dusunceleri: [
-      "Pîrî Reis, denizciliği yalnızca cesarete değil, pusula, yıldız gözlemi, çok dilli kaynak taraması ve saha tecrübesine dayalı bir bilim dalı olarak ele almıştır.",
-      "Denizcilerin limanları, sığlıkları ve rüzgâr rejimlerini hatasız tanıyabilmesi için yazılı ve görsel rehberliğin şart olduğuna inanmıştır."
+      "Pîrî Reis, denizciliği yalnızca cesarete dayalı bir serüven değil; matematik, astronomi, rüzgâr bilgisi, akıntı hesapları ve çok dilli kaynak taramasına dayanan sistemli bir pozitif bilim olarak tanımlamıştır.",
+      "1513 Dünya Haritası'nın kenar notlarında Kristof Kolomb'un Amerika keşif haritası dahil yirmiye yakın Arapça, Portekizce ve İspanyolca kaynaktan yararlandığını açıkça belirterek bilimsel dürüstlük ve kaynak atfı geleneğinin erken bir örneğini sergilemiştir.",
+      "Denizcilerin bilmedikleri kıyılarda kayalıklara veya sığlıklara çarparak can ve gemi kaybetmemesi için her limanın derinliğini, su kaynaklarını ve demirleme noktalarını ayrıntılı haritalarla kayıt altına almayı insanî bir görev saymıştır."
     ],
     eserleri: [
       {
-        tur: "Denizcilik & Coğrafya • 1521–1526",
-        baslik: "Kitâb-ı Bahriye",
-        aciklama: "Akdeniz ve Ege kıyılarındaki limanları, adaları, akıntıları ve yüzlerce ayrıntılı haritayı barındıran eşsiz denizcilik kılavuzu."
+        tur: "Kartografya • 1513 & 1528",
+        baslik: "Pîrî Reis Dünya Haritaları",
+        aciklama: "Ceylan derisi üzerine çizilen, Amerika kıtasının doğu kıyılarını en erken ve doğru biçimde gösteren, Topkapı Sarayı Müzesi'nde korunan tarihî haritalar."
       },
       {
-        tur: "Kartografya • 1513",
-        baslik: "Pîrî Reis Dünya Haritası",
-        aciklama: "Yirmiye yakın yerli ve yabancı haritadan yararlanılarak ceylan derisi üzerine çizilen ve Topkapı Sarayı'nda korunan tarihi harita."
+        tur: "Denizcilik & Coğrafya • 1521–1526",
+        baslik: "Kitâb-ı Bahriye",
+        aciklama: "Akdeniz ve Ege kıyılarındaki limanları, adaları, fırtına işaretlerini ve 290'ı aşkın renkli portolan haritasını barındıran anıtsal denizcilik kılavuzu."
       }
     ],
     sozleri: [
       "Harita çizmek yalnızca kıyıların şeklini değil, rüzgârın, akıntının ve tecrübenin bilgisini kaydetmektir.",
       "Denizde tedbir ve ilim olmadan yelken açan, fırtınaya kendi eliyle teslim olur.",
-      "Gördüğümüz her limanı, adayı ve sığlığı gelecek denizcilere ışık olsun diye kayda geçirdik."
+      "Gördüğümüz her limanı, adayı ve sığlığı gelecek denizcilere ışık olsun diye kayda geçirdik.",
+      "Pusula ve harita ilmini bilmeyen kaptan, engin denizde kör yolcudur."
     ],
     kaynakca: [
       "Afet İnan, Pîrî Reis'in Hayatı ve Eserleri, Türk Tarih Kurumu Yayınları, Ankara.",
       "Fikret Sarıcaoğlu, 'Pîrî Reis', TDV İslâm Ansiklopedisi, Cilt 34.",
-      "Pîrî Reis, Kitâb-ı Bahriye, Kültür ve Turizm Bakanlığı Yayınları."
+      "Pîrî Reis, Kitâb-ı Bahriye (Haz. Ertuğrul Zekai Ökte), Kültür ve Turizm Bakanlığı Yayınları.",
+      "Gregory C. McIntosh, The Piri Reis Map of 1513, University of Georgia Press."
     ]
   },
 
@@ -1486,29 +1827,39 @@ const SAHSIYETLER = [
     },
     anaSoz: "Denizlere hâkim olan cihana hâkim olur.",
     biyografi: [
-      "Midilli'de doğan Hızır Reis (Barbaros Hayreddin Paşa), ağabeyi Oruç Reis ile birlikte Kuzey Afrika kıyılarında kurduğu deniz gücüyle Cezayir'i Osmanlı topraklarına katmış ve 1533'te Kaptan-ı Derya makamına getirilmiştir.",
-      "28 Eylül 1538'de Andrea Doria komutasındaki birleşik Haçlı donanmasını Preveze'de kesin bir yenilgiye uğratarak Akdeniz'de uzun sürecek Osmanlı deniz üstünlüğünü kurmuştur."
+      "1478 yılı civarında Midilli Adası'nda Vardarlı sipahi Yakup Ağa'nın oğlu olarak dünyaya gelen ve asıl adı Hızır olan Barbaros Hayreddin Paşa, ağabeyi Oruç Reis ile birlikte Doğu ve Batı Akdeniz'de deniz ticareti ve gaza faaliyetlerine katılarak yetişti.",
+      "İspanyol baskısı altındaki Kuzey Afrika kıyılarına yerleşerek Cezayir'i fethetti; ağabeyi Oruç Reis'in 1518'de şehit düşmesinin ardından kurduğu bu stratejik deniz üssünü Yavuz Sultan Selim'e bağlayarak Cezayir Beylerbeyi unvanını aldı ve Endülüs'te zulme uğrayan on binlerce Müslüman ve Yahudi'yi gemileriyle Kuzey Afrika'ya taşıdı.",
+      "1533 yılında Kanuni Sultan Süleyman'ın davetiyle İstanbul'a gelerek Kaptan-ı Derya tayin edildi; Osmanlı tersanelerini ve kadırga filosunu yeniden teşkilatlandırdı. 28 Eylül 1538 tarihinde Andrea Doria komutasındaki dev Haçlı donanmasını Preveze Deniz Muharebesi'nde kesin bir bozguna uğratarak Akdeniz'de yüzyıllar sürecek Türk deniz üstünlüğünü kurdu.",
+      "1543–1544 yıllarında Fransız ittifakı kapsamında Nice ve Toulon seferlerini yöneterek Batı Akdeniz'de Osmanlı sancağını dalgalandırdı ve 4 Temmuz 1546 tarihinde İstanbul'da hayatını kaybetti."
     ],
     dusunceleri: [
-      "Barbaros Hayreddin Paşa, karadaki imparatorluk gücünün ancak güçlü bir tersane, manevra kabiliyeti yüksek kadırgalar ve deniz stratejisiyle tamamlanabileceğini savunmuştur.",
-      "Rüzgâr yönünü ve deniz akıntılarını lehine çeviren hilal taktiğiyle sayıca üstün donanmaları parçalama stratejisini geliştirmiştir."
+      "Barbaros Hayreddin Paşa, kara ordularıyla kurulan imparatorlukların ancak deniz ticaret yollarını ve boğazları kontrol eden güçlü bir donanmayla kalıcı olabileceğini savunmuştur.",
+      "Savaş taktiğinde ağır ve yavaş kalyonlara karşı manevra kabiliyeti yüksek hafif kadırgaları tercih etmiş; rüzgâr yönünü bekleyip düşman hattını hilal düzeniyle kuşatarak merkezden parçalama yöntemini deniz harbine uyarlamıştır.",
+      "Turgut Reis, Salih Reis ve Kılıç Ali Paşa gibi büyük Türk denizcilerini bizzat yetiştirerek Osmanlı denizciliğini kurumsal bir ekole dönüştürmüştür."
     ],
     eserleri: [
       {
         tur: "Denizcilik Tarihi & Hatırat",
         baslik: "Gazavât-ı Hayreddin Paşa",
-        aciklama: "Kanuni Sultan Süleyman'ın emriyle Seyyid Murâdî tarafından Barbaros'un ağzından kaleme alınan Akdeniz seferleri ve denizcilik hatıratı."
+        aciklama: "Kanuni Sultan Süleyman'ın emriyle Seyyid Murâdî tarafından bizzat Barbaros'un ağzından kaleme alınan Akdeniz seferleri ve deniz stratejisi hatıratı."
+      },
+      {
+        tur: "Deniz Gücü & Teşkilat • 1533–1546",
+        baslik: "Osmanlı Akdeniz Donanması ve Cezayir Beylerbeyliği",
+        aciklama: "Kuzey Afrika'yı imparatorluğa bağlayan, Tersâne-i Âmire üretim kapasitesini modernize eden ve Akdeniz'i kontrol altına alan deniz teşkilatı."
       }
     ],
     sozleri: [
       "Denizlere hâkim olan cihana hâkim olur.",
       "Korkak bezirgân ne kâr eder ne ziyan; denizde zafer cesaret ve manevra süratiyle kazanılır.",
-      "Sancağımız dalgalandığı sürece Akdeniz'in suları bize dar gelmez."
+      "Sancağımız dalgalandığı sürece Akdeniz'in suları bize dar gelmez.",
+      "Düşmanın çokluğu bizi ürkütmez; rüzgâr ve tedbir bizden yana olduktan sonra zafer yakındır."
     ],
     kaynakca: [
       "İdris Bostan, Beylikten İmparatorluğa Osmanlı Denizciliği, Kitap Yayınevi, İstanbul.",
       "Şerafettin Turan, 'Barbaros Hayreddin Paşa', TDV İslâm Ansiklopedisi, Cilt 5.",
-      "Seyyid Murâdî, Gazavât-ı Hayreddin Paşa (Haz. Mustafa Yıldız), Kültür Bakanlığı Yayınları."
+      "Seyyid Murâdî, Gazavât-ı Hayreddin Paşa (Haz. Mustafa Yıldız), Kültür Bakanlığı Yayınları.",
+      "İsmail Hakkı Uzunçarşılı, Osmanlı Devletinin Merkez ve Bahriye Teşkilâtı, TTK Yayınları, Ankara."
     ]
   },
 
@@ -1534,29 +1885,44 @@ const SAHSIYETLER = [
     },
     anaSoz: "Her eserimde çıraklıktan kalfalığa, kalfalıktan ustalığa uzanan bir arayışın izi vardır.",
     biyografi: [
-      "Kayseri'nin Ağırnas köyünde doğan Mimar Sinan, ordu seferlerinde köprü ve kale inşaatlarında kazandığı mühendislik tecrübesinin ardından 1538'de Hassa Başmimarı olmuş ve yarım asır boyunca imparatorluğun dört bir yanında 370'i aşkın eser inşa etmiştir.",
-      "Şehzade Camii'ni 'çıraklık', Süleymaniye Camii'ni 'kalfalık', Edirne Selimiye Camii'ni ise 'ustalık' eseri olarak tanımlamıştır."
+      "1489 yılı civarında Kayseri'nin Ağırnas köyünde dünyaya gelen Sinan bin Abdülmennan, Yavuz Sultan Selim döneminde devşirme olarak İstanbul'a getirilerek dülgerlik ve yapı ustalığı eğitimi aldı; Yeniçeri Ocağı bünyesinde Belgrad, Rodos, Mohaç, Viyana, Irakeyn ve Boğdan seferlerine katıldı.",
+      "1538 Boğdan Seferi sırasında Prut Nehri üzerine on üç gün gibi olağanüstü kısa bir sürede kurduğu köprüyle Kanuni Sultan Süleyman'ın dikkatini çekti ve aynı yıl Hassa Başmimarı tayin edildi. Kanuni, II. Selim ve III. Murad dönemlerinde yarım asır boyunca bu makamı yürüttü.",
+      "İstanbul'da Şehzade Camii'ni (1548) 'çıraklık', Süleymaniye Külliyesi'ni (1557) 'kalfalık', Edirne'de Ayasofya'nın kubbe çapını aşarak sekiz fil ayağı üzerine oturttuğu Selimiye Camii'ni (1575) ise 'ustalık' eseri olarak inşa etti.",
+      "İmparatorluğun dört bir yanında cami, medrese, köprü, su kemeri, hamam, kervansaray ve darüşşifa olmak üzere 375'i aşkın esere imza atan Mimar Sinan, 1588 yılında İstanbul'da vefat etti ve Süleymaniye Külliyesi'nin yanı başındaki kendi tasarladığı sade türbeye defnedildi."
     ],
     dusunceleri: [
-      "Mimar Sinan, mimariyi yalnızca görkemli taş yapılar kurmak olarak değil; akustik, statik denge, gün ışığı ve insan ölçeğiyle uyumlu yaşayan mekânlar tasarlamak olarak görmüştür.",
-      "Süleymaniye'de uyguladığı hava akımı ve is odası sistemleri, onun çağının çok ötesindeki çevre ve mühendislik bilincini ortaya koyar."
+      "Mimar Sinan, mimariyi dış görünüşü ağırlaştıran taş yığınları yerine tek merkezî kubbe altında bütünleşen ferah, aydınlık ve kesintisiz bir iç mekân sanatı olarak yorumlamıştır.",
+      "Mühendislik çözümlerinde deprem dayanımı için temel kazık ve harç sistemleri, sesin mekânın her noktasına eşit yayılması için kubbe içi akustik küpler ve kandil islerinin mürekkep üretiminde değerlendirildiği hava akımı kanalları geliştirerek mimariyi fizik, akustik ve çevre bilimiyle bütünleştirmiştir.",
+      "Her yapıyı bulunduğu şehrin topografyası ve siluetiyle uyumlu bir kentsel bütünlük parçası olarak tasarlamıştır."
     ],
     eserleri: [
       {
-        tur: "Mimari Şaheser • 1550–1575",
-        baslik: "Süleymaniye ve Selimiye Külliyeleri",
-        aciklama: "Kubbe mühendisliği, akustik hesapları ve şehir siluetiyle bütünleşen estetiğiyle dünya mimarlık tarihinin zirve eserleri."
+        tur: "Mimari Başyapıt • 1568–1575",
+        baslik: "Edirne Selimiye Camii ve Külliyesi",
+        aciklama: "Sekiz büyük paye üzerine oturan 31,30 metre çapındaki devasa kubbesi ve zarif minareleriyle Mimar Sinan'ın 'ustalık eserim' dediği dünya mirası."
+      },
+      {
+        tur: "Kentsel Külliye • 1550–1557",
+        baslik: "İstanbul Süleymaniye Külliyesi",
+        aciklama: "Haliç'e hâkim tepede cami, dört medrese, tıp okulu, darüşşifa, kütüphane ve imarethaneleriyle İstanbul siluetini tanımlayan dev kompleks."
+      },
+      {
+        tur: "Mühendislik & Altyapı • 1554–1567",
+        baslik: "Mağlova Su Kemeri ve Büyükçekmece Köprüsü",
+        aciklama: "İstanbul'un su sorununu çözen iki katlı anıtsal su kemeri ile dört ayrı köprüden oluşan dâhiyane mühendislik yapısı."
       }
     ],
     sozleri: [
       "Her eserimde çıraklıktan kalfalığa, kalfalıktan ustalığa uzanan bir arayışın izi vardır.",
       "Taşa şekil veren el değil, akıl, ölçü ve aşktır.",
-      "Bir yapıyı yüzyıllar boyu ayakta tutan şey, görünmeyen temellerindeki sağlam hesap ve dengedir."
+      "Bir yapıyı yüzyıllar boyu ayakta tutan şey, görünmeyen temellerindeki sağlam hesap ve dengedir.",
+      "Hamdolsun ki Selimiye'de Ayasofya kubbesinden daha büyük bir kubbeyi göğe yükseltmek nasip oldu."
     ],
     kaynakca: [
       "Doğan Kuban, Sinan'ın Sanatı ve Selimiye, Tarih Vakfı Yurt Yayınları, İstanbul.",
       "Sâî Mustafa Çelebi, Tezkiretü'l-Bünyân ve Tezkiretü'l-Ebniye (Haz. Hayati Develi), Koç Kültür Sanat.",
-      "Selçuk Mülayim, 'Sinan', TDV İslâm Ansiklopedisi, Cilt 37."
+      "Selçuk Mülayim, 'Sinan', TDV İslâm Ansiklopedisi, Cilt 37.",
+      "Aptullah Kuran, Mimar Sinan, Hürriyet Vakfı Yayınları, İstanbul."
     ]
   },
 
@@ -1582,34 +1948,44 @@ const SAHSIYETLER = [
     },
     anaSoz: "Aklî ilimleri terk eden bir toplum, devlet işlerinde basiretini kaybeder.",
     biyografi: [
-      "1609 yılında İstanbul'da doğan Kâtip Çelebi (Hacı Halife), ordu kâtipliği görevinden ayrıldıktan sonra tüm ömrünü kitap toplamaya, coğrafya, tarih ve bibliyografya araştırmalarına adamıştır.",
-      "Latince kaynakları Türkçeye çevirterek Batı'daki coğrafya ve astronomi gelişmelerini Osmanlı ilim dünyasına tanıtan öncü isim olmuştur."
+      "Şubat 1609 tarihinde İstanbul'da doğan ve asıl adı Mustafa bin Abdullah (bürokrasideki unvanıyla Hacı Halife) olan Kâtip Çelebi, genç yaşta Anadolu Muhasebesi ve Süvari Mukabelesi kalemlerinde ordu kâtibi olarak göreve başladı; Erzurum, Bağdat ve Revan seferlerine katılarak imparatorluğun doğu eyaletlerini yakından tanıdı.",
+      "1635 yılında İstanbul'a döndükten sonra kendisine kalan mirası tamamen kitap satın almaya ve özel dersler yoluyla tarih, coğrafya, astronomi, matematik ve tıp öğrenmeye ayırdı; 1645 Girit Seferi sırasında Batı Avrupa kaynaklarından gelen harita ve coğrafya kitaplarının önemini fark ederek Latince atlasları Türkçeye çevirtti.",
+      "İslam dünyasında o güne kadar yazılmış on dört bin beş yüzü aşkın eseri ve üç yüzü aşkın bilim dalını alfabetik sırayla inceleyen 'Keşfü'z-Zünûn'u yirmi yıllık titiz bir çalışmayla kaleme aldı; ayrıca modern dünya coğrafyasını haritalarla tanıtan 'Cihannümâ'yı hazırladı.",
+      "Kısa ömrüne tarih, coğrafya, denizcilik ve devlet ıslahatı alanlarında yirmiden fazla temel eser sığdıran Kâtip Çelebi, 6 Ekim 1657 tarihinde İstanbul'da hayatını kaybetti."
     ],
     dusunceleri: [
-      "Kâtip Çelebi, Osmanlı medreselerinde felsefe, matematik ve coğrafya gibi aklî ilimlerin ihmal edilmesini devlet gerilemesinin temel nedenlerinden biri olarak görmüştür.",
-      "Toplumsal ve mali sorunların yasaklarla değil, akılcı ıslahatlarla ve sebep-sonuç analiziyle çözülebileceğini savunmuştur."
+      "Kâtip Çelebi, Osmanlı medrese programlarından felsefe, matematik ve coğrafya gibi aklî ilimlerin çıkarılmasını devletin idari ve askerî gerilemesinin en önemli sebebi olarak teşhis etmiştir. Ona göre hikmet ve felsefeden yoksun kalan bir toplum, dinî ve hukukî metinleri dahi dar kalıplar içinde yorumlamaya mahkûm olur.",
+      "Devlet krizlerinin İbn Haldun'un 'organik devlet' yaklaşımı doğrultusunda bilimsel sebeplerle analiz edilmesi gerektiğini savunmuş; bütçe açıkları, tımar bozulmaları ve aşırı vergilendirmenin yasaklarla değil kurumsal ıslahatlarla çözülebileceğini ortaya koymuştur.",
+      "Doğu ile Batı bilim mirası arasında tercüme ve eleştirel karşılaştırma köprüsü kurarak Osmanlı düşüncesinde yenileşmenin öncüsü olmuştur."
     ],
     eserleri: [
       {
-        tur: "Coğrafya • 1648",
+        tur: "Coğrafya & Kartografya • 1648–1654",
         baslik: "Cihannümâ",
-        aciklama: "Dünya kıtalarını, denizlerini ve ülkelerini haritalar eşliğinde tanıtan sistematik coğrafya eseri."
+        aciklama: "Mercator ve Hondius'un Atlas Minor'u dahil Batı kaynakları ile İslam coğrafya eserlerini birleştirerek kıtaları, ülkeleri ve denizleri haritalarla tanıtan başyapıt."
       },
       {
-        tur: "Bibliyografya & İlimler Tarihi",
-        baslik: "Keşfü'z-Zünûn",
-        aciklama: "On dört bin beş yüzü aşkın kitabı ve üç yüze yakın ilim dalını alfabetik sırayla tanıtan dev ansiklopedik kaynak."
+        tur: "Bibliyografya & İlimler Tarihi • 1653",
+        baslik: "Keşfü'z-Zünûn an Esâmi'l-Kütüb ve'l-Fünûn",
+        aciklama: "14.500'den fazla eseri, yazarlarını ve 300'ü aşkın ilim dalının sınıflandırmasını içeren, Doğu ve Batı oryantalizminde temel başvuru kaynağı sayılan ansiklopedi."
+      },
+      {
+        tur: "Devlet Islahatı & Denizcilik • 1653–1656",
+        baslik: "Düstûrü'l-Amel ve Tuhfetü'l-Kibâr fî Esfâri'l-Bihâr",
+        aciklama: "Devlet maliyesi ve bürokrasi reformlarını inceleyen Düstûrü'l-Amel ile Osmanlı denizcilik tarihini ve donanma stratejisini anlatan Tuhfetü'l-Kibâr."
       }
     ],
     sozleri: [
       "Aklî ilimleri terk eden bir toplum, devlet işlerinde basiretini kaybeder.",
       "Coğrafya bilmeyen bir devlet adamı, ülkesinin sınırlarını ve komşularının gücünü doğru tartamaz.",
-      "İlim mirasından habersiz kalanlar, daha önce çözülmüş meseleleri yeniden aramakla ömür tüketir."
+      "İlim mirasından habersiz kalanlar, daha önce çözülmüş meseleleri yeniden aramakla ömür tüketir.",
+      "Cehalet ve taassup bir memlekete hâkim olursa, orada ne adalet kalır ne de ilim."
     ],
     kaynakca: [
-      "Orhan Şaik Gökyay, Kâtip Çelebi: Yaşamı, Kişiliği ve Yapıtlarından Seçmeler, Türkiye İş Bankası Kültür Yayınları.",
+      "Orhan Şaik Gökyay, Kâtip Çelebi: Yaşamı, Kişiliği ve Yapıtlarından Seçmeler, Türkiye İş Bankası Kültür Yayınları, İstanbul.",
       "Bekir Kütükoğlu, 'Kâtib Çelebi', TDV İslâm Ansiklopedisi, Cilt 25.",
-      "Kâtip Çelebi, Mîzânü'l-Hak fî İhtiyâri'l-Ehakk, Tercüman 1001 Temel Eser."
+      "Kâtip Çelebi, Mîzânü'l-Hak fî İhtiyâri'l-Ehakk, Tercüman 1001 Temel Eser, İstanbul.",
+      "Adnan Adıvar, Osmanlı Türklerinde İlim, Remzi Kitabevi, İstanbul."
     ]
   },
 
@@ -1635,29 +2011,39 @@ const SAHSIYETLER = [
     },
     anaSoz: "Devlet otoritesi sarsıldığında nizam bozulur; kanun ve disiplin olmadan hiçbir ıslahat tutmaz.",
     biyografi: [
-      "1623 yılında henüz on bir yaşındayken tahta çıkan Sultan IV. Murad, idareyi bizzat eline aldıktan sonra başkentteki ve taşradaki isyanları bastırarak sarsılan devlet otoritesini yeniden tesis etmiştir.",
-      "Ordusunun başında çıktığı 1635 Revan ve 1638 Bağdat seferleriyle doğu sınırlarını güvenceye almış ve Kasr-ı Şirin Antlaşması'nın zeminini hazırlamıştır."
+      "27 Temmuz 1612 tarihinde İstanbul'da Sultan I. Ahmed ve Kösem Sultan'ın oğlu olarak dünyaya gelen Murad, amcası I. Mustafa'nın tahttan indirilmesinin ardından 10 Eylül 1623 tarihinde henüz on bir yaşındayken Osmanlı tahtına çıktı; saltanatının ilk dokuz yılında devlet işleri naibe olarak Kösem Sultan ve vezirlerin elinde yürütüldü.",
+      "1632 yılında başkentte kapıkulu askerlerinin sarayı basarak sadrazamı öldürmesi ve taşrada Abaza Mehmed Paşa gibi isyanların devleti sarsması üzerine yirmi yaşında yönetimi bizzat eline aldı; sert tedbirlerle zorbaları tasfiye ederek hem İstanbul'da hem de eyaletlerde merkezi otoriteyi yeniden tesis etti.",
+      "Kanuni Sultan Süleyman'dan sonra ordunun başında bizzat sefere çıkan ilk padişah olarak 1635 yılında Revan (Erivan) Kalesi'ni fethetti; 1638 yılında ise 197 günlük zorlu bir yürüyüş ve kırk günlük kuşatma sonucunda on beş yıldır Safevîlerin elinde bulunan Bağdat'ı yeniden Osmanlı topraklarına kattı ve 1639 Kasr-ı Şirin Antlaşması'nın zeminini hazırladı.",
+      "İmparatorluğun askerî itibarını ve mali dengesini yeniden ayağa kaldıran Sultan IV. Murad, henüz yirmi yedi yaşındayken 8 Şubat 1640 tarihinde İstanbul'da hayatını kaybetti."
     ],
     dusunceleri: [
-      "IV. Murad, devletin gerileme belirtilerine karşı Koçi Bey ve Kâtip Çelebi gibi devlet adamlarına risaleler hazırlatarak kurumsal aksaklıkların tespit edilmesini sağlamıştır.",
-      "Kamu düzeninin ve mali disiplinin ancak tavizsiz kanun uygulamasıyla korunabileceğine inanmıştır."
+      "IV. Murad, bozulan devlet düzenini yüzeysel tedbirlerle değil köklü kurumsal teşhislerle düzeltmek amacıyla Koçi Bey ve Kâtip Çelebi gibi tecrübeli bürokratlara layihalar (reform raporları) hazırlatmış; rüşvetin önlenmesi, tımarların gerçek askerlere verilmesi ve ilmiye sınıfında liyakate dönülmesi için sıkı denetimler uygulamıştır.",
+      "Hükümdarın saray duvarları arkasına çekilmek yerine bizzat halkın ve ordunun içinde bulunması gerektiğine inanmış; olağanüstü fiziksel gücü, biniciliği ve cephedeki cesaretiyle asker üzerinde mutlak disiplin sağlamıştır.",
+      "Bağdat ve Revan zaferlerinin anısına Topkapı Sarayı'nda inşa ettirdiği çinili köşklerle klasik Osmanlı saray mimarisine zarif halkalar eklemiştir."
     ],
     eserleri: [
       {
-        tur: "Devlet Islahatı & Mimari • 1631–1639",
-        baslik: "Koçi Bey Risalesi ve Bağdat Köşkü",
-        aciklama: "Devlet teşkilatındaki bozulmaların çözüm yollarını ele alan ıslahat raporları ile Bağdat zaferinin anısına inşa edilen klasik köşk."
+        tur: "Devlet Islahatı • 1631",
+        baslik: "Koçi Bey Risalesi ve Islahat Layihaları",
+        aciklama: "Sultan IV. Murad'ın emriyle hazırlanan, Osmanlı kurumlarındaki bozulma sebeplerini ve Kanuni dönemi kanunlarına dönüş reçetesini sunan tarihî raporlar."
+      },
+      {
+        tur: "Mimari • 1635–1639",
+        baslik: "Topkapı Sarayı Revan ve Bağdat Köşkleri",
+        aciklama: "1635 Revan ve 1638 Bağdat zaferlerinin hatırasına inşa edilen, İznik çinileri ve sedef kakma işçiliğiyle klasik Osmanlı sivil mimarisinin zirve yapıları."
       }
     ],
     sozleri: [
       "Devlet otoritesi sarsıldığında nizam bozulur; kanun ve disiplin olmadan hiçbir ıslahat tutmaz.",
       "Hükümdar, devletin kudretini bizzat sahada ve ordunun başında göstermelidir.",
-      "Zulmün ve başıbozukluğun kökünü kazımadan halkın huzuru sağlanamaz."
+      "Zulmün ve başıbozukluğun kökünü kazımadan halkın huzuru sağlanamaz.",
+      "Atalarımızın kanla aldığı Bağdat'ı yeniden şanlı sancağımıza kavuşturmak boynumuzun borcuydu."
     ],
     kaynakca: [
       "Abdülkadir Özcan, 'Murad IV', TDV İslâm Ansiklopedisi, Cilt 31.",
       "Koçi Bey Risalesi (Haz. Yılmaz Kurt), Akçağ Yayınları, Ankara.",
-      "İsmail Hakkı Uzunçarşılı, Osmanlı Tarihi III, Türk Tarih Kurumu Yayınları."
+      "İsmail Hakkı Uzunçarşılı, Osmanlı Tarihi III, Türk Tarih Kurumu Yayınları, Ankara.",
+      "Naîmâ Mustafa Efendi, Târih-i Na'îmâ (Haz. Mehmet İpşirli), Türk Tarih Kurumu Yayınları."
     ]
   },
 
@@ -1683,34 +2069,45 @@ const SAHSIYETLER = [
     },
     anaSoz: "Kültür (hars) millîdir, medeniyet ise milletlerarasıdır.",
     biyografi: [
-      "1876 yılında Diyarbakır'da doğan Ziya Gökalp, İstanbul Darülfünunu'nda Türkiye'nin ilk sosyoloji kürsüsünü kurmuş; edebiyat, tarih, dil ve toplum bilimi alanlarındaki eserleriyle Cumhuriyet dönemi fikir hayatına yön vermiştir.",
-      "Türk dilinin sadeleşmesi, milli kültür değerlerinin bilimsel yöntemlerle derlenmesi ve çağdaşlaşma hamlesinin fikrî altyapısının oluşturulmasında belirleyici bir rol oynamıştır."
+      "23 Mart 1876 tarihinde Diyarbakır'da dünyaya gelen Mehmed Ziya, doğu klasiklerini ve Fransızca sosyoloji-felsefe literatürünü birlikte inceleyerek yetişti; İstanbul'da Baytar Mektebi'nde okuduğu yıllarda hürriyet ve meşrutiyet düşünceleri sebebiyle tutuklanıp Diyarbakır'a sürgün edildi.",
+      "1909'dan itibaren Selânik'te 'Genç Kalemler' dergisi çevresinde Ömer Seyfettin ve Ali Canip Yöntem ile birlikte 'Yeni Lisan' hareketine öncülük ederek konuşma dili ile yazı dili arasındaki uçurumu kapatmaya çalıştı.",
+      "1915 yılında İstanbul Darülfünunu'nda (İstanbul Üniversitesi) Türkiye'nin ilk sosyoloji (içtimaiyat) kürsüsünü kurarak toplum bilimini akademik bir disiplin haline getirdi; I. Dünya Savaşı sonrası Malta sürgününün ardından Diyarbakır'da 'Küçük Mecmua'yı yayımlayarak Millî Mücadele'ye fikrî destek verdi.",
+      "Cumhuriyet'in ilanından sonra Telif ve Tercüme Heyeti Başkanlığına atandı, Diyarbakır milletvekili olarak 1924 Anayasası ve eğitim-kültür politikalarının hazırlanmasına katkıda bulundu ve 25 Ekim 1924 tarihinde İstanbul'da hayatını kaybetti."
     ],
     dusunceleri: [
-      "Ziya Gökalp, bir milletin kendi dilini, ahlakını ve sanatını ifade eden 'hars' (kültür) değerlerini koruyarak çağdaş bilim ve teknolojiyi temsil eden 'medeniyet' ile uyum içinde birleşmesi gerektiğini savunmuştur.",
-      "Bireysel çıkarların üstünde toplumsal dayanışma ve ortak ülkü bilincini yerleştirmiştir."
+      "Ziya Gökalp'in düşünce sisteminin temelini 'hars' (millî kültür) ile 'medeniyet' ayrımı oluşturur. Ona göre bir milletin dili, ahlakı, sanatı ve manevi değerleri olan hars millî ve özgündür; bilim, teknoloji ve metotları ifade eden medeniyet ise milletlerarasıdır ve ikisi birbirini yok etmeden uyum içinde birleşmelidir.",
+      "Milleti ırk veya biyolojik köken üzerinden değil; dil, kültür, terbiye ve ortak ülkü birliği temelinde tanımlayarak kapsayıcı ve çağdaş bir millet anlayışı geliştirmiştir.",
+      "Toplumsal ilerleme için bireycilik yerine meslek ahlakı, dayanışma (tesanütçülük), kadın-erkek eşitliği ve konuşulan İstanbul Türkçesinin ortak yazı dili olması gerektiğini savunmuştur."
     ],
     eserleri: [
       {
-        tur: "Sosyoloji & Düşünce • 1923",
+        tur: "Sosyoloji & Düşünce Programı • 1923",
         baslik: "Türkçülüğün Esasları",
-        aciklama: "Dil, estetik, ahlak, hukuk, ekonomi ve siyaset alanlarında milli kültür ve çağdaşlaşma programını sistematik olarak ortaya koyan eser."
+        aciklama: "Dilde, estetikte, ahlakta, hukukta, ekonomide ve siyasette millî kültür ile çağdaş medeniyet sentezini sistemli biçimde ortaya koyan temel eser."
       },
       {
-        tur: "Tarih & Kültür",
-        baslik: "Türk Medeniyeti Tarihi ve Türkleşmek, İslâmlaşmak, Muâsırlaşmak",
-        aciklama: "Eski Türk toplum yapısını, töresini ve modernleşme ilkelerini inceleyen temel sosyoloji ve kültür tarihi çalışmaları."
+        tur: "Toplum Bilimi & Modernleşme • 1918",
+        baslik: "Türkleşmek, İslâmlaşmak, Muâsırlaşmak",
+        aciklama: "Türk toplumunun kimlik, inanç ve çağdaşlaşma dinamiklerini uzlaştıran sosyolojik denemelerden oluşan klasik kitap."
+      },
+      {
+        tur: "Kültür Tarihi & Edebiyat • 1914–1926",
+        baslik: "Türk Medeniyeti Tarihi, Kızıl Elma ve Yeni Hayat",
+        aciklama: "Eski Türk devlet ve töre yapısını inceleyen Türk Medeniyeti Tarihi ile sosyal düşüncelerini yalın Türkçe şiirlerle anlattığı edebî eserleri."
       }
     ],
     sozleri: [
       "Kültür (hars) millîdir, medeniyet ise milletlerarasıdır.",
       "Vatan ne Türkiye'dir Türklere, ne Türkistan; vatan büyük ve müebbet bir ülkedir: Turan.",
-      "Dil birliği ve kültür birliği, bir milleti ayakta tutan en güçlü bağdır."
+      "Dil birliği ve kültür birliği, bir milleti ayakta tutan en güçlü bağdır.",
+      "Aruz sizin olsun, hece bizimdir; halkın söylediği Türkçe bizimdir.",
+      "Fert yok, cemiyet var; hak yok, vazife var; ben değil, biz varız."
     ],
     kaynakca: [
-      "Ziya Gökalp, Türkçülüğün Esasları (Haz. Mehmet Kaplan), Kültür Bakanlığı Yayınları.",
-      "Hilmi Ziya Ülken, Türkiye'de Çağdaş Düşünce Tarihi, Türkiye İş Bankası Kültür Yayınları.",
-      "Niyazi Berkes, Türk Düşününde Batı Sorunu, Bilgi Yayınevi."
+      "Ziya Gökalp, Türkçülüğün Esasları (Haz. Mehmet Kaplan), Kültür Bakanlığı Yayınları, Ankara.",
+      "Hilmi Ziya Ülken, Türkiye'de Çağdaş Düşünce Tarihi, Türkiye İş Bankası Kültür Yayınları, İstanbul.",
+      "Niyazi Berkes, Türk Düşününde Batı Sorunu, Bilgi Yayınevi, Ankara.",
+      "Orhan Türkdoğan, Ziya Gökalp Sosyolojisinin Temel İlkeleri, Ötüken Neşriyat, İstanbul."
     ]
   },
 
@@ -1736,34 +2133,45 @@ const SAHSIYETLER = [
     },
     anaSoz: "Hayatta en hakiki mürşit ilimdir, fendir.",
     biyografi: [
-      "1881 yılında Selânik'te doğan Mustafa Kemal Atatürk, Trablusgarp, Balkan ve Çanakkale cephelerindeki askeri başarılarının ardından 19 Mayıs 1919'da Samsun'a çıkarak Millî Mücadele'yi başlatmıştır.",
-      "Sakarya ve Büyük Taarruz zaferleriyle vatanı işgalden kurtarmış; 29 Ekim 1923'te Cumhuriyet'i ilan ederek eğitim, hukuk, ekonomi ve kültür alanlarında köklü inkılapları hayata geçirmiştir."
+      "1881 yılında Selânik'te Ali Rıza Efendi ve Zübeyde Hanım'ın oğlu olarak dünyaya gelen Mustafa Kemal, Manastır Askerî İdadisi ve Harp Okulu'nun ardından 1905 yılında Harp Akademisi'ni kurmay yüzbaşı rütbesiyle bitirdi; Trablusgarp ve Balkan savaşlarındaki başarılarının ardından 1915 Çanakkale Muharebeleri'nde Arıburnu, Conkbayırı ve Anafartalar zaferleriyle İstanbul'un işgalini önledi.",
+      "Mondros Mütarekesi sonrasında vatan topraklarının işgale uğraması üzerine 19 Mayıs 1919 tarihinde Samsun'a çıkarak Millî Mücadele'yi başlattı; Havza ve Amasya genelgeleri ile Erzurum ve Sivas kongrelerinde 'millî irade ve tam bağımsızlık' kararlarını millete mal etti ve 23 Nisan 1920'de Ankara'da Türkiye Büyük Millet Meclisi'ni açtı.",
+      "Başkomutan olarak yönettiği 1921 Sakarya Meydan Muharebesi ve 26–30 Ağustos 1922 Büyük Taarruz zaferleriyle vatanı işgalden kurtardı; 24 Temmuz 1923 Lozan Barış Antlaşması ile yeni Türk devletinin bağımsızlığını dünyaya tescil ettirdi ve 29 Ekim 1923 tarihinde Cumhuriyet'i ilan ederek ilk Cumhurbaşkanı seçildi.",
+      "On beş yıllık cumhurbaşkanlığı süresince hukuk, eğitim, harf, kadın hakları, sanayi, tarım, Türk dili ve tarih araştırmaları alanlarında köklü inkılapları hayata geçiren Gazi Mustafa Kemal Atatürk, 10 Kasım 1938 tarihinde İstanbul Dolmabahçe Sarayı'nda ebediyete intikal etti."
     ],
     dusunceleri: [
-      "Atatürk, tam bağımsızlığın ancak milli egemenlik, akılcılık, bilimsel düşünce ve ekonomik kalkınma ile korunabileceğini savunmuştur.",
-      "Dış politikada 'Yurtta sulh, cihanda sulh' ilkesini benimseyerek barışçıl ve saygın bir devlet vizyonu ortaya koymuştur."
+      "Atatürk'ün devlet ve toplum felsefesinin temelinde kayıtsız şartsız millî egemenlik, tam bağımsızlık, akılcılık ve bilimsel düşünce yer alır. Siyasi ve askerî zaferlerin ancak ekonomik bağımsızlık ve eğitim seferberliği ile taçlandırıldığı takdirde kalıcı olabileceğini vurgulamıştır.",
+      "Türk dilinin ve tarihinin bilimsel yöntemlerle araştırılması amacıyla Türk Tarih Kurumu ve Türk Dil Kurumu'nu kurmuş; çağdaş medeniyet seviyesinin üzerine çıkma hedefini taklitçilik değil, aklın ve bilimin rehberliğinde özgün üretim olarak tanımlamıştır.",
+      "Dış politikada 'Yurtta sulh, cihanda sulh' ilkesini benimseyerek komşularla barış, karşılıklı saygı ve uluslararası hukuka dayalı onurlu bir diplomasi çizgisi oluşturmuştur."
     ],
     eserleri: [
       {
-        tur: "Tarihi Hitabe • 1927",
-        baslik: "Nutuk",
-        aciklama: "1919'dan 1927'ye kadar uzanan Millî Mücadele sürecini ve Cumhuriyet'in kuruluş felsefesini bizzat birinci ağızdan anlatan temel eser."
+        tur: "Tarihî Hitabe & Kaynak Eser • 1927",
+        baslik: "Nutuk (1919–1927)",
+        aciklama: "19 Mayıs 1919'da Samsun'a çıkıştan Cumhuriyet'in kuruluşuna ve inkılaplara kadar uzanan süreci belgeleriyle bizzat birinci ağızdan anlatan temel başyapıt."
       },
       {
-        tur: "Eğitim & Bilim • 1937",
+        tur: "Eğitim & Matematik • 1937",
         baslik: "Geometri Kılavuzu",
-        aciklama: "Üçgen, açı, boyut, yüzey ve çap gibi bugün kullandığımız Türkçe matematik terimlerini kazandıran ders kitabı."
+        aciklama: "Üçgen, açı, boyut, yüzey, çap, teğet ve eşkenar gibi günümüzde kullandığımız Türkçe matematik ve geometri terimlerini kazandıran ders kitabı."
+      },
+      {
+        tur: "Siyaset Bilimi & Yurttaşlık • 1930",
+        baslik: "Vatandaş İçin Medenî Bilgiler ve Zâbit ve Kumandan ile Hasbihâl",
+        aciklama: "Demokrasi, hürriyet, devlet ve yurttaşlık bilincini ele alan Medenî Bilgiler ile askerî liderlik ahlakını işleyen Zâbit ve Kumandan ile Hasbihâl."
       }
     ],
     sozleri: [
       "Hayatta en hakiki mürşit ilimdir, fendir.",
       "Egemenlik kayıtsız şartsız milletindir.",
-      "Yurtta sulh, cihanda sulh."
+      "Yurtta sulh, cihanda sulh.",
+      "Benim naçiz vücudum elbet bir gün toprak olacaktır, fakat Türkiye Cumhuriyeti ilelebet payidar kalacaktır.",
+      "Siyasi ve askerî zaferler ne kadar büyük olurlarsa olsunlar, iktisadi zaferlerle taçlandırılmazlarsa meydana gelen zaferler payidar olamaz, az zamanda söner."
     ],
     kaynakca: [
       "Mustafa Kemal Atatürk, Nutuk (1919–1927), Atatürk Araştırma Merkezi Yayınları, Ankara.",
-      "Şerafettin Turan, Mustafa Kemal Atatürk: Kendine Özgü Bir Yaşam ve Kişilik, Bilgi Yayınevi.",
-      "Utkan Kocatürk, Kaynakçalı Atatürk Günlüğü, Atatürk Araştırma Merkezi Yayınları."
+      "Şerafettin Turan, Mustafa Kemal Atatürk: Kendine Özgü Bir Yaşam ve Kişilik, Bilgi Yayınevi, Ankara.",
+      "Utkan Kocatürk, Kaynakçalı Atatürk Günlüğü, Atatürk Araştırma Merkezi Yayınları, Ankara.",
+      "Afet İnan, Medenî Bilgiler ve M. Kemal Atatürk'ün El Yazıları, Türk Tarih Kurumu Yayınları, Ankara."
     ]
   }
 ];
