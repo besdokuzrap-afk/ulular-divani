@@ -2653,4 +2653,300 @@ const SAHSIYETLER = [
       "Roshdi Rashed, Al-Khwārizmī: The Beginnings of Algebra, Saqi Books."
     ]
   }
+  ,
+  {
+    id: "selahaddin-eyyubi",
+    ad: "Selahaddin Eyyubi",
+    unvan: "Kudüs Fatihi ve Eyyûbî Devleti'nin Kurucusu",
+    donem: "1138 – 1193",
+    altBaslik: "Hıttîn'in muzaffer komutanı, Kudüs'ün adalet ve merhamet timsali fatihi",
+    kategoriler: ["Komutanlar & Hükümdarlar", "Devlet Adamları"],
+    portre: "gorseller/selahaddin-eyyubi.png",
+    sahne: "gorseller/sahneler/selahaddin-eyyubi-sahne.jpg",
+    varsayilanSiluet: "komutan",
+    varsayilanSahne: "kale",
+    tema: {
+      anaRenk: "#8B1E1E",
+      vurguRenk: "#D4AF37",
+      arkaPlan: "#16110E",
+      kartArkaPlan: "#211915",
+      metinRengi: "#F4EFE6"
+    },
+    ozet: "Dağınık hâldeki İslam coğrafyasını tek çatı altında birleştirerek 1187 Hıttîn Zaferi ile Kudüs'ü Haçlı işgalinden kurtaran; savaş meydanındaki dehâsı kadar fetihten sonra gösterdiği insanî duruşla hem Doğu hem Batı dünyasında saygı uyandıran büyük hükümdar.",
+    biyografi: [
+      "1138 yılında Tikrit'te doğan Selahaddin Yusuf bin Eyyûb, Nûreddin Mahmud Zengî'nin hizmetinde yetişerek genç yaşta devlet yönetimi ve askerî strateji alanında temayüz etti. Mısır'da Fâtımî hilafetine son vererek Sünnî İslam birliğinin temelini attı ve Nûreddin Zengî'nin vefatının ardından Şam, Halep ve el-Cezîre bölgelerini birleştirerek Eyyûbî Devleti'ni güçlendirdi.",
+      "4 Temmuz 1187'de Hıttîn Muharebesi'nde Haçlı ordusunu kesin bir yenilgiye uğrattıktan hemen sonra 2 Ekim 1187'de Kudüs'ü fethetti. 1099'daki Haçlı işgalinin aksine şehirde tek bir sivilin dahi burnunun kanamasına izin vermeyerek tarihe geçen bir adalet ve merhamet örneği sergiledi.",
+      "III. Haçlı Seferi sırasında Arslan Yürekli Richard başta olmak üzere Avrupa'nın en güçlü hükümdarlarına karşı Kudüs'ü başarıyla savundu. 1193 yılında Şam'da vefat ettiğinde kişisel hazinesinden cenaze masraflarını dahi karşılayamayacak kadar az mal bırakması, onun zühd ve adalet anlayışının en somut göstergesi oldu."
+    ],
+    dusunceDunyasi: [
+      "Siyasi ve askerî zaferin ancak toplumsal adalet ve merhametle kalıcı olacağına inanmıştır.",
+      "İslam dünyasındaki iç çekişmeleri sona erdirerek ortak bir savunma ve medeniyet bilinci inşa etmeyi hedeflemiştir.",
+      "İlim adamlarını, medreseleri ve vakıf kurumlarını himaye ederek fethi imar ve irfanla bütünleştirmiştir."
+    ],
+    eserler: [
+      {
+        baslik: "Kudüs'ün Fethi ve Emannâmesi (1187)",
+        tur: "Tarihî Miras",
+        aciklama: "88 yıllık Haçlı hâkimiyetine son vererek Kudüs'te tüm inanç mensuplarının can ve mal güvenliğini teminat altına alan tarihî dönüm noktası."
+      },
+      {
+        baslik: "Kahire Kalesi (Kal'atü'l-Cebel) ve Medreseler",
+        tur: "İmar & Eğitim",
+        aciklama: "Mısır ve Suriye coğrafyasında inşa ettirdiği savunma yapıları, hastaneler (Bîmâristan) ve ilim merkezleri."
+      }
+    ],
+    sozler: [
+      {
+        metin: "Ben insanlara kılıçla değil, adalet ve ihsanla hükmetmek isterim.",
+        baglam: "Kudüs'ün fethi sonrasındaki yönetim anlayışına dair"
+      },
+      {
+        metin: "Kudüs işgal altındayken ben nasıl gülebilirim, nasıl sevinebilirim?",
+        baglam: "Hıttîn Seferi hazırlıkları esnasında"
+      }
+    ],
+    kaynakca: [
+      "Şeşen, Ramazan. Selâhaddîn Eyyûbî ve Devri. İstanbul: İSAR Yayınları, 2000.",
+      "Şeşen, Ramazan. 'Selâhaddîn-i Eyyûbî'. TDV İslâm Ansiklopedisi. Cilt 36. İstanbul: Türkiye Diyanet Vakfı Yayınları, 2009, s. 337-340.",
+      "Bahâeddin İbn Şeddâd. en-Nevâdirü's-Sultâniyye ve'l-Mehâsinü'l-Yûsufiyye (Selâhaddîn Eyyûbî'nin Hayatı). Çev. Ramazan Şeşen. İstanbul: Yeditepe Yayınevi, 2021."
+    ]
+  },
+  {
+    id: "ahmet-yesevi",
+    ad: "Ahmet Yesevî",
+    unvan: "Pîr-i Türkistan ve Yesevîlik Yolunun Kurucusu",
+    donem: "1093 – 1166",
+    altBaslik: "Bozkırın gönül dilini hikmetle yoğuran Türk tasavvufunun kurucu pîri",
+    kategoriler: ["Mutasavvıflar & Âlimler", "Mütefekkirler & Yazarlar"],
+    portre: "gorseller/ahmet-yesevi.png",
+    sahne: "gorseller/sahneler/ahmet-yesevi-sahne.jpg",
+    varsayilanSiluet: "dervis",
+    varsayilanSahne: "dergah",
+    tema: {
+      anaRenk: "#1B6B73",
+      vurguRenk: "#E0B973",
+      arkaPlan: "#0E191B",
+      kartArkaPlan: "#152528",
+      metinRengi: "#EFF5F5"
+    },
+    ozet: "İslamiyet'in temel esaslarını ve tasavvufî inceliklerini Türkistan bozkırlarındaki halka sade, duru bir Türkçe ve hece vezniyle anlatan; yetiştirdiği dervişler aracılığıyla Anadolu'nun Türkleşmesi ve İslamlaşmasına manevi zemin hazırlayan büyük mutasavvıf.",
+    biyografi: [
+      "1093 yılında Batı Türkistan'ın Sayram kasabasında doğan Hoca Ahmed Yesevî, ilk eğitimini babası Şeyh İbrahim'den ve ardından Arslan Baba'dan aldı. Daha sonra dönemin en önemli ilim merkezlerinden Buhara'ya giderek büyük mutasavvıf Yusuf el-Hemedânî'ye intisap etti ve medrese ilimlerinde derinleşti.",
+      "Buhara'da bir süre irşad faaliyetlerinde bulunduktan sonra şeyhinin işaretiyle Yesi (Türkistan) şehrine dönerek kendi dergâhını kurdu. Arapça ve Farsçanın ilim ve edebiyat dili olarak hâkim olduğu bir çağda, konargöçer ve yerleşik Türk boylarına İslam'ı kendi ana dilleriyle öğretmeyi seçti.",
+      "Yetişen binlerce müridini Horasan, Mâverâünnehir ve Anadolu coğrafyalarına göndererek Alp-erenlik geleneğinin doğmasını sağladı. 1166 yılında Yesi'de vefat eden Yesevî'nin türbesi, asırlar sonra Emir Timur tarafından yaptırılan görkemli külliye ile Türk dünyasının ortak ziyaretgâhı hâline geldi."
+    ],
+    dusunceDunyasi: [
+      "İslam ahlakını ve Kur'an hakikatlerini halkın anlayacağı sade Türkçe 'Hikmet'lerle gönüllere nakşetmiştir.",
+      "İlimsiz tasavvufun eksik kalacağını savunarak şeriat, tarikat, marifet ve hakikat bütünlüğünü esas almıştır.",
+      "Çalışmayı, el emeğiyle geçinmeyi ve yoksullarla yetimleri gözetmeyi dervişliğin temel şartı saymıştır."
+    ],
+    eserler: [
+      {
+        baslik: "Dîvân-ı Hikmet",
+        tur: "Tasavvufî Şiir / Edebiyat",
+        aciklama: "Türk tasavvuf edebiyatının ilk ve en temel eseri kabul edilen, hece vezniyle kaleme alınmış hikmetli manzumeler külliyatı."
+      },
+      {
+        baslik: "Fakr-nâme",
+        tur: "Tasavvuf Risalesi",
+        aciklama: "Dervişlik adabını, tasavvufun makamlarını ve manevî olgunlaşma mertebelerini açıklayan mensur risale."
+      }
+    ],
+    sozler: [
+      {
+        metin: "Nerede görsen gönlü kırık, merhem ol; öyle mazlum yolda kalsa, hemdem ol.",
+        baglam: "Dîvân-ı Hikmet'ten"
+      },
+      {
+        metin: "Sünnet imiş, kâfir de olsa incitme sen; gönlü katı, kalp kırıcıdan Allah bîzâr.",
+        baglam: "Dîvân-ı Hikmet'ten"
+      }
+    ],
+    kaynakca: [
+      "Köprülü, Mehmed Fuad. Türk Edebiyatında İlk Mutasavvıflar. İstanbul: Alfa Yayınları, 2014.",
+      "Eraslan, Kemal. 'Ahmed Yesevî'. TDV İslâm Ansiklopedisi. Cilt 2. İstanbul: Türkiye Diyanet Vakfı Yayınları, 1989, s. 159-161.",
+      "Hoca Ahmed Yesevî. Dîvân-ı Hikmet. Haz. Hayati Bice. Ankara: Türkiye Diyanet Vakfı Yayınları, 2016."
+    ]
+  },
+  {
+    id: "haci-bektas-i-veli",
+    ad: "Hacı Bektaş-ı Velî",
+    unvan: "Horasan Erenlerinin Öncüsü ve Anadolu İrfanının Mimarı",
+    donem: "1209 – 1271",
+    altBaslik: "Anadolu'nun manevî birliğini sevgi, ilim ve hoşgörü harcıyla yoğuran gönül sultanı",
+    kategoriler: ["Mutasavvıflar & Âlimler", "Mütefekkirler & Yazarlar"],
+    portre: "gorseller/haci-bektas-i-veli.png",
+    sahne: "gorseller/sahneler/haci-bektas-i-veli-sahne.jpg",
+    varsayilanSiluet: "dervis",
+    varsayilanSahne: "dergah",
+    tema: {
+      anaRenk: "#2E6F40",
+      vurguRenk: "#DFC27D",
+      arkaPlan: "#101812",
+      kartArkaPlan: "#18241B",
+      metinRengi: "#F2F5F0"
+    },
+    ozet: "Moğol istilası ve iç karışıklıklarla sarsılan 13. yüzyıl Anadolu'sunda Sulucakarahöyük'te kurduğu irfan ocağıyla toplumsal huzuru, kardeşliği, kadın-erkek eşitliğini ve ilim sevgisini öğütleyen büyük Türk mutasavvıfı.",
+    biyografi: [
+      "1209 yılında Horasan'ın Nişabur şehrinde doğan Hacı Bektaş-ı Velî, Ahmed Yesevî geleneğine bağlı Lokman Perende'nin yanında yetişti. Aldığı manevî işaretle Anadolu'ya gelerek Kırşehir yakınlarındaki Sulucakarahöyük'e (bugünkü Hacıbektaş) yerleşti.",
+      "Selçuklu Devleti'nin sarsıldığı ve halkın büyük bir bunalım yaşadığı bu dönemde, kurduğu dergâhta her kesimden insanı ayrım gözetmeksizin kucakladı. Yetiştirdiği dervişleri Anadolu'nun ve Balkanların dört bir yanına göndererek hem iskân hem de gönül fethi hareketine öncülük etti.",
+      "Ahîlik teşkilatıyla yakın bağlar kurarak Anadolu esnaf ve zanaatkârlarının ahlakî ilkelerinin şekillenmesinde etkili oldu. 1271 yılında Sulucakarahöyük'te vefat eden Hacı Bektaş-ı Velî'nin öğretileri, yüzyıllar boyunca Anadolu ve Rumeli kültürünün temel taşı olarak yaşadı."
+    ],
+    dusunceDunyasi: [
+      "İnsanı kâinatın özü kabul ederek tüm yaratılmışlara sevgi ve şefkatle yaklaşmayı esas almıştır.",
+      "Dört Kapı Kırk Makam öğretisiyle ahlakî arınma ve nefis terbiyesini sistematik bir eğitim yoluna dönüştürmüştür.",
+      "Kadınların toplumsal ve kültürel hayatta yer almasını teşvik ederek Anadolu Bacıları (Bâcıyân-ı Rûm) geleneğini desteklemiştir."
+    ],
+    eserler: [
+      {
+        baslik: "Makâlât",
+        tur: "Tasavvuf / Ahlak",
+        aciklama: "Şeriat, tarikat, marifet ve hakikat kapılarını kırk makam hâlinde sistemleştiren temel tasavvuf eseri."
+      },
+      {
+        baslik: "Kitâbü'l-Fevâid",
+        tur: "Tasavvufî Öğütler",
+        aciklama: "İnsan-ı kâmil olma yolundaki manevî ilkeleri ve ahlakî nasihatleri içeren eser."
+      }
+    ],
+    sozler: [
+      {
+        metin: "İlimden gidilmeyen yolun sonu karanlıktır.",
+        baglam: "Bilgi ve akıl üzerine temel öğretisi"
+      },
+      {
+        metin: "Eline, beline, diline sahip ol; incinsen de incitme.",
+        baglam: "Ahlak ve toplumsal barış düsturu"
+      }
+    ],
+    kaynakca: [
+      "Coşan, Esad. Hacı Bektâş-ı Velî ve Makâlât. İstanbul: Server İletişim, 2013.",
+      "Ocak, Ahmet Yaşar. 'Hacı Bektâş-ı Velî'. TDV İslâm Ansiklopedisi. Cilt 14. İstanbul: Türkiye Diyanet Vakfı Yayınları, 1996, s. 455-458.",
+      "Gölpınarlı, Abdülbâki. Vilâyet-Nâme: Manâkıb-ı Hünkâr Hacı Bektâş-ı Velî. İstanbul: İnkılâp Kitabevi, 1995."
+    ]
+  },
+  {
+    id: "ismail-gaspirali",
+    ad: "İsmail Gaspıralı",
+    unvan: "'Dilde, Fikirde, İşte Birlik' Ülküsünün Öncüsü",
+    donem: "1851 – 1914",
+    altBaslik: "Tercüman gazetesi ve Usûl-i Cedîd mektepleriyle Türk dünyasını uyandıran büyük mütefekkir",
+    kategoriler: ["Mütefekkirler & Yazarlar", "Eğitimciler & Yenilikçiler"],
+    portre: "gorseller/ismail-gaspirali.png",
+    sahne: "gorseller/sahneler/ismail-gaspirali-sahne.jpg",
+    varsayilanSiluet: "munevver",
+    varsayilanSahne: "kutuphane",
+    tema: {
+      anaRenk: "#1E56A0",
+      vurguRenk: "#E8C547",
+      arkaPlan: "#0E1520",
+      kartArkaPlan: "#152030",
+      metinRengi: "#F0F4F8"
+    },
+    ozet: "Kırım'ın Bahçesaray şehrinde yayımladığı Tercüman gazetesi ve geliştirdiği Usûl-i Cedîd eğitim yöntemiyle Kırım'dan Kazan'a, İstanbul'dan Türkistan'a kadar tüm Türk dünyasında ortak edebî dil ve çağdaşlaşma bilinci oluşturan fikir adamı.",
+    biyografi: [
+      "20 Mart 1851'de Kırım'da Bahçesaray yakınlarındaki Avcıköy'de doğan İsmail Bey Gaspıralı, Moskova Askerî İdadisi'nde okuduktan sonra Paris ve İstanbul'da bulunarak hem Batı medeniyetini hem de Osmanlı yenileşme hareketlerini yakından inceledi.",
+      "Bahçesaray Belediye Başkanlığı görevini yürüttüğü yıllarda, Türk halklarının geri kalmışlıktan kurtulmasının ancak modern eğitim ve ortak bir iletişim diliyle mümkün olacağını gördü. 1883 yılında çıkardığı Tercüman gazetesi, 'İstanbul'daki hamalın da Kaşgar'daki deveci'nin de anlayabileceği' sade Türkçesiyle Türk dünyasında tarihî bir köprü kurdu.",
+      "1884'te açtığı ilk Usûl-i Cedîd mektebiyle okuma-yazma öğretimini kolaylaştırarak binlerce yeni nesil okulun açılmasına öncülük etti. 1914 yılında Bahçesaray'da vefat ettiğinde arkasında Türk dünyasının modernleşme tarihine yön veren kalıcı bir fikir mirası bıraktı."
+    ],
+    dusunceDunyasi: [
+      "Türk halkları arasında kültürel ve fikrî dayanışmayı 'Dilde, fikirde, işte birlik' ilkesiyle formüle etmiştir.",
+      "Ezberci eğitimi reddederek akılcı, fen bilimleriyle donatılmış Usûl-i Cedîd eğitim reformunu başlatmıştır.",
+      "Kadınların eğitim görmesini ve toplumsal hayatta aktif rol almasını milletin ilerlemesi için zorunlu görmüştür."
+    ],
+    eserler: [
+      {
+        baslik: "Tercüman Gazetesi (1883 – 1918)",
+        tur: "Basın & Yayıncılık",
+        aciklama: "35 yıl boyunca kesintisiz yayımlanarak bütün Türk dünyasında ortak dil ve fikir birliği oluşturan tarihî yayın organı."
+      },
+      {
+        baslik: "Hâce-i Sıbyân",
+        tur: "Eğitim / Ders Kitabı",
+        aciklama: "Usûl-i Cedîd mekteplerinde okutulmak üzere hazırlanan, modern alfabe ve okuma öğretimi kitabı."
+      },
+      {
+        baslik: "Dârürrahat Müslümanları",
+        tur: "Edebiyat / Ütopya",
+        aciklama: "İslam dünyasının ilim, fen ve adaletle ulaşabileceği ideal medeniyet tasavvurunu anlatan edebî eser."
+      }
+    ],
+    sozler: [
+      {
+        metin: "Dilde, fikirde, işte birlik!",
+        baglam: "Tercüman gazetesinin temel şiarı"
+      },
+      {
+        metin: "Millete hizmet etmek istiyorsan, bildiğin işten başla.",
+        baglam: "Eğitim ve toplumsal kalkınma yazılarından"
+      }
+    ],
+    kaynakca: [
+      "Akpınar, Yavuz. 'Gaspıralı, İsmâil Bey'. TDV İslâm Ansiklopedisi. Cilt 13. İstanbul: Türkiye Diyanet Vakfı Yayınları, 1996, s. 392-395.",
+      "Kırımlı, Hakan. Kırım Tatarlarında Millî Kimlik ve Millî Hareketler (1905-1916). Ankara: Türk Tarih Kurumu Yayınları, 2010.",
+      "Devlet, Nadir. İsmail Bey (Gaspıralı). Ankara: Kültür ve Turizm Bakanlığı Yayınları, 1988."
+    ]
+  },
+  {
+    id: "kazim-karabekir",
+    ad: "Kâzım Karabekir",
+    unvan: "Şark Fatihi ve Yetimlerin Babası",
+    donem: "1882 – 1948",
+    altBaslik: "Doğu Cephesi'nin muzaffer komutanı, binlerce yetim çocuğa baba ve öğretmen olan büyük asker",
+    kategoriler: ["Komutanlar & Hükümdarlar", "Devlet Adamları", "Eğitimciler & Yenilikçiler"],
+    portre: "gorseller/kazim-karabekir.png",
+    sahne: "gorseller/sahneler/kazim-karabekir-sahne.jpg",
+    varsayilanSiluet: "komutan",
+    varsayilanSahne: "cephe",
+    tema: {
+      anaRenk: "#4A5D23",
+      vurguRenk: "#C5A059",
+      arkaPlan: "#12160D",
+      kartArkaPlan: "#1B2114",
+      metinRengi: "#F3F4EE"
+    },
+    ozet: "Millî Mücadele'nin en kritik anında Mustafa Kemal Paşa'ya 'Ben ve kolordum emrinizdeyiz Paşam' diyerek bağımsızlık ateşini güçlendiren, Doğu Cephesi zaferleriyle vatan sınırlarını güvenceye alan ve savaş yetimlerini meslek sahibi yapan büyük komutan.",
+    biyografi: [
+      "1882 yılında İstanbul'da doğan Musa Kâzım Karabekir, Harp Akademisi'ni birincilikle bitirerek kurmay yüzbaşı oldu. Balkan Savaşları'nda ve I. Dünya Savaşı'nda Çanakkale, Irak (Kut'ül Amâre) ve Kafkas cephelerinde üstün başarılar göstererek Kars ve Erzurum'u işgalden kurtardı.",
+      "Mondros Mütarekesi'nin ardından 15. Kolordu Komutanı olarak Erzurum'a atandı ve ordusunu terhis etmeyerek Millî Mücadele'nin askerî dayanağını oluşturdu. 1920 yılında gerçekleştirdiği Doğu Harekâtı ile Sarıkamış, Kars ve Gümrü'yü kurtararak TBMM hükûmetinin ilk uluslararası başarısı olan Gümrü Antlaşması'nı imzaladı.",
+      "Askerî zaferlerinin yanında savaşta anne ve babasını kaybeden binlerce yetim çocuğu himayesine alarak Erzurum ve Kars'ta kurduğu 'Gürbüz Çocuklar Ordusu' ve sanayi mektepleriyle onları hayata kazandırdı. Cumhuriyet döneminde TBMM Başkanlığı görevinde de bulunan Karabekir, 1948 yılında Ankara'da vefat etti."
+    ],
+    dusunceDunyasi: [
+      "Askerî zaferin ancak millî eğitim, üretim ve kimsesiz nesillerin yetiştirilmesiyle taçlandırılabileceğine inanmıştır.",
+      "Çocuk eğitiminde uygulamalı meslek öğretimini, sanat ve müziği karakter gelişiminin ayrılmaz parçası saymıştır.",
+      "Tarihî hakikatlerin gelecek nesillere belgeleriyle aktarılmasını millî bir sorumluluk olarak görmüştür."
+    ],
+    eserler: [
+      {
+        baslik: "İstiklâl Harbimiz",
+        tur: "Tarih / Hatırat",
+        aciklama: "Millî Mücadele'nin hazırlık safhasını, Doğu Cephesi harekâtını ve dönemin resmî yazışmalarını içeren temel başvuru eseri."
+      },
+      {
+        baslik: "Çocuk Davamız",
+        tur: "Eğitim & Pedagoji",
+        aciklama: "Yetim çocukların eğitimi, meslek edindirilmesi ve sağlıklı nesiller yetiştirilmesi üzerine kaleme aldığı eser."
+      },
+      {
+        baslik: "Gürbüz Çocuklar Ordusu ve Sanayi Mektepleri",
+        tur: "Eğitim & Sosyal Kurum",
+        aciklama: "Doğu Anadolu'da binlerce savaş yetimini barındıran, eğiten ve meslek sahibi yapan örnek eğitim kurumları."
+      }
+    ],
+    sozler: [
+      {
+        metin: "Ben ve kolordum emrinizdeyiz Paşam!",
+        baglam: "8 Temmuz 1919'da Erzurum'da Mustafa Kemal Paşa'ya hitabı"
+      },
+      {
+        metin: "Vatanın en büyük serveti, iyi yetiştirilmiş gürbüz ve bilgili evlatlarıdır.",
+        baglam: "Yetim çocukların eğitimi üzerine"
+      }
+    ],
+    kaynakca: [
+      "Karabekir, Kâzım. İstiklâl Harbimiz. İstanbul: Yapı Kredi Yayınları, 2008.",
+      "Türkmen, Zekeriya. 'Karabekir, Kâzım'. TDV İslâm Ansiklopedisi. Ek-2. Ankara: Türkiye Diyanet Vakfı Yayınları, 2019, s. 13-16.",
+      "Karabekir, Kâzım. Çocuk Davamız. İstanbul: Emre Yayınları, 1995."
+    ]
+  }
 ];
