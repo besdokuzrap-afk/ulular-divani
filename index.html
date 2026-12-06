@@ -1140,23 +1140,36 @@
     }
 
     function kronolojiBilgisiCikar(kisi) {
-      const metin = (kisi.biyografi && kisi.biyografi[0]) || "";
-      const moEslesme = metin.match(/MÖ\s*(\d+)/i);
+      const metin = Array.isArray(kisi.biyografi) ? kisi.biyografi.join(" ") : "";
+
+      // 1. MÖ tarihleri (ör. MÖ 530, MÖ 234, MÖ 6. yüzyıl)
+      const moEslesme = metin.match(/MÖ\s*(\d+)(?:\.\s*yüzyıl)?/i);
       if (moEslesme) {
-        const yil = parseInt(moEslesme[1], 10);
-        const yuzyil = yil < 100 ? `MÖ ${yil}. Yüzyıl` : `MÖ ${yil}`;
-        return { siraYili: yil < 100 ? -yil * 100 : -yil, etiket: yuzyil };
+        const sayi = parseInt(moEslesme[1], 10);
+        const yuzyilMi = /MÖ\s*\d+\.\s*yüzyıl/i.test(moEslesme[0]);
+        return {
+          siraYili: yuzyilMi ? -sayi * 100 : -sayi,
+          etiket: yuzyilMi ? `MÖ ${sayi}. Yüzyıl` : `MÖ ${sayi}`
+        };
       }
-      const msYilEslesme = metin.match(/\b(\d{3,4})\s*yılı/i);
-      if (msYilEslesme) {
-        const yil = parseInt(msYilEslesme[1], 10);
-        return { siraYili: yil, etiket: `MS ${yil}` };
+
+      // 2. İlk cümledeki 3 veya 4 basamaklı MS yılı (1612 tarihinde, 1432 yılında, 1881'de vb.)
+      const ilkCumle = (kisi.biyografi && kisi.biyografi[0]) || "";
+      const ilkYilEslesme = ilkCumle.match(/\b(\d{3,4})(?:\s*(?:yılı|tarihinde|civarı)|['’](?:da|de|ta|te|dan|den))?/i);
+      if (ilkYilEslesme) {
+        const yil = parseInt(ilkYilEslesme[1], 10);
+        if (yil >= 300 && yil <= 2026) {
+          return { siraYili: yil, etiket: `MS ${yil}` };
+        }
       }
-      const msYuzyilEslesme = metin.match(/\b(\d{1,2})\.\s*yüzyıl/i);
+
+      // 3. Yüzyıl ifadeleri (ör. 11. yüzyıl, 15. yüzyıl)
+      const msYuzyilEslesme = ilkCumle.match(/\b(\d{1,2})\.\s*yüzyıl/i);
       if (msYuzyilEslesme) {
         const yy = parseInt(msYuzyilEslesme[1], 10);
-        return { siraYili: (yy - 1) * 100 + 20, etiket: `${yy}. Yüzyıl` };
+        return { siraYili: (yy - 1) * 100 + 25, etiket: `${yy}. Yüzyıl` };
       }
+
       return { siraYili: 9999, etiket: kisi.donem || "" };
     }
 
@@ -1179,8 +1192,17 @@
       seritEl.innerHTML = "";
 
       const liste = filtrelenmisKisileriGetir()
-        .map(kisi => ({ kisi, krono: kronolojiBilgisiCikar(kisi) }))
-        .sort((a, b) => a.krono.siraYili - b.krono.siraYili);
+        .map((kisi, orijinalIndeks) => ({
+          kisi,
+          orijinalIndeks,
+          krono: kronolojiBilgisiCikar(kisi)
+        }))
+        .sort((a, b) => {
+          if (a.krono.siraYili !== b.krono.siraYili) {
+            return a.krono.siraYili - b.krono.siraYili;
+          }
+          return a.orijinalIndeks - b.orijinalIndeks;
+        });
 
       if (liste.length === 0) {
         seritEl.innerHTML = '<div class="bos-uyari">Seçili filtre veya aramaya uygun şahsiyet bulunamadı.</div>';
