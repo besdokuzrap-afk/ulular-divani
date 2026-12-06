@@ -731,6 +731,25 @@
       background-color: var(--vurgu-acik);
     }
 
+    .soz-butonlar {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .kopyala-btn.png-btn {
+      background-color: var(--vurgu-rengi);
+      color: #FFFFFF;
+      border-color: var(--vurgu-rengi);
+    }
+
+    .kopyala-btn.png-btn:hover {
+      opacity: 0.9;
+      background-color: var(--vurgu-rengi);
+      color: #FFFFFF;
+    }
+
     /* Kaynakça Kutusu */
     .kaynakca-bolumu {
       margin-top: 36px;
@@ -1493,6 +1512,167 @@
       setTimeout(okumaCubugunuGuncelle, 80);
     }
 
+    function metniSatirlaraBol(ctx, metin, maxGenislik) {
+      const kelimeler = metin.split(/\s+/);
+      const satirlar = [];
+      let mevcutSatir = "";
+
+      kelimeler.forEach(kelime => {
+        const aday = mevcutSatir ? mevcutSatir + " " + kelime : kelime;
+        if (ctx.measureText(aday).width <= maxGenislik) {
+          mevcutSatir = aday;
+        } else {
+          if (mevcutSatir) satirlar.push(mevcutSatir);
+          mevcutSatir = kelime;
+        }
+      });
+      if (mevcutSatir) satirlar.push(mevcutSatir);
+      return satirlar;
+    }
+
+    function sozKartiIndir(soz, kisi) {
+      if (!soz || !kisi) return;
+
+      const boyut = 1080;
+      const canvas = document.createElement("canvas");
+      canvas.width = boyut;
+      canvas.height = boyut;
+      const ctx = canvas.getContext("2d");
+
+      const tema = kisi.tema || {};
+      const arkaPlan = tema.arkaPlan || "#FAF6EE";
+      const vurgu = tema.vurguRengi || "#8B1E24";
+      const anaMetin = "#22201E";
+      const ikincilMetin = "#5C564F";
+
+      // 1. Zemin ve Hafif Radyal Işık
+      ctx.fillStyle = arkaPlan;
+      ctx.fillRect(0, 0, boyut, boyut);
+
+      const grad = ctx.createRadialGradient(540, 520, 80, 540, 540, 680);
+      grad.addColorStop(0, "rgba(255, 255, 255, 0.55)");
+      grad.addColorStop(1, "rgba(0, 0, 0, 0.04)");
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, boyut, boyut);
+
+      // 2. Arka Plan Geometrik Filigran (Sekiz Köşeli Yıldız)
+      ctx.save();
+      ctx.translate(540, 540);
+      ctx.strokeStyle = vurgu;
+      ctx.globalAlpha = 0.065;
+      ctx.lineWidth = 4;
+      ctx.strokeRect(-230, -230, 460, 460);
+      ctx.rotate(Math.PI / 4);
+      ctx.strokeRect(-230, -230, 460, 460);
+      ctx.beginPath();
+      ctx.arc(0, 0, 150, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.restore();
+
+      // 3. Çift Arşiv Çerçevesi ve Köşe Süsleri
+      ctx.strokeStyle = vurgu;
+      ctx.lineWidth = 5;
+      ctx.strokeRect(48, 48, boyut - 96, boyut - 96);
+
+      ctx.globalAlpha = 0.45;
+      ctx.lineWidth = 2;
+      ctx.strokeRect(66, 66, boyut - 132, boyut - 132);
+      ctx.globalAlpha = 1;
+
+      const koseler = [
+        [66, 66], [boyut - 66, 66],
+        [66, boyut - 66], [boyut - 66, boyut - 66]
+      ];
+      ctx.fillStyle = vurgu;
+      koseler.forEach(([x, y]) => {
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.rotate(Math.PI / 4);
+        ctx.fillRect(-8, -8, 16, 16);
+        ctx.restore();
+      });
+
+      // 4. Üst Dönem Rozeti
+      ctx.textAlign = "center";
+      ctx.fillStyle = vurgu;
+      ctx.font = "700 22px Georgia, serif";
+      const donemYazisi = (kisi.donem || "ULULAR DİVANI").toLocaleUpperCase("tr-TR");
+      ctx.fillText(donemYazisi, 540, 145);
+
+      // Üst Dekoratif Çizgi
+      ctx.beginPath();
+      ctx.moveTo(430, 172);
+      ctx.lineTo(650, 172);
+      ctx.strokeStyle = vurgu;
+      ctx.globalAlpha = 0.4;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.globalAlpha = 1;
+
+      // 5. Büyük Tırnak İşareti
+      ctx.fillStyle = vurgu;
+      ctx.globalAlpha = 0.22;
+      ctx.font = "bold 150px Georgia, serif";
+      ctx.fillText("“", 540, 295);
+      ctx.globalAlpha = 1;
+
+      // 6. Söz Metni (Dinamik Punto Ayarlı)
+      const tamSoz = `“${soz}”`;
+      let punto = tamSoz.length > 170 ? 34 : tamSoz.length > 110 ? 40 : 46;
+      ctx.font = `italic ${punto}px Georgia, serif`;
+      let satirlar = metniSatirlaraBol(ctx, tamSoz, 820);
+
+      while (satirlar.length > 8 && punto > 26) {
+        punto -= 2;
+        ctx.font = `italic ${punto}px Georgia, serif`;
+        satirlar = metniSatirlaraBol(ctx, tamSoz, 820);
+      }
+
+      const satirYuksekligi = Math.round(punto * 1.48);
+      const toplamMetinYuksekligi = satirlar.length * satirYuksekligi;
+      let baslangicY = 515 - toplamMetinYuksekligi / 2 + punto * 0.6;
+
+      ctx.fillStyle = anaMetin;
+      satirlar.forEach((satir, i) => {
+        ctx.fillText(satir, 540, baslangicY + i * satirYuksekligi);
+      });
+
+      // 7. Alt Ayırıcı Çizgi, Şahsiyet Adı ve Unvan
+      const altCizgiY = Math.max(740, baslangicY + toplamMetinYuksekligi + 36);
+      ctx.beginPath();
+      ctx.moveTo(460, altCizgiY);
+      ctx.lineTo(620, altCizgiY);
+      ctx.strokeStyle = vurgu;
+      ctx.lineWidth = 3;
+      ctx.stroke();
+
+      ctx.fillStyle = vurgu;
+      ctx.font = "bold 36px Georgia, serif";
+      ctx.fillText(kisi.ad || "", 540, altCizgiY + 56);
+
+      ctx.fillStyle = ikincilMetin;
+      ctx.font = "600 20px Georgia, serif";
+      ctx.fillText(kisi.unvan || "", 540, altCizgiY + 92);
+
+      // 8. En Alt Arşiv İmzası
+      ctx.fillStyle = ikincilMetin;
+      ctx.globalAlpha = 0.75;
+      ctx.font = "bold 18px Georgia, serif";
+      ctx.fillText("ULULAR DİVANI  •  TÜRK TARİHİ ARŞİVİ", 540, 992);
+      ctx.globalAlpha = 1;
+
+      // 9. PNG Olarak İndir
+      const link = document.createElement("a");
+      const dosyaAdi = `${slugOlustur(kisi.ad)}-soz-karti.png`;
+      link.download = dosyaAdi;
+      link.href = canvas.toDataURL("image/png");
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+
+      bildirimGoster("Söz kartı PNG olarak indirildi");
+    }
+
     function sekmeyiGoster(sekmeAdi) {
       aktifSekme = sekmeAdi;
       document.querySelectorAll(".sekme-btn").forEach(btn => {
@@ -1546,7 +1726,7 @@
           `;
           sekmeIcerikEl.appendChild(kart);
         });
-      } else if (sekmeAdi === "sozleri") {
+     } else if (sekmeAdi === "sozleri") {
         (seciliKisi.sozleri || []).forEach(soz => {
           const kart = document.createElement("div");
           kart.className = "soz-karti";
@@ -1555,23 +1735,33 @@
           metinSpan.className = "soz-metin";
           metinSpan.textContent = `“${soz}”`;
 
+          const butonGrubu = document.createElement("div");
+          butonGrubu.className = "soz-butonlar";
+
           const kopyalaBtn = document.createElement("button");
           kopyalaBtn.type = "button";
           kopyalaBtn.className = "kopyala-btn";
-          kopyalaBtn.textContent = "Kopyala";
+          kopyalaBtn.textContent = "Metni Kopyala";
           kopyalaBtn.onclick = () => {
             panoyaKopyala(`“${soz}” — ${seciliKisi.ad}`, "Söz panoya kopyalandı");
           };
 
+          const pngBtn = document.createElement("button");
+          pngBtn.type = "button";
+          pngBtn.className = "kopyala-btn png-btn";
+          pngBtn.textContent = "PNG Kart İndir";
+          pngBtn.onclick = () => {
+            sozKartiIndir(soz, seciliKisi);
+          };
+
+          butonGrubu.appendChild(kopyalaBtn);
+          butonGrubu.appendChild(pngBtn);
+
           kart.appendChild(metinSpan);
-          kart.appendChild(kopyalaBtn);
+          kart.appendChild(butonGrubu);
           sekmeIcerikEl.appendChild(kart);
         });
       }
-
-      animasyonuTetikle(sekmeIcerikEl);
-      setTimeout(okumaCubugunuGuncelle, 60);
-    }
 
     function hashIleKisiBul() {
       const hash = window.location.hash.replace(/^#/, "").trim().toLowerCase();
