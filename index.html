@@ -204,7 +204,7 @@
 
     .arama-kutusu {
       position: relative;
-      width: 255px;
+      width: 245px;
     }
 
     .arama-kutusu input {
@@ -377,6 +377,137 @@
 
     .animasyon-giris {
       animation: yumusakYukselis 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    /* Kronolojik Zaman Çizelgesi Görünümü */
+    .zaman-cizelgesi-bolumu {
+      display: none;
+    }
+
+    .zaman-cizelgesi-ust {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--kenarlik);
+      flex-wrap: wrap;
+    }
+
+    .zaman-cizelgesi-baslik {
+      font-family: 'Cinzel', serif;
+      font-size: 2rem;
+      color: var(--metin-ana);
+      margin-bottom: 4px;
+    }
+
+    .zaman-cizelgesi-aciklama {
+      font-size: 0.96rem;
+      color: var(--metin-ikincil);
+      font-style: italic;
+    }
+
+    .zaman-seridi {
+      position: relative;
+      padding-left: 34px;
+      margin-left: 10px;
+      border-left: 3px solid var(--vurgu-rengi);
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .zaman-donem-ayraci {
+      position: relative;
+      margin-top: 12px;
+      margin-bottom: 2px;
+      padding: 6px 14px;
+      background-color: var(--vurgu-acik);
+      color: var(--vurgu-rengi);
+      font-family: 'Cinzel', serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      border-radius: 8px;
+      display: inline-block;
+      align-self: flex-start;
+    }
+
+    .zaman-karti {
+      position: relative;
+      background-color: var(--kart-rengi);
+      border: 1px solid var(--kenarlik);
+      border-radius: 12px;
+      padding: 16px 20px;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .zaman-karti::before {
+      content: "";
+      position: absolute;
+      left: -43px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background-color: var(--kart-rengi);
+      border: 3px solid var(--vurgu-rengi);
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .zaman-karti:hover {
+      border-color: var(--vurgu-rengi);
+      transform: translateX(4px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+    }
+
+    .zaman-karti:hover::before {
+      background-color: var(--vurgu-rengi);
+      transform: translateY(-50%) scale(1.18);
+    }
+
+    .zaman-karti-sol {
+      flex: 1;
+    }
+
+    .zaman-yil-rozet {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--vurgu-rengi);
+      background-color: var(--vurgu-acik);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .zaman-karti-ad {
+      font-family: 'Cinzel', serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--metin-ana);
+      margin-bottom: 3px;
+    }
+
+    .zaman-karti-ozet {
+      font-size: 0.9rem;
+      color: var(--metin-ikincil);
+    }
+
+    .zaman-karti-sag {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--vurgu-rengi);
+      white-space: nowrap;
     }
 
     /* Kahraman Bölümü ve Dönem Filigranı */
@@ -840,6 +971,11 @@
       .gezinme-kart.sonraki {
         text-align: left;
       }
+
+      .zaman-karti {
+        flex-direction: column;
+        align-items: flex-start;
+      }
     }
   </style>
 </head>
@@ -857,6 +993,8 @@
     </div>
 
     <div class="ust-araclar">
+      <button type="button" class="arac-btn" id="zamanCizelgesiBtn" title="Tüm şahsiyetleri kronolojik tarih şeridinde gör">&#9203; Zaman Çizelgesi</button>
+
       <button type="button" class="arac-btn" id="rastgeleBtn" title="Rastgele bir şahsiyet aç">&#127922; Rastgele Keşfet</button>
 
       <div class="yazi-boyut-grubu" title="Okuma yazı boyutunu ayarla">
@@ -886,58 +1024,73 @@
     </aside>
 
     <main class="icerik-alani" id="icerikAlani">
-      <section class="kahraman-bolumu" id="kahramanBolumu">
-        <div class="donem-filigrani" id="donemFiligrani" aria-hidden="true"></div>
-
-        <div class="kahraman-metin">
-          <div class="ust-etiketler">
-            <span class="donem-etiketi" id="kisiDonem"></span>
-            <span class="unvan-etiketi" id="kisiUnvan"></span>
+      <!-- Kronolojik Zaman Çizelgesi Görünümü -->
+      <section class="zaman-cizelgesi-bolumu" id="zamanCizelgesiBolumu">
+        <div class="zaman-cizelgesi-ust">
+          <div>
+            <h1 class="zaman-cizelgesi-baslik">Kronolojik Zaman Çizelgesi</h1>
+            <p class="zaman-cizelgesi-aciklama">MÖ 6. yüzyıldan Cumhuriyet çağına uzanan Türk tarihi ve medeniyet yürüyüşü</p>
           </div>
-          <h1 class="kisi-baslik" id="kisiAd"></h1>
-          <p class="kisi-alt-baslik" id="kisiAltBaslik"></p>
-          <blockquote class="ana-soz-kutusu" id="kisiAnaSoz"></blockquote>
+          <button type="button" class="arac-btn" id="zamanCizelgesiKapatBtn">&larr; Portre Görünümüne Dön</button>
         </div>
-
-        <div class="portre-cerceve">
-          <img id="kisiPortre" src="" alt="">
-        </div>
+        <div class="zaman-seridi" id="zamanSeridi"></div>
       </section>
 
-      <nav class="sekme-cubugu" id="sekmeCubugu">
-        <button class="sekme-btn aktif" data-sekme="biyografi">Biyografi</button>
-        <button class="sekme-btn" data-sekme="dusunceleri">Düşünceleri</button>
-        <button class="sekme-btn" data-sekme="eserleri">Eserleri</button>
-        <button class="sekme-btn" data-sekme="sozleri">Sözleri</button>
-      </nav>
+      <!-- Şahsiyet Detay Görünümü -->
+      <div id="sahsiyetDetayKapsayici">
+        <section class="kahraman-bolumu" id="kahramanBolumu">
+          <div class="donem-filigrani" id="donemFiligrani" aria-hidden="true"></div>
 
-      <section class="sekme-icerik" id="sekmeIcerik"></section>
+          <div class="kahraman-metin">
+            <div class="ust-etiketler">
+              <span class="donem-etiketi" id="kisiDonem"></span>
+              <span class="unvan-etiketi" id="kisiUnvan"></span>
+            </div>
+            <h1 class="kisi-baslik" id="kisiAd"></h1>
+            <p class="kisi-alt-baslik" id="kisiAltBaslik"></p>
+            <blockquote class="ana-soz-kutusu" id="kisiAnaSoz"></blockquote>
+          </div>
 
-      <section class="kaynakca-bolumu" id="kaynakcaBolumu">
-        <div class="kaynakca-ust">
-          <h2 class="kaynakca-baslik">Kaynakça ve İleri Okuma</h2>
-          <button type="button" class="kopyala-btn" id="kaynakcaKopyalaBtn">Kaynakçayı Kopyala</button>
-        </div>
-        <ul class="kaynakca-listesi" id="kaynakcaListesi"></ul>
-      </section>
+          <div class="portre-cerceve">
+            <img id="kisiPortre" src="" alt="">
+          </div>
+        </section>
 
-      <section class="ayni-donem-bolumu" id="ayniDonemBolumu" style="display:none;">
-        <h2 class="ayni-donem-baslik" id="ayniDonemBaslik">Aynı Dönemden Şahsiyetler</h2>
-        <div class="ayni-donem-rozetler" id="ayniDonemRozetler"></div>
-      </section>
+        <nav class="sekme-cubugu" id="sekmeCubugu">
+          <button class="sekme-btn aktif" data-sekme="biyografi">Biyografi</button>
+          <button class="sekme-btn" data-sekme="dusunceleri">Düşünceleri</button>
+          <button class="sekme-btn" data-sekme="eserleri">Eserleri</button>
+          <button class="sekme-btn" data-sekme="sozleri">Sözleri</button>
+        </nav>
 
-      <nav class="gezinme-cubugu" id="gezinmeCubugu" aria-label="Şahsiyetler arası geçiş">
-        <button type="button" class="gezinme-kart onceki" id="oncekiKisiBtn">
-          <span class="gezinme-yon">&larr; Önceki Şahsiyet</span>
-          <span class="gezinme-ad" id="oncekiKisiAd"></span>
-          <span class="gezinme-donem" id="oncekiKisiDonem"></span>
-        </button>
-        <button type="button" class="gezinme-kart sonraki" id="sonrakiKisiBtn">
-          <span class="gezinme-yon">Sonraki Şahsiyet &rarr;</span>
-          <span class="gezinme-ad" id="sonrakiKisiAd"></span>
-          <span class="gezinme-donem" id="sonrakiKisiDonem"></span>
-        </button>
-      </nav>
+        <section class="sekme-icerik" id="sekmeIcerik"></section>
+
+        <section class="kaynakca-bolumu" id="kaynakcaBolumu">
+          <div class="kaynakca-ust">
+            <h2 class="kaynakca-baslik">Kaynakça ve İleri Okuma</h2>
+            <button type="button" class="kopyala-btn" id="kaynakcaKopyalaBtn">Kaynakçayı Kopyala</button>
+          </div>
+          <ul class="kaynakca-listesi" id="kaynakcaListesi"></ul>
+        </section>
+
+        <section class="ayni-donem-bolumu" id="ayniDonemBolumu" style="display:none;">
+          <h2 class="ayni-donem-baslik" id="ayniDonemBaslik">Aynı Dönemden Şahsiyetler</h2>
+          <div class="ayni-donem-rozetler" id="ayniDonemRozetler"></div>
+        </section>
+
+        <nav class="gezinme-cubugu" id="gezinmeCubugu" aria-label="Şahsiyetler arası geçiş">
+          <button type="button" class="gezinme-kart onceki" id="oncekiKisiBtn">
+            <span class="gezinme-yon">&larr; Önceki Şahsiyet</span>
+            <span class="gezinme-ad" id="oncekiKisiAd"></span>
+            <span class="gezinme-donem" id="oncekiKisiDonem"></span>
+          </button>
+          <button type="button" class="gezinme-kart sonraki" id="sonrakiKisiBtn">
+            <span class="gezinme-yon">Sonraki Şahsiyet &rarr;</span>
+            <span class="gezinme-ad" id="sonrakiKisiAd"></span>
+            <span class="gezinme-donem" id="sonrakiKisiDonem"></span>
+          </button>
+        </nav>
+      </div>
     </main>
   </div>
 
@@ -952,6 +1105,7 @@
     let aktifSekme = "biyografi";
     let yaziOlcegi = 1;
     let bildirimZamanlayici = null;
+    let zamanCizelgesiAcik = false;
 
     const listeEl = document.getElementById("sahsiyetListesi");
     const listeSayaciEl = document.getElementById("listeSayaci");
@@ -959,6 +1113,9 @@
     const sekmeIcerikEl = document.getElementById("sekmeIcerik");
     const okumaCubuguEl = document.getElementById("okumaCubugu");
     const bildirimEl = document.getElementById("bildirimKutusu");
+    const zamanBolumuEl = document.getElementById("zamanCizelgesiBolumu");
+    const detayKapsayiciEl = document.getElementById("sahsiyetDetayKapsayici");
+    const zamanBtnEl = document.getElementById("zamanCizelgesiBtn");
 
     function slugOlustur(metin) {
       if (!metin) return "";
@@ -980,6 +1137,98 @@
         .toLowerCase()
         .replace(/[^a-z0-9]+/g, "-")
         .replace(/^-+|-+$/g, "");
+    }
+
+    function kronolojiBilgisiCikar(kisi) {
+      const metin = (kisi.biyografi && kisi.biyografi[0]) || "";
+      const moEslesme = metin.match(/MÖ\s*(\d+)/i);
+      if (moEslesme) {
+        const yil = parseInt(moEslesme[1], 10);
+        const yuzyil = yil < 100 ? `MÖ ${yil}. Yüzyıl` : `MÖ ${yil}`;
+        return { siraYili: yil < 100 ? -yil * 100 : -yil, etiket: yuzyil };
+      }
+      const msYilEslesme = metin.match(/\b(\d{3,4})\s*yılı/i);
+      if (msYilEslesme) {
+        const yil = parseInt(msYilEslesme[1], 10);
+        return { siraYili: yil, etiket: `MS ${yil}` };
+      }
+      const msYuzyilEslesme = metin.match(/\b(\d{1,2})\.\s*yüzyıl/i);
+      if (msYuzyilEslesme) {
+        const yy = parseInt(msYuzyilEslesme[1], 10);
+        return { siraYili: (yy - 1) * 100 + 20, etiket: `${yy}. Yüzyıl` };
+      }
+      return { siraYili: 9999, etiket: kisi.donem || "" };
+    }
+
+    function filtrelenmisKisileriGetir() {
+      if (!Array.isArray(SAHSIYETLER)) return [];
+      const aranan = aramaMetni.trim().toLocaleLowerCase("tr-TR");
+      return SAHSIYETLER.filter(kisi => {
+        const kategoriUygun = aktifKategori === "Tümü" || (Array.isArray(kisi.kategoriler) && kisi.kategoriler.includes(aktifKategori));
+        if (!kategoriUygun) return false;
+        if (!aranan) return true;
+
+        const eserMetni = (kisi.eserleri || []).map(e => `${e.baslik} ${e.aciklama}`).join(" ");
+        const birlesik = `${kisi.ad} ${kisi.donem} ${kisi.unvan} ${kisi.altBaslik} ${eserMetni}`.toLocaleLowerCase("tr-TR");
+        return birlesik.includes(aranan);
+      });
+    }
+
+    function zamanCizelgesiniCiz() {
+      const seritEl = document.getElementById("zamanSeridi");
+      seritEl.innerHTML = "";
+
+      const liste = filtrelenmisKisileriGetir()
+        .map(kisi => ({ kisi, krono: kronolojiBilgisiCikar(kisi) }))
+        .sort((a, b) => a.krono.siraYili - b.krono.siraYili);
+
+      if (liste.length === 0) {
+        seritEl.innerHTML = '<div class="bos-uyari">Seçili filtre veya aramaya uygun şahsiyet bulunamadı.</div>';
+        return;
+      }
+
+      let sonDonem = "";
+      liste.forEach(({ kisi, krono }) => {
+        if (kisi.donem && kisi.donem !== sonDonem) {
+          sonDonem = kisi.donem;
+          const ayrac = document.createElement("div");
+          ayrac.className = "zaman-donem-ayraci";
+          ayrac.textContent = kisi.donem;
+          seritEl.appendChild(ayrac);
+        }
+
+        const kart = document.createElement("div");
+        kart.className = "zaman-karti";
+        kart.innerHTML = `
+          <div class="zaman-karti-sol">
+            <span class="zaman-yil-rozet">${krono.etiket} • ${kisi.unvan}</span>
+            <h3 class="zaman-karti-ad">${kisi.ad}</h3>
+            <p class="zaman-karti-ozet">${kisi.altBaslik}</p>
+          </div>
+          <span class="zaman-karti-sag">Portreyi Aç &rarr;</span>
+        `;
+        kart.onclick = () => {
+          zamanCizelgesiDurumuAyarla(false);
+          kisiyiSec(kisi, true, true);
+        };
+        seritEl.appendChild(kart);
+      });
+    }
+
+    function zamanCizelgesiDurumuAyarla(acikMi) {
+      zamanCizelgesiAcik = acikMi;
+      zamanBtnEl.classList.toggle("aktif", acikMi);
+      if (acikMi) {
+        detayKapsayiciEl.style.display = "none";
+        zamanBolumuEl.style.display = "block";
+        zamanCizelgesiniCiz();
+        animasyonuTetikle(zamanBolumuEl);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } else {
+        zamanBolumuEl.style.display = "none";
+        detayKapsayiciEl.style.display = "block";
+      }
+      setTimeout(okumaCubugunuGuncelle, 60);
     }
 
     function animasyonuTetikle(el) {
@@ -1039,8 +1288,7 @@
     function donemFiligraniUret(donemMetni) {
       const d = (donemMetni || "").toLocaleUpperCase("tr-TR");
 
-      // Selçuklu / Türk-İslam / Anadolu: Sekiz Köşeli Selçuklu Yıldızı
-      if (d.includes("SELÇUKLU") || d.includes("TÜRK-İSLAM") || d.includes("ANADOLU") || d.includes("EYYÛBÎ") || d.includes("KARAHANLI") || d.includes("GAZNELİ") || d.includes("HARZEMŞAH")) {
+      if (d.includes("SELÇUKLU") || d.includes("TÜRK-İSLAM") || d.includes("ANADOLU") || d.includes("EYYÛBÎ") || d.includes("KARAHANLI") || d.includes("GAZNELİ") || d.includes("HARZEMŞAH") || d.includes("HÂREZM") || d.includes("ARTUKLU")) {
         return `<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2.2">
           <rect x="42" y="42" width="116" height="116"/>
           <rect x="42" y="42" width="116" height="116" transform="rotate(45 100 100)"/>
@@ -1049,7 +1297,6 @@
         </svg>`;
       }
 
-      // Millî Mücadele / Cumhuriyet / Uyanış: Modern 16 Işınlı Güneş & Ay-Yıldız Arması
       if (d.includes("CUMHURİYET") || d.includes("MİLLÎ") || d.includes("UYANIŞ")) {
         return `<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2">
           <circle cx="100" cy="100" r="72"/>
@@ -1058,7 +1305,6 @@
         </svg>`;
       }
 
-      // İslamiyet Öncesi / Hun / Göktürk / Uygur / İskit: Kadim Bozkır Güneş Çarkı
       if (d.includes("HUN") || d.includes("GÖKTÜRK") || d.includes("UYGUR") || d.includes("İSKİT") || d.includes("SAKA") || d.includes("İSLAMİYET ÖNCESİ")) {
         return `<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2.4">
           <circle cx="100" cy="100" r="74"/>
@@ -1071,7 +1317,6 @@
         </svg>`;
       }
 
-      // Osmanlı / Timur / Babür / Altın Orda: Klasik 12 Yapraklı Rozet Madalyon
       return `<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2">
         <circle cx="100" cy="100" r="76"/>
         <circle cx="100" cy="100" r="62"/>
@@ -1096,17 +1341,7 @@
       if (!Array.isArray(SAHSIYETLER)) return;
       listeEl.innerHTML = "";
 
-      const aranan = aramaMetni.trim().toLocaleLowerCase("tr-TR");
-      const filtrelenmis = SAHSIYETLER.filter(kisi => {
-        const kategoriUygun = aktifKategori === "Tümü" || (Array.isArray(kisi.kategoriler) && kisi.kategoriler.includes(aktifKategori));
-        if (!kategoriUygun) return false;
-        if (!aranan) return true;
-
-        const eserMetni = (kisi.eserleri || []).map(e => `${e.baslik} ${e.aciklama}`).join(" ");
-        const birlesik = `${kisi.ad} ${kisi.donem} ${kisi.unvan} ${kisi.altBaslik} ${eserMetni}`.toLocaleLowerCase("tr-TR");
-        return birlesik.includes(aranan);
-      });
-
+      const filtrelenmis = filtrelenmisKisileriGetir();
       listeSayaciEl.textContent = `${filtrelenmis.length} şahsiyet listeleniyor`;
 
       if (filtrelenmis.length === 0) {
@@ -1121,7 +1356,10 @@
           <span class="sahsiyet-ogesi-ad">${kisi.ad}</span>
           <span class="sahsiyet-ogesi-donem">${kisi.donem}</span>
         `;
-        li.onclick = () => kisiyiSec(kisi);
+        li.onclick = () => {
+          if (zamanCizelgesiAcik) zamanCizelgesiDurumuAyarla(false);
+          kisiyiSec(kisi);
+        };
         listeEl.appendChild(li);
       });
     }
@@ -1187,7 +1425,7 @@
 
       const slug = slugOlustur(kisi.ad);
       if (urlGuncelle && slug) {
-        history.replaceState(null, "", "#" + slug);
+        window.location.hash = slug;
       }
       document.title = `${kisi.ad} | Ulular Divanı`;
 
@@ -1325,6 +1563,7 @@
         pill.classList.add("aktif");
         aktifKategori = pill.dataset.kategori;
         listeyiCiz();
+        if (zamanCizelgesiAcik) zamanCizelgesiniCiz();
       };
     });
 
@@ -1335,11 +1574,22 @@
     aramaEl.addEventListener("input", e => {
       aramaMetni = e.target.value;
       listeyiCiz();
+      if (zamanCizelgesiAcik) zamanCizelgesiniCiz();
     });
+
+    // Kronolojik Zaman Çizelgesi Aç / Kapat
+    zamanBtnEl.onclick = () => {
+      zamanCizelgesiDurumuAyarla(!zamanCizelgesiAcik);
+    };
+
+    document.getElementById("zamanCizelgesiKapatBtn").onclick = () => {
+      zamanCizelgesiDurumuAyarla(false);
+    };
 
     // Rastgele Şahsiyet Butonu
     document.getElementById("rastgeleBtn").onclick = () => {
       if (!Array.isArray(SAHSIYETLER) || SAHSIYETLER.length === 0) return;
+      if (zamanCizelgesiAcik) zamanCizelgesiDurumuAyarla(false);
       if (SAHSIYETLER.length === 1) {
         kisiyiSec(SAHSIYETLER[0]);
         return;
@@ -1382,6 +1632,7 @@
     window.addEventListener("hashchange", () => {
       const hedeftekiKisi = hashIleKisiBul();
       if (hedeftekiKisi && (!seciliKisi || hedeftekiKisi.ad !== seciliKisi.ad)) {
+        if (zamanCizelgesiAcik) zamanCizelgesiDurumuAyarla(false);
         kisiyiSec(hedeftekiKisi, true, false);
       }
     });

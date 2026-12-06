@@ -2952,5 +2952,1245 @@ const SAHSIYETLER = [
       "Kâzım Karabekir, Çocuk Davamız, Emre Yayınları, İstanbul.",
       "Betül Aslan, Kâzım Karabekir ve Doğu Cephesi, Atatürk Araştırma Merkezi Yayınları, Ankara."
     ]
+  },
+
+  {
+    ad: "Mukan Kağan",
+    donem: "GÖKTÜRK DÖNEMİ",
+    unvan: "KAĞAN & CİHAN KOMUTANI",
+    kategoriler: ["Devlet Adamları", "Komutanlar"],
+    altBaslik: "Birinci Göktürk Kağanlığı'nı en geniş sınırlarına ulaştıran ve bozkır hâkimiyetini zirveye taşıyan kağan",
+    gorsel: "mukan-kagan.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%231C5E68' d='M240 65 L295 85 L315 390 L205 390 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "mukan-kagan-sahne.jpg",
+    sahneAciklama: "Ötüken merkezli Birinci Göktürk Kağanlığı'nın en geniş Avrasya sınırları",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E3E9E8'/><path d='M0 190 Q240 150 480 185 T720 170 L720 260 L0 260 Z' fill='%23B8C8C6'/></svg>",
+    tema: {
+      arkaPlan: "#EFF2F1",
+      solPanel: "#E3E8E7",
+      kartRengi: "#F9FBFA",
+      vurguRengi: "#1C5E68",
+      vurguAcik: "rgba(28, 94, 104, 0.11)",
+      baslikFontu: "'Cinzel', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Bozkırın bütün boyları Ötüken'in töresi altında birleştiğinde hiçbir güç karşımızda duramaz.",
+    biyografi: [
+      "Birinci Göktürk Kağanlığı'nın kurucusu Bumin Kağan'ın oğlu olan Mukan Kağan, ağabeyi İssik Kağan'ın kısa süren saltanatının ardından 553 yılında Ötüken tahtına çıktı ve 572 yılına kadar süren yirmi yıllık hükümdarlığında devleti Avrasya'nın en büyük süper gücü haline getirdi.",
+      "İktidarının ilk yıllarında Juan-Juan (Avar) kalıntılarını kesin olarak tasfiye ederek bozkırdaki asırlık tehditleri ortadan kaldırdı; doğuda Kıtayları itaat altına alıp kuzeyde Kırgız boylarını birleştirerek sınırları Mançurya'dan Baykal Gölü kuzeyine kadar genişletti.",
+      "Batı kanadını yöneten amcası İstemi Yabgu ile tam bir uyum içinde hareket ederek Akhun (Eftalit) Devleti'nin yıkılmasını sağladı ve Göktürk sınırlarını Maveraünnehir'den Kafkasya'ya kadar uzattı.",
+      "Komşu Çin hanedanları Kuzey Zhou ve Kuzey Qi üzerinde kurduğu siyasi ve askerî üstünlükle her iki devleti de yıllık vergiye ve ipek ticaretine bağlayan Mukan Kağan, 572 yılında vefat ettiğinde arkasında üç kıtayı etkileyen dev bir imparatorluk bıraktı."
+    ],
+    dusunceleri: [
+      "Mukan Kağan, ikili devlet teşkilatının (doğuda kağan, batıda yabgu) uyum içinde işlemesini imparatorluğun hayati gücü olarak görmüş; amcası İstemi Yabgu'nun batıdaki diplomasi ve fetih hamlelerini merkezden desteklemiştir.",
+      "Çin'in böl-yönet siyasetine karşı komşu hanedanlar arasındaki rekabeti Göktürk çıkarları doğrultusunda yöneterek Türk boylarını tek merkez etrafında tutmuştur.",
+      "Askerî disiplini ve hızlı süvari harekâtlarını sınır güvenliğinin temel teminatı saymıştır."
+    ],
+    eserleri: [
+      {
+        tur: "İmparatorluk Hâkimiyeti • MS 553–572",
+        baslik: "Birinci Göktürk Kağanlığı Altın Çağı",
+        aciklama: "Büyük Okyanus'tan Hazar Denizi ve Karadeniz kuzeyine kadar uzanan, İpek Yolu'nu kontrol eden Avrasya imparatorluk düzeni."
+      },
+      {
+        tur: "Dış Politika & Diplomasi • MS 553–572",
+        baslik: "Kuzey Çin Hanedanları Üzerinde Siyasi Üstünlük",
+        aciklama: "Komşu devletleri yıllık ipek haracına bağlayan ve Göktürk diplomatik protokolünü kabul ettiren dış politika sistemi."
+      }
+    ],
+    sozleri: [
+      "Bozkırın bütün boyları Ötüken'in töresi altında birleştiğinde hiçbir güç karşımızda duramaz.",
+      "Doğudan batıya uzanan yolların güvenliği Göktürk kılıcının teminatı altındadır.",
+      "Devletin kudreti, kağan ile yabgunun aynı ülkü etrafında kenetlenmesinden doğar.",
+      "Töre ve adalet bozkırda yaşadığı sürece Göktürk adı cihana hükmeder."
+    ],
+    kaynakca: [
+      "Ahmet Taşağıl, Gök-Türkler I, Türk Tarih Kurumu Yayınları, Ankara.",
+      "İbrahim Kafesoğlu, Türk Millî Kültürü, Ötüken Neşriyat, İstanbul.",
+      "Ahmet Taşağıl, 'Mukan Kağan', TDV İslâm Ansiklopedisi, Cilt 31.",
+      "Liu Mau-tsai, Çin Kaynaklarına Göre Doğu Türkleri, Selenge Yayınları, İstanbul."
+    ]
+  },
+
+  {
+    ad: "İmam Gazzâlî",
+    donem: "BÜYÜK SELÇUKLU DÖNEMİ",
+    unvan: "HÜCCETÜ'L-İSLÂM & MÜTEFEKKİR",
+    kategoriler: ["Bilgeler"],
+    altBaslik: "Bağdat Nizamiye Medresesi başmüderrisi, İhyâü Ulûmi'd-Dîn ile düşünce ve ahlak tarihine yön veren âlim",
+    gorsel: "imam-gazzali.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%23235C6E' d='M245 70 C295 70 325 115 315 170 L335 390 L195 390 L215 170 C205 115 220 70 245 70 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "imam-gazzali-sahne.jpg",
+    sahneAciklama: "Bağdat Nizamiye Medresesi ilim halkaları ve İhyâü Ulûmi'd-Dîn külliyatı",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E4ECEE'/><rect x='250' y='60' width='220' height='140' rx='8' fill='%23FAFDFD' stroke='%23235C6E' stroke-width='2.5'/></svg>",
+    tema: {
+      arkaPlan: "#EFF3F4",
+      solPanel: "#E3EBED",
+      kartRengi: "#FFFFFF",
+      vurguRengi: "#235C6E",
+      vurguAcik: "rgba(35, 92, 110, 0.11)",
+      baslikFontu: "'Cormorant Garamond', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Şüphe etmeyen gerçeğe ulaşamaz; hakikati arayan önce taklitten kurtulmalıdır.",
+    biyografi: [
+      "1058 yılında Horasan'ın Tus şehrinde dünyaya gelen Ebû Hâmid Muhammed bin Muhammed el-Gazzâlî, Cürcan ve Nişabur medreselerinde devrin büyük âlimi İmâmü'l-Harameyn el-Cüveynî'nin yanında fıkıh, kelâm, mantık ve felsefe tahsilini tamamladı.",
+      "Büyük Selçuklu Başveziri Nizamülmülk'ün takdirini kazanarak 1091 yılında henüz otuz üç yaşındayken dönemin en saygın yükseköğretim kurumu olan Bağdat Nizamiye Medresesi başmüderrisliğine tayin edildi ve yüzlerce öğrenciye ders verdi.",
+      "1095 yılında yaşadığı derin hakikat arayışı ve fikrî muhasebe sonucunda makam ve şöhreti bırakarak Şam, Kudüs, Mekke ve Medine'yi kapsayan on bir yıllık bir uzlet ve tefekkür yolculuğuna çıktı; bu süreçte başyapıtı 'İhyâü Ulûmi'd-Dîn'i kaleme aldı.",
+      "Daha sonra Sultan Sencer ve Nizamülmülk'ün oğlu Fahrülmülk'ün davetiyle Nişabur Nizamiye Medresesi'nde yeniden ders vermeye başlayan ve ömrünün son yıllarını memleketi Tus'ta öğrenci yetiştirerek geçiren Gazzâlî, 18 Aralık 1111 tarihinde vefat etti."
+    ],
+    dusunceleri: [
+      "İmam Gazzâlî, bilgi teorisinde körü körüne taklidi eleştirerek 'El-Münkız mine'd-Dalâl' adlı otobiyografik eserinde metodik şüphe yoluyla kesin bilgiye (yakîn) ulaşma yöntemini ortaya koymuştur.",
+      "Matematik, mantık ve doğa bilimlerinin kesin ispatlara dayandığını vurgulayarak mantığı bütün ilimlerin temel ölçüsü kabul etmiş; buna karşılık metafizik alandaki dogmatik iddiaları 'Tehâfütü'l-Felâsife'de eleştirel akıl süzgecinden geçirmiştir.",
+      "İlimlerin yalnızca ezberlenen kuru bilgiler olarak kalmaması, insanın kalbini ve toplumsal ahlakını diriltmesi gerektiğini savunmuştur."
+    ],
+    eserleri: [
+      {
+        tur: "Ahlak, Tasavvuf & İlimler Külliyatı • 1096–1105",
+        baslik: "İhyâü Ulûmi'd-Dîn",
+        aciklama: "İbadetler, toplumsal ilişkiler, ahlakî erdemler ve nefis terbiyesini dört ana bölümde sistemleştiren, İslam düşünce tarihinin en etkili başyapıtlarından biri."
+      },
+      {
+        tur: "Felsefe Eleştirisi & Mantık • 1095",
+        baslik: "Tehâfütü'l-Felâsife ve Mi'yârü'l-İlm",
+        aciklama: "Metafizik meseleleri eleştirel felsefe yöntemiyle tartışan Tehâfüt ile mantık bilimini İslam ilim geleneğine yerleştiren Mi'yârü'l-İlm."
+      },
+      {
+        tur: "Düşünce Tarihi & Otobiyografi • 1108",
+        baslik: "El-Münkız mine'd-Dalâl",
+        aciklama: "Gazzâlî'nin hakikat arayışını, şüphe krizini ve bilgi kaynakları üzerine yaptığı derin tahlilleri anlattığı felsefi otobiyografi eseri."
+      }
+    ],
+    sozleri: [
+      "Şüphe etmeyen gerçeğe ulaşamaz; hakikati arayan önce taklitten kurtulmalıdır.",
+      "İlim amel ile birleşmedikçe sahibine yük olur; amel de ihlas ile arınmadıkça değer kazanmaz.",
+      "Mantık bilmeyenin ilmine tam güven olmaz.",
+      "İnsanın gerçek değeri sahip olduğu makamda değil, ahlakının güzelliğindedir."
+    ],
+    kaynakca: [
+      "Mustafa Çağrıcı, 'Gazzâlî', TDV İslâm Ansiklopedisi, Cilt 13.",
+      "İmam Gazzâlî, El-Münkız mine'd-Dalâl (Çev. Hilmi Güngör), Maarif Basımevi, İstanbul.",
+      "Süleyman Uludağ, İslâm Düşüncesinin Yapısı, Dergâh Yayınları, İstanbul.",
+      "W. Montgomery Watt, Muslim Intellectual: A Study of Al-Ghazali, Edinburgh University Press."
+    ]
+  },
+
+  {
+    ad: "Cezerî",
+    donem: "ARTUKLU & TÜRK-İSLAM MEDENİYETİ",
+    unvan: "SİBERNETİK VE ROBOTİĞİN ÖNCÜSÜ",
+    kategoriler: ["Bilgeler"],
+    altBaslik: "Otomatik makineler, su saatleri ve mekanik sistemlerle sibernetik biliminin temellerini atan büyük mucit",
+    gorsel: "cezeri.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%232A606B' d='M245 70 C295 70 325 115 315 170 L335 390 L195 390 L215 170 C205 115 220 70 245 70 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "cezeri-sahne.jpg",
+    sahneAciklama: "Diyarbakır Artuklu Sarayı'nda tasarlanan Filli Su Saati ve otomatik mekanik düzenekler",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E4ECEE'/><circle cx='360' cy='130' r='64' fill='none' stroke='%232A606B' stroke-width='3'/></svg>",
+    tema: {
+      arkaPlan: "#EFF4F5",
+      solPanel: "#E3ECEE",
+      kartRengi: "#FFFFFF",
+      vurguRengi: "#2A606B",
+      vurguAcik: "rgba(42, 96, 107, 0.11)",
+      baslikFontu: "'Cormorant Garamond', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Uygulamaya dönüşmeyen her teknik ilim, doğru ile yanlış arasında askıda kalır.",
+    biyografi: [
+      "1136 yılında Cizre'nin Tor mahallesinde dünyaya gelen Ebü'l-İz İsmail bin Rezzâz el-Cezerî, eğitimini Camia Medresesi'nde tamamladıktan sonra fizik, mekanik ve mühendislik alanlarına yönelerek Diyarbakır'daki Artuklu Sarayı'nda yirmi beş yıl boyunca başmühendis olarak görev yaptı.",
+      "Artuklu Sultanı Nâsırüddin Mahmud'un teşvikiyle o güne kadar tasarladığı ve bizzat imal edip çalıştırdığı elli farklı mekanik cihazın teknik çizimlerini, çalışma prensiplerini ve yapım aşamalarını 'El-Câmi beyne'l-İlm ve'l-Ameli'n-Nâfi fî Sınâati'l-Hiyel' adlı eserinde topladı.",
+      "Su gücü, şamandıra, dişli çarklar, krank-biyel mekanizması ve basınç dengesiyle kendi kendine çalışan robotik figürler, Filli Su Saati, abdest otomatları, otomatik kapılar ve yüksek irtifaya su çıkaran tulumbalar icat etti.",
+      "1206 yılında Cizre'de vefat eden Cezerî, modern sibernetik, kontrol mühendisliği ve robotik biliminin tarihteki en büyük öncüsü kabul edilir."
+    ],
+    dusunceleri: [
+      "Cezerî, teorik bilginin mutlaka deney, çizim ve somut üretimle test edilmesi gerektiğini savunmuş; kitabında yalnızca bizzat yapıp çalıştırdığı makinelere yer vererek mühendislikte ampirik doğrulama ilkesini uygulamıştır.",
+      "Kendi kendine denge kuran geri besleme (feedback) mekanizmaları geliştirerek insan müdahalesi olmadan çalışan otomatik sistemlerin (sibernetik) temel mantığını kurmuştur.",
+      "Makineleri yalnızca işlevsel araçlar değil, estetik ve sanatla bütünleşen zarif tasarımlar olarak kurgulamıştır."
+    ],
+    eserleri: [
+      {
+        tur: "Mekanik Mühendisliği & Sibernetik • 1206",
+        baslik: "El-Câmi beyne'l-İlm ve'l-Ameli'n-Nâfi fî Sınâati'l-Hiyel",
+        aciklama: "50 otomatik makinenin renkli teknik çizimlerini, ölçülerini ve montaj kurallarını içeren, dünya mühendislik tarihinin en önemli klasik eseri."
+      },
+      {
+        tur: "Otomasyon & Zaman Ölçümü • 12. Yüzyıl",
+        baslik: "Filli Su Saati ve Krank-Biyel Mekanizması",
+        aciklama: "Dönme hareketini doğrusal harekete çeviren krank-biyel düzeni ile farklı kültürlerin sembollerini birleştiren otomatik su saati tasarımı."
+      }
+    ],
+    sozleri: [
+      "Uygulamaya dönüşmeyen her teknik ilim, doğru ile yanlış arasında askıda kalır.",
+      "Her makine, parçaları arasındaki denge ve ölçü kadar kusursuz işler.",
+      "Deney ve gözlemle sınanmayan hiçbir tasarım tamamlanmış sayılmaz.",
+      "İlim ile maharet birleştiğinde cansız metaller dahi hikmetle hareket eder."
+    ],
+    kaynakca: [
+      "Cezerî, Olağanüstü Mekanik Araçların Bilgisi Hakkında Kitap (Haz. Sevim Tekeli - Melek Dosay - Yavuz Unat), TTK Yayınları, Ankara.",
+      "Fuat Sezgin, İslâm'da Bilim ve Teknik, İstanbul Büyükşehir Belediyesi Kültür A.Ş. Yayınları.",
+      "Donald R. Hill, The Book of Knowledge of Ingenious Mechanical Devices, Reidel Publishing.",
+      "Atilla Bir, 'Cezerî, İsmâil b. Rezzâz', TDV İslâm Ansiklopedisi, Cilt 7."
+    ]
+  },
+
+  {
+    ad: "Ali Şîr Nevâî",
+    donem: "TİMUR İMPARATORLUĞU",
+    unvan: "BİLGE ŞAİR & DEVLET ADAMI",
+    kategoriler: ["Bilgeler", "Devlet Adamları"],
+    altBaslik: "Muhâkemetü'l-Lugateyn ile Türkçenin edebî ve felsefi üstünlüğünü ispatlayan büyük şair ve vezir",
+    gorsel: "ali-sir-nevai.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%23215285' d='M245 68 C295 68 325 112 315 168 L335 390 L195 390 L215 168 C205 115 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "ali-sir-nevai-sahne.jpg",
+    sahneAciklama: "Herat sarayında kültür hamiliği ve Muhâkemetü'l-Lugateyn'in yazılışı",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E3EAF2'/><rect x='250' y='60' width='220' height='140' rx='8' fill='%23FAFBFD' stroke='%23215285' stroke-width='2.5'/></svg>",
+    tema: {
+      arkaPlan: "#EDF1F6",
+      solPanel: "#E1E7EF",
+      kartRengi: "#F9FBFD",
+      vurguRengi: "#215285",
+      vurguAcik: "rgba(33, 82, 133, 0.11)",
+      baslikFontu: "'Cinzel', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Türk dili öyle zengin ve ince bir dildir ki, her duygu ve düşünce onunla en güzel biçimde ifade edilir.",
+    biyografi: [
+      "9 Şubat 1441 tarihinde Herat'ta dünyaya gelen Nizâmeddin Ali Şîr Nevâî, çocukluk arkadaşı Sultan Hüseyin Baykara'nın 1469'da Timurlu tahtına çıkmasıyla birlikte devletin en yüksek makamlarında mühürdarlık, divan beyliği ve vezirlik görevlerini üstlendi.",
+      "Siyasi görevlerinin yanı sıra sahip olduğu büyük servetin tamamını Herat ve Horasan'da medreseler, kütüphaneler, hastaneler, köprüler ve kervansaraylar yaptırmaya adadı; Molla Câmî, Bihzâd ve Mirhond gibi devrin en büyük şair, minyatür ustası ve tarihçilerini himaye etti.",
+      "Aydın çevrelerin Farsça yazmayı üstünlük saydığı bir dönemde Çağatay Türkçesiyle yazdığı hamse, divanlar ve 'Muhâkemetü'l-Lugateyn' adlı eseriyle Türkçenin büyük bir klasik edebiyat dili olduğunu kanıtladı.",
+      "3 Ocak 1501 tarihinde Herat'ta vefat eden Ali Şîr Nevâî'nin eserleri, İstanbul'dan Kazan ve Türkistan'a kadar bütün Türk dünyasında klasik edebiyatın ortak zirvesi kabul edildi."
+    ],
+    dusunceleri: [
+      "Ali Şîr Nevâî, ana dil bilincini bir milletin kültürel varoluşunun temeli olarak görmüş; Türkçenin kelime hazinesi, fiil zenginliği ve anlatım incelikleri bakımından Farsçadan geri kalmadığını, aksine pek çok alanda daha üstün olduğunu karşılaştırmalı dil bilimi örnekleriyle ortaya koymuştur.",
+      "Devlet adamlığının ölçüsünü adalet, halkın vergi yükünü hafifletmek ve bayındırlık eserleriyle kalıcı kamu hizmeti üretmek olarak tanımlamıştır.",
+      "Sanat ve edebiyatın toplumsal ahlakı yücelten, adaletsizliği eleştiren ve insan onurunu savunan bir sorumluluk taşıması gerektiğine inanmıştır."
+    ],
+    eserleri: [
+      {
+        tur: "Karşılaştırmalı Dil Bilimi • 1499",
+        baslik: "Muhâkemetü'l-Lugateyn (İki Dilin Karşılaştırılması)",
+        aciklama: "Türkçe ile Farsçayı söz varlığı, anlam incelikleri ve ifade gücü bakımından karşılaştırarak Türkçenin edebiyat dili olarak üstünlüğünü ispatlayan başyapıt."
+      },
+      {
+        tur: "Klasik Türk Edebiyatı • 1483–1485",
+        baslik: "Hamse-i Nevâî",
+        aciklama: "Türk edebiyatında kaleme alınan ilk hamse (beş mesnevi: Hayretü'l-Ebrâr, Ferhâd ü Şîrîn, Leylâ vü Mecnûn, Seb'a-i Seyyâre, Sedd-i İskenderî)."
+      },
+      {
+        tur: "Edebiyat Tarihi & Şiir Külliyatı",
+        baslik: "Mecâlisü'n-Nefâis ve Hazâinü'l-Meânî",
+        aciklama: "Türk edebiyatının ilk şairler tezkiresi olan Mecâlisü'n-Nefâis ile dört büyük divandan oluşan Hazâinü'l-Meânî külliyatı."
+      }
+    ],
+    sozleri: [
+      "Türk dili öyle zengin ve ince bir dildir ki, her duygu ve düşünce onunla en güzel biçimde ifade edilir.",
+      "İnsanların en hayırlısı, insanlara en çok faydası dokunandır.",
+      "Dil bir milletin aynasıdır; diline sahip çıkmayan kimliğini de kaybeder.",
+      "Adaletle yönetilen bir şehirde taş bile gül bahçesine döner."
+    ],
+    kaynakca: [
+      "Agâh Sırrı Levend, Ali Şîr Nevaî I-IV, Türk Dil Kurumu Yayınları, Ankara.",
+      "Kemal Eraslan, 'Ali Şîr Nevâî', TDV İslâm Ansiklopedisi, Cilt 2.",
+      "Ali Şîr Nevâî, Muhâkemetü'l-Lugateyn (Haz. F. Sema Barutcu Özönder), Türk Dil Kurumu Yayınları, Ankara.",
+      "Mehmed Fuad Köprülü, Türk Edebiyatı Tarihi, Ötüken Neşriyat, İstanbul."
+    ]
+  },
+
+  {
+    ad: "Çaka Bey",
+    donem: "ANADOLU BEYLİKLERİ DÖNEMİ",
+    unvan: "İLK TÜRK DENİZCİSİ & İZMİR BEYİ",
+    kategoriler: ["Komutanlar", "Devlet Adamları"],
+    altBaslik: "1081 yılında İzmir'de ilk Türk donanmasını kurarak Türk denizcilik tarihini başlatan bey",
+    gorsel: "caka-bey.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%23185E7A' d='M245 68 C295 68 325 112 315 168 L340 390 L190 390 L215 168 C205 115 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "caka-bey-sahne.jpg",
+    sahneAciklama: "1081 yılında İzmir tersanesinde denize indirilen ilk Türk donanması ve Ege adaları seferleri",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E3ECEF'/><path d='M0 185 Q180 165 360 185 T720 175 L720 260 L0 260 Z' fill='%23185E7A' opacity='0.24'/></svg>",
+    tema: {
+      arkaPlan: "#EEF3F6",
+      solPanel: "#E2EBF0",
+      kartRengi: "#FFFFFF",
+      vurguRengi: "#185E7A",
+      vurguAcik: "rgba(24, 94, 122, 0.11)",
+      baslikFontu: "'Cormorant Garamond', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Kıyıya ulaşan Türk atlısı artık denizlere yelken açmalıdır; Ege'nin dalgaları da bizim yurdumuzdur.",
+    biyografi: [
+      "11. yüzyılın ortalarında Oğuzların Çavuldur boyuna mensup bir bey olarak dünyaya gelen Çaka Bey, Malazgirt Zaferi'nin ardından Anadolu'ya düzenlenen akınlar sırasında Bizans kuvvetlerine esir düştü ve İstanbul'a götürüldü.",
+      "Bizans İmparatoru Nikephoros Botaneiates'in sarayında 'Protonobilissimos' unvanıyla yüksek bir mevki edindi; bu süreçte Grekçe öğrendi, Bizans'ın denizcilik teknolojisini, tersane düzenini ve donanma stratejilerini yakından inceledi.",
+      "1081 yılında Aleksios Komnenos'un tahta çıkmasıyla saraydaki ayrıcalıklarını kaybedince İstanbul'dan ayrılarak İzmir'e geldi; bölgeyi fethedip kendi beyliğini kurdu ve yerli ustalarla birlikte 40 parçalık ilk Türk donanmasını inşa ederek Türk Deniz Kuvvetlerinin kuruluş tarihini başlattı.",
+      "Kurduğu donanmayla Urla, Foça, Midilli, Sakız, Sisam ve Rodos adalarını fetheden ve Koyun Adaları Deniz Muharebesi'nde Bizans donanmasını bozguna uğratan Çaka Bey, İstanbul'u denizden ve karadan kuşatma planları yürütürken 1095 yılı civarında yaşanan siyasi anlaşmazlıklar sonucunda hayatını kaybetti."
+    ],
+    dusunceleri: [
+      "Çaka Bey, bozkır süvari geleneğinden gelen Türklerin Anadolu yarımadasında kalıcı olabilmesi için mutlaka deniz gücüne ve tersane sanayisine sahip olması gerektiğini gören ilk Türk liderdir.",
+      "Düşman başkentinde geçirdiği esaret yıllarını bir umutsuzluk dönemine değil, gelecekteki bağımsız beyliğinin gemi mühendisliği ve deniz stratejisi okuluna dönüştürmüştür.",
+      "Anadolu Selçuklu Sultanı I. Kılıç Arslan ile akrabalık ve ittifak kurarak Bizans'a karşı kara ve deniz kuvvetlerinin eşgüdümlü hareket etmesi gerektiğini savunmuştur."
+    ],
+    eserleri: [
+      {
+        tur: "Denizcilik & Savunma Sanayisi • 1081",
+        baslik: "İzmir Tersanesi ve İlk Türk Donanması",
+        aciklama: "Türk Deniz Kuvvetlerinin kuruluş tarihi kabul edilen 1081 yılında İzmir'de inşa edilen, kadırga ve çektiri tipi gemilerden oluşan ilk Türk filosu."
+      },
+      {
+        tur: "Deniz Stratejisi • 1081–1093",
+        baslik: "Ege Adaları ve Boğazlar Kuşatma Planı",
+        aciklama: "Midilli, Sakız ve Sisam adalarını üs haline getirerek Çanakkale Boğazı üzerinden İstanbul'u denizden ablukaya almayı hedefleyen stratejik harekât."
+      }
+    ],
+    sozleri: [
+      "Kıyıya ulaşan Türk atlısı artık denizlere yelken açmalıdır; Ege'nin dalgaları da bizim yurdumuzdur.",
+      "Denizlerde gemisi olmayan, kıyılarını da elinde tutamaz.",
+      "Esaret günlerinde öğrendiğimiz her bilgi, yarın kuracağımız bağımsız beyliğin temelidir.",
+      "Kara ordumuz ile donanmamız birleştiğinde Boğaz'ın kapıları bize açılacaktır."
+    ],
+    kaynakca: [
+      "Akdes Nimet Kurat, Çaka Bey: İzmir ve Civarındaki Adaların İlk Türk Beyi, Türk Kültürünü Araştırma Enstitüsü Yayınları, Ankara.",
+      "Erdoğan Merçil, 'Çaka Bey', TDV İslâm Ansiklopedisi, Cilt 8.",
+      "İdris Bostan, Beylikten İmparatorluğa Osmanlı Denizciliği (Türk Denizciliğinin Başlangıcı Bölümü), Kitap Yayınevi, İstanbul.",
+      "Anna Komnena, Alexiad (Çev. Bilge Umar), İnkılâp Kitabevi, İstanbul."
+    ]
+  },
+
+  {
+    ad: "I. Kılıç Arslan",
+    donem: "ANADOLU SELÇUKLU DÖNEMİ",
+    unvan: "SULTAN & ANADOLU SAVUNUCUSU",
+    kategoriler: ["Komutanlar", "Devlet Adamları"],
+    altBaslik: "Birinci Haçlı Seferi'nin dev ordularına karşı Anadolu'yu savunarak Türkiye Selçuklu Devleti'ni yaşatan sultan",
+    gorsel: "1-kilic-arslan.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%231E6375' d='M245 65 C300 65 330 110 320 170 L345 390 L190 390 L215 170 C205 115 220 65 245 65 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "1-kilic-arslan-sahne.jpg",
+    sahneAciklama: "Konya'nın başkent oluşu ve 1101 Haçlı ordularının Anadolu bozkırlarında durdurulması",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E3ECEF'/><path d='M0 190 Q240 145 480 185 T720 165 L720 260 L0 260 Z' fill='%23B5CBD3'/></svg>",
+    tema: {
+      arkaPlan: "#EEF3F5",
+      solPanel: "#E2EBEF",
+      kartRengi: "#F9FCFD",
+      vurguRengi: "#1E6375",
+      vurguAcik: "rgba(30, 99, 117, 0.11)",
+      baslikFontu: "'Cormorant Garamond', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Anadolu'yu yurt edindik; bu toprakları bırakıp gitmektense son neferimize kadar çarpışırız.",
+    biyografi: [
+      "1079 yılında Anadolu Selçuklu Devleti'nin kurucusu Kutalmışoğlu Süleyman Şah'ın oğlu olarak dünyaya gelen Kılıç Arslan, babasının 1086'da vefatının ardından Büyük Selçuklu Sultanı Melikşah tarafından İsfahan'a götürüldü; Melikşah'ın 1092'deki vefatından sonra İznik'e dönerek Anadolu Selçuklu tahtına oturdu.",
+      "1096 yılında Avrupa'dan gelen Birinci Haçlı Seferi'nin düzensiz öncü kuvvetlerini İznik yakınlarında imha etti; ancak 1097 yılında yüz binlerce kişiden oluşan asıl Haçlı ordusunun İznik'i kuşatması üzerine devlet merkezini Anadolu'nun kalbi olan Konya'ya taşıyarak derin savunma stratejisine geçti.",
+      "Danişmendli Gümüştekin Gazi ile ittifak kurarak 1101 yılında Anadolu'ya giren üç büyük Haçlı ordusunu Merzifon, Konya ve Ereğli savaşlarında ağır bozgunlara uğrattı; böylece Haçlıların Anadolu üzerinden Suriye'ye açtığı kara ikmal yolunu kesin olarak kapattı.",
+      "Anadolu Türk birliğini sağlamak ve Büyük Selçuklu taht iddiasını güçlendirmek amacıyla çıktığı doğu seferinde Musul'u ele geçirdi; 1107 yılında Habur Irmağı kıyısında gerçekleşen savaşta atıyla nehri geçerken zırhının ağırlığıyla sulara kapılarak şehit düştü."
+    ],
+    dusunceleri: [
+      "I. Kılıç Arslan, sayıca katbekat üstün Haçlı ordularıyla açık meydanda yıpranmak yerine başkenti İznik'ten Konya'ya çekerek Anadolu'nun iç coğrafyasını bir savunma kalesine dönüştüren yüksek stratejik esnekliği göstermiştir.",
+      "Dış tehditler karşısında beylikler arası rekabeti bir kenara bırakarak Danişmendlilerle kurduğu ittifak, Anadolu'nun Türk yurdu olarak kalmasını sağlayan en kritik siyasi hamle olmuştur.",
+      "Konya'yı başkent yaparak Anadolu Selçuklu medeniyetinin iki asır boyunca gelişeceği siyasi ve kültürel merkezi belirlemiştir."
+    ],
+    eserleri: [
+      {
+        tur: "Devlet Merkezi & Strateji • 1097",
+        baslik: "Konya'nın Başkent İlan Edilmesi",
+        aciklama: "İznik'in kaybedilmesinin ardından Anadolu Selçuklu Devleti'ni iki yüzyıl boyunca yönetecek güvenli ve merkezî başkent düzeni."
+      },
+      {
+        tur: "Askerî Savunma • 1101",
+        baslik: "1101 Haçlı Seferleri İmha Harekâtı",
+        aciklama: "Anadolu'da Türk varlığını sona erdirmeyi amaçlayan üç ayrı Haçlı ordusunu vur-kaç ve kuşatma taktikleriyle durduran savunma zaferleri."
+      }
+    ],
+    sozleri: [
+      "Anadolu'yu yurt edindik; bu toprakları bırakıp gitmektense son neferimize kadar çarpışırız.",
+      "Düşman kalabalık olduğunda şehir surlarına hapsolmak yerine bozkırın genişliğini silaha çevirmek gerekir.",
+      "Anadolu beyleri birleştiğinde hiçbir dış ordu bu topraklardan geçemez.",
+      "Geri çekilmek yenilgi değildir; asıl zafer düşmanı kendi seçtiğin meydanda karşılamaktır."
+    ],
+    kaynakca: [
+      "Osman Turan, Selçuklular Zamanında Türkiye, Ötüken Neşriyat, İstanbul.",
+      "Işın Demirkent, Türkiye Selçuklu Hükümdarı Sultan I. Kılıç Arslan, Türk Tarih Kurumu Yayınları, Ankara.",
+      "Işın Demirkent, 'Kılıcarslan I', TDV İslâm Ansiklopedisi, Cilt 25.",
+      "Ali Sevim, Anadolu'nun Fethi: Selçuklular Dönemi, Türk Tarih Kurumu Yayınları, Ankara."
+    ]
+  },
+
+  {
+    ad: "Nasreddin Hoca",
+    donem: "ANADOLU SELÇUKLU DÖNEMİ",
+    unvan: "HALK BİLGESİ & MİZAH ÜSTADI",
+    kategoriler: ["Bilgeler"],
+    altBaslik: "İnce zekâsı ve keskin mizahıyla toplumsal adaletsizlikleri ve insan doğasını hicveden Anadolu bilgesi",
+    gorsel: "nasreddin-hoca.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%238C582A' d='M245 70 C295 70 325 115 315 170 L335 390 L195 390 L215 170 C205 115 220 70 245 70 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "nasreddin-hoca-sahne.jpg",
+    sahneAciklama: "Akşehir'de kadılık, müderrislik ve halkı düşündürerek güldüren bilgelik geleneği",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23EFE8DE'/><circle cx='360' cy='130' r='58' fill='%238C582A' opacity='0.20'/></svg>",
+    tema: {
+      arkaPlan: "#F7F3EC",
+      solPanel: "#EDE6DA",
+      kartRengi: "#FFFDF9",
+      vurguRengi: "#8C582A",
+      vurguAcik: "rgba(140, 88, 42, 0.11)",
+      baslikFontu: "'Cormorant Garamond', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Sen de haklısın!",
+    biyografi: [
+      "1208 yılında Eskişehir'in Sivrihisar ilçesine bağlı Hortu köyünde dünyaya gelen Nasreddin Hoca, ilk eğitimini köy imamı olan babası Abdullah Efendi'den aldıktan sonra Sivrihisar ve Konya medreselerinde fıkıh, edebiyat ve ilmi ilimler tahsil etti.",
+      "Moğol istilası, ağır vergiler ve iç karışıklıklarla bunalan 13. yüzyıl Anadolu'sunda Akşehir'e yerleşerek müderrislik ve kadılık (yargıçlık) görevlerinde bulundu.",
+      "Halkın çektiği sıkıntıları, yöneticilerin keyfî uygulamalarını, kibir ve gösteriş düşkünlüğünü ('Ye kürküm ye' örneğinde olduğu gibi) günlük hayattan seçtiği kısa, çarpıcı ve nüktedan hikâyelerle dile getirerek toplumun nefes almasını ve eleştirel düşünmesini sağladı.",
+      "1284 yılında Akşehir'de vefat eden Nasreddin Hoca'nın fıkraları yalnızca Anadolu'da değil, Balkanlar'dan Kafkasya'ya ve Orta Asya'ya kadar bütün Türk dünyasının ortak bilgelik ve mizah hazinesi haline geldi."
+    ],
+    dusunceleri: [
+      "Nasreddin Hoca'nın mizahı yüzeysel bir güldürü değil, toplumsal eleştiri ve felsefi sorgulama yöntemidir. Çelişkili tarafların her birine 'Sen de haklısın' derken hem tek taraflı önyargıları eleştirir hem de hakikatin çok boyutlu yapısına dikkat çeker.",
+      "İnsanın değerinin giydiği kürk ve sahip olduğu makamla değil, aklı ve ahlakıyla ölçülmesi gerektiğini en yalın toplumsal hicivlerle ortaya koymuştur.",
+      "En umutsuz dönemlerde bile 'Ya tutarsa!' diyerek göle maya çalması, umudu ve çabayı asla terk etmeyen Anadolu insanının direncini simgeler."
+    ],
+    eserleri: [
+      {
+        tur: "Sözlü Kültür & Hikmet Mirası • 13. Yüzyıl",
+        baslik: "Letâif-i Hoca Nasreddin (Nasreddin Hoca Fıkraları)",
+        aciklama: "Toplumsal adalet, empati, eleştirel düşünce ve insan psikolojisini yüzyıllardır canlı tutan evrensel halk bilgeliği külliyatı."
+      }
+    ],
+    sozleri: [
+      "Sen de haklısın!",
+      "Ye kürküm ye! İtibar insana değil kürküneymiş.",
+      "Ya tutarsa!",
+      "Bilenler bilmeyenlere anlatsın.",
+      "Testiyi kırmadan önce tokat atmak gerekir; kırıldıktan sonra dövmenin faydası yoktur."
+    ],
+    kaynakca: [
+      "Pertev Naili Boratav, Nasreddin Hoca, Yapı Kredi Yayınları, İstanbul.",
+      "Saim Sakaoğlu, 'Nasreddin Hoca', TDV İslâm Ansiklopedisi, Cilt 32.",
+      "Mehmed Fuad Köprülü, Nasreddin Hoca, Akçağ Yayınları, Ankara.",
+      "Mustafa Duman, Nasreddin Hoca Kitabı, Heyamola Yayınları, İstanbul."
+    ]
+  },
+
+  {
+    ad: "Âşık Paşa",
+    donem: "ANADOLU BEYLİKLERİ DÖNEMİ",
+    unvan: "BİLGE ŞAİR & TÜRKÇE SAVUNUCUSU",
+    kategoriler: ["Bilgeler"],
+    altBaslik: "Garibnâme adlı dev eseriyle Anadolu'da Türkçenin bilim ve edebiyat dili olmasını savunan mutasavvıf şair",
+    gorsel: "asik-pasa.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%237A4B2A' d='M245 70 C295 70 325 115 315 170 L335 390 L195 390 L215 170 C205 115 220 70 245 70 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "asik-pasa-sahne.jpg",
+    sahneAciklama: "1330 yılında Kırşehir'de tamamlanan on iki bin beyitlik Türkçe başyapıt Garibnâme",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23EFE7DF'/><rect x='250' y='60' width='220' height='140' rx='8' fill='%23FAF6F0' stroke='%237A4B2A' stroke-width='2.5'/></svg>",
+    tema: {
+      arkaPlan: "#F7F3ED",
+      solPanel: "#EDE6DC",
+      kartRengi: "#FFFDF9",
+      vurguRengi: "#7A4B2A",
+      vurguAcik: "rgba(122, 75, 42, 0.11)",
+      baslikFontu: "'Cormorant Garamond', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Türk diline kimsene bakmaz idi / Türklere hergiz gönül akmaz idi; Türk dahı bilmez idi ol dilleri...",
+    biyografi: [
+      "1272 yılında Kırşehir'de Horasan kökenli mutasavvıf ve âlim Muhlis Paşa'nın oğlu olarak dünyaya gelen Ali (Âşık Paşa), Baba İlyas geleneğinden gelen irfan çevresinde iyi bir medrese ve tasavvuf eğitimi aldı.",
+      "Anadolu Selçuklu Devleti'nin yıkılıp beylikler döneminin başladığı yıllarda Kırşehir ve Osmanlı kuruluş çevresinde hem manevi rehberlik yaptı hem de halkın ahlakî ve kültürel birliğini korumaya çalıştı.",
+      "Aydınların ve saray çevrelerinin Arapça ve Farsçaya yönelip Türkçeyi ihmal etmesine karşı bilinçli bir dil mücadelesi başlattı; 1330 yılında tamamladığı on iki bin beyitlik dev mesnevisi 'Garibnâme'yi bilerek ve gururla Türkçe kaleme aldı.",
+      "3 Kasım 1332 tarihinde Kırşehir'de vefat eden Âşık Paşa, Anadolu sahasında Türkçe yazılı edebiyatın ve millî dil bilincinin kurucu öncülerinden biri olarak tarihe geçti."
+    ],
+    dusunceleri: [
+      "Âşık Paşa, bir milletin hikmet ve ahlak değerlerini kavrayabilmesi için eserlerin mutlaka o milletin kendi ana diliyle yazılması gerektiğini savunmuştur. Garibnâme'de Türkçeye değer verilmemesini açıkça eleştirerek dil bilincini edebî bir manifestoya dönüştürmüştür.",
+      "İnsanın kendini tanımasını, nefsin aşırılıklarından arınmasını ve toplumsal dayanışmayı on bölümlük sistematik bir ahlak felsefesi içinde işlemiştir.",
+      "Süleyman Çelebi'nin Mevlid'inden Yunus Emre geleneğinin yaygınlaşmasına kadar kendisinden sonraki Anadolu Türkçesi şairlerine doğrudan ilham kaynağı olmuştur."
+    ],
+    eserleri: [
+      {
+        tur: "Edebiyat & Ahlak Ansiklopedisi • 1330",
+        baslik: "Garibnâme",
+        aciklama: "On bölüm ve yüz destandan oluşan, yaklaşık on iki bin beyitlik; Türkçenin Anadolu'da bilim ve hikmet dili olduğunu ispatlayan anıtsal mesnevi."
+      },
+      {
+        tur: "Tasavvuf & Şiir • 14. Yüzyıl",
+        baslik: "Fakr-nâme ve Vasf-ı Hâl",
+        aciklama: "Tevazu, zaman bilinci ve ahlakî olgunluk konularını yalın Türkçeyle işleyen manzum eserler."
+      }
+    ],
+    sozleri: [
+      "Türk diline kimsene bakmaz idi / Türklere hergiz gönül akmaz idi; Türk dahı bilmez idi ol dilleri / İnce yolu ol ulu menzilleri.",
+      "Gönül bir sırça saraydır; kırılırsa yeniden yapılmaz.",
+      "Her dilde hakikat söylenir; lâkin kişiye kendi diliyle söylenen söz doğrudan gönle işler.",
+      "Bilgi, insanı kibirden kurtarıp edebe ulaştırdığında gerçek ilim olur."
+    ],
+    kaynakca: [
+      "Kemal Yavuz, Âşık Paşa: Garib-nâme I-IV, Türk Dil Kurumu Yayınları, Ankara.",
+      "Günay Kut, 'Âşık Paşa', TDV İslâm Ansiklopedisi, Cilt 4.",
+      "Mehmed Fuad Köprülü, Türk Edebiyatı Tarihi, Ötüken Neşriyat, İstanbul.",
+      "Agâh Sırrı Levend, Türk Dilinde Gelişme ve Sadeleşme Evreleri, TDK Yayınları, Ankara."
+    ]
+  },
+
+  {
+    ad: "Akşemseddin",
+    donem: "OSMANLI YÜKSELME DÖNEMİ",
+    unvan: "BİLGE, HEKİM & FATİH'İN HOCASI",
+    kategoriler: ["Bilgeler"],
+    altBaslik: "İstanbul'un fethinin manevi mimarı ve hastalıkların mikrop yoluyla bulaştığını açıklayan büyük hekim",
+    gorsel: "aksemseddin.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%232B5C4E' d='M245 70 C295 70 325 115 315 170 L335 390 L195 390 L215 170 C205 115 220 70 245 70 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "aksemseddin-sahne.jpg",
+    sahneAciklama: "İstanbul kuşatması sırasında Fatih Sultan Mehmed ile istişare ve tıp araştırmaları",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E5ECEA'/><circle cx='360' cy='125' r='58' fill='none' stroke='%232B5C4E' stroke-width='2.5'/></svg>",
+    tema: {
+      arkaPlan: "#F2F6F4",
+      solPanel: "#E5ECE9",
+      kartRengi: "#FFFFFF",
+      vurguRengi: "#2B5C4E",
+      vurguAcik: "rgba(43, 92, 78, 0.11)",
+      baslikFontu: "'EB Garamond', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Her hastalığın görünmeyen canlı tohumları vardır; ilim, sebepleri araştırıp çare bulmaktır.",
+    biyografi: [
+      "1389 yılında Şam'da dünyaya gelen ve asıl adı Şemseddin Muhammed bin Hamza olan Akşemseddin, çocuk yaşta ailesiyle Anadolu'ya gelerek Amasya ve Osmancık medreselerinde müderrislik yaptı; ardından Ankara'da Hacı Bayram-ı Velî'ye intisap ederek irfan ve ilim eğitimini tamamladı.",
+      "Tıp, eczacılık, botanik ve tasavvuf alanlarındaki derin bilgisiyle tanınan Akşemseddin, Sultan II. Murad'ın isteğiyle şehzade II. Mehmed'in (Fatih) hocalığını ve danışmanlığını üstlendi.",
+      "1453 İstanbul kuşatmasının en kritik günlerinde kuşatmanın kaldırılması yönündeki tereddütlere karşı yazdığı tarihî mektuplarla genç padişahın azmini pekiştirdi; 29 Mayıs 1453'te fetih ordusuyla birlikte şehre girerek Ayasofya'da ilk cuma hutbesini okudu ve Ebû Eyyûb el-Ensârî'nin kabrini tespit etti.",
+      "Fethin ardından makam ve şöhreti reddederek Bolu'nun Göynük kasabasına çekilen Akşemseddin, burada öğrenci yetiştirmeye ve tıp çalışmalarına devam ederek 16 Şubat 1459 tarihinde vefat etti."
+    ],
+    dusunceleri: [
+      "Akşemseddin, tıp tarihinde mikrop kuramının en erken öncülerinden biridir; 'Mâddetü'l-Hayât' adlı eserinde bulaşıcı hastalıkların insandan insana gözle görülmeyen canlı 'tohumlar' (mikroorganizmalar) aracılığıyla geçtiğini açıkça ifade etmiştir.",
+      "Akıl ve tecrübeye dayalı gözlem ile manevi terbiyenin birbirini dışlamadığını, aksine insanı kâmil kılan iki kanat olduğunu savunmuştur.",
+      "İlmin devlet yöneticilerine dalkavukluk etmek için değil, zor zamanlarda hakikati söylemek ve yol göstermek için var olduğuna inanmıştır."
+    ],
+    eserleri: [
+      {
+        tur: "Tıp & Mikrobiyoloji Öncüsü • 15. Yüzyıl",
+        baslik: "Mâddetü'l-Hayât (Hayatın Maddesi)",
+        aciklama: "Bulaşıcı hastalıkların sebeplerini, mikrop (tohum) teorisini ve bitkisel ilaç terkiplerini açıklayan tıp tarihinin çığır açıcı Türkçe eseri."
+      },
+      {
+        tur: "Düşünce & Tasavvuf",
+        baslik: "Risâletü'n-Nûriyye ve Def'-i Metâin",
+        aciklama: "İlim, ahlak ve tasavvuf düşüncesinin esaslarını savunan ve açıklayan felsefi-tasavvufi risaleler."
+      }
+    ],
+    sozleri: [
+      "Her hastalığın görünmeyen canlı tohumları vardır; ilim, sebepleri araştırıp çare bulmaktır.",
+      "Sabır ve sebat olmadan hiçbir büyük fetih gerçekleşmez; kale burçlarından önce gönüllerdeki tereddüt aşılmalıdır.",
+      "İlim adamının izzeti, makam kapılarında eğilmemesinde saklıdır.",
+      "İnsan kendi nefsini terbiye etmedikçe başkasına rehber olamaz."
+    ],
+    kaynakca: [
+      "A. Süheyl Ünver, Akşemseddin: Hayatı ve Eserleri, İstanbul Üniversitesi Yayınları.",
+      "Orhan F. Köprülü - Mustafa Uzun, 'Akşemseddin', TDV İslâm Ansiklopedisi, Cilt 2.",
+      "Ali Haydar Bayat, Tıp Tarihi, Merkezefendi Geleneksel Tıp Derneği Yayınları, İstanbul.",
+      "Hüseyin Vassâf, Sefîne-i Evliyâ (Haz. Mehmet Akkuş - Ali Yılmaz), Kitabevi Yayınları."
+    ]
+  },
+
+  {
+    ad: "Turgut Reis",
+    donem: "OSMANLI YÜKSELME DÖNEMİ",
+    unvan: "KAPTAN & TRABLUSGARP BEYLERBEYİ",
+    kategoriler: ["Komutanlar", "Devlet Adamları"],
+    altBaslik: "Akdeniz'i baştan başa dolaşan, Trablusgarp'ı fetheden ve Malta kuşatmasında şehit düşen büyük denizci",
+    gorsel: "turgut-reis.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%23165475' d='M245 68 C295 68 325 112 315 168 L340 390 L190 390 L215 168 C205 115 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "turgut-reis-sahne.jpg",
+    sahneAciklama: "1551 Trablusgarp Fethi ve 1560 Cerbe Deniz Zaferi",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E2EBF0'/><path d='M0 185 Q180 165 360 185 T720 175 L720 260 L0 260 Z' fill='%23165475' opacity='0.24'/></svg>",
+    tema: {
+      arkaPlan: "#EDF2F6",
+      solPanel: "#E1E9EF",
+      kartRengi: "#FFFFFF",
+      vurguRengi: "#165475",
+      vurguAcik: "rgba(22, 84, 117, 0.11)",
+      baslikFontu: "'EB Garamond', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Rüzgârı ve akıntıyı bilen kaptan, düşmanın en korunaklı limanını dahi açık denize çevirir.",
+    biyografi: [
+      "1485 yılında Muğla'nın Bodrum (Karabağ) yöresinde dünyaya gelen Turgut Reis, genç yaşta denizciliğe atılarak Barbaros Hayreddin Paşa'nın en seçkin filolarında yetişti ve kısa sürede Akdeniz'in en mahir kaptanlarından biri haline geldi.",
+      "1538 Preveze Deniz Zaferi'nde ihtiyat filosunun komutanı olarak Andrea Doria'nın donanmasını arkadan kuşatarak zaferin kazanılmasında kritik rol oynadı; 1540'ta Korsika açıklarında esir düşüp üç yıl Ceneviz kadırgalarında kürek çektikten sonra Barbaros'un Cenova'yı kuşatmasıyla kurtarıldı.",
+      "1551 yılında Saint Jean Şövalyelerinin elindeki Trablusgarp'ı fethederek Kuzey Afrika'da Osmanlı hâkimiyetini pekiştirdi ve Kanuni Sultan Süleyman tarafından Trablusgarp Beylerbeyi tayin edildi; 1560 Cerbe Deniz Zaferi ile Batı Akdeniz'deki Haçlı donanmasını bir kez daha bozguna uğrattı.",
+      "Seksen yaşında olmasına rağmen 1565 Malta Kuşatması'na donanmasıyla katıldı ve Sant'Elmo tabyasının ele geçirildiği sırada başına isabet eden şarapnel parçasıyla yaralanarak 23 Haziran 1565 tarihinde şehit düştü."
+    ],
+    dusunceleri: [
+      "Turgut Reis, deniz savaşlarında coğrafya ve kıyı bilgisinin ateş gücü kadar belirleyici olduğuna inanmış; Akdeniz'in her koyunu, sığlığını ve geçidini ezbere bilmesi sayesinde kendisinden çok daha büyük donanmaları şaşırtıcı manevralarla aşmıştır.",
+      "Cerbe Adası açıklarında düşman ablukasını yarmak için gemilerini yağlanmış kızaklar üzerinden karadan geçirerek açık denize çıkarması, yaratıcı deniz mühendisliğinin unutulmaz örneklerindendir.",
+      "İleri yaşına rağmen devlet hizmetinden ve cepheden ayrılmayarak denizcilik ahlakında fedakârlık timsali olmuştur."
+    ],
+    eserleri: [
+      {
+        tur: "Deniz Stratejisi & Fetih • 1551",
+        baslik: "Trablusgarp Beylerbeyliği ve Akdeniz Deniz Üssü",
+        aciklama: "Kuzey Afrika'nın orta kesimini Osmanlı topraklarına katan ve Malta-Sicilya hattını denetim altında tutan stratejik deniz eyaleti."
+      },
+      {
+        tur: "Deniz Zaferi • 1560",
+        baslik: "Cerbe Deniz Muharebesi Harekâtı",
+        aciklama: "Piyale Paşa ile birlikte İspanya öncülüğündeki Haçlı donanmasını imha ederek Osmanlı'nın Akdeniz üstünlüğünü perçinleyen zafer."
+      }
+    ],
+    sozleri: [
+      "Rüzgârı ve akıntıyı bilen kaptan, düşmanın en korunaklı limanını dahi açık denize çevirir.",
+      "Denizciye karada ölmek değil, sancağın gölgesinde vazife başında can vermek yakışır.",
+      "Kuşatılan denizci pes etmez; deniz yol vermezse gemiyi karadan yürütür.",
+      "Akdeniz'in her dalgası Türk leventlerinin cesaretine şahittir."
+    ],
+    kaynakca: [
+      "İdris Bostan, 'Turgut Reis', TDV İslâm Ansiklopedisi, Cilt 41.",
+      "Ali Rıza Seyfi, Turgut Reis, Kastaş Yayınları, İstanbul.",
+      "İdris Bostan, Beylikten İmparatorluğa Osmanlı Denizciliği, Kitap Yayınevi, İstanbul.",
+      "Kâtip Çelebi, Tuhfetü'l-Kibâr fî Esfâri'l-Bihâr, Kabalcı Yayınevi, İstanbul."
+    ]
+  },
+
+  {
+    ad: "Sokullu Mehmed Paşa",
+    donem: "OSMANLI KLASİK ÇAĞ",
+    unvan: "SADRAZAM & DEVLET ADAMI",
+    kategoriler: ["Devlet Adamları"],
+    altBaslik: "Üç padişaha kesintisiz sadrazamlık yapan, Kıbrıs'ın fethini ve kıtalar arası kanal projelerini yöneten devlet adamı",
+    gorsel: "sokullu.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%237A232E' d='M245 65 C300 65 330 110 320 170 L345 390 L190 390 L215 170 C205 115 220 65 245 65 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "sokullu-sahne.jpg",
+    sahneAciklama: "Don-Volga ve Süveyş kanal projeleri ile Osmanlı diplomasi ve devlet aklı",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23EFE7E8'/><path d='M240 190 Q360 110 480 190 Z' fill='%237A232E' opacity='0.24'/></svg>",
+    tema: {
+      arkaPlan: "#F8F3F4",
+      solPanel: "#EFE6E8",
+      kartRengi: "#FFFFFF",
+      vurguRengi: "#7A232E",
+      vurguAcik: "rgba(122, 35, 46, 0.11)",
+      baslikFontu: "'EB Garamond', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Biz Kıbrıs'ı almakla sizin kolunuzu kestik; siz İnebahtı'da donanmamızı yakmakla sakalımızı tıraş ettiniz. Kesilen kol yerine gelmez ama tıraş edilen sakal daha gür çıkar.",
+    biyografi: [
+      "1505 yılı civarında Bosna'nın Sokoloviçi köyünde dünyaya gelen Mehmed Paşa, devşirme sistemiyle Enderun'da yetişerek kapıcıbaşılık, Kaptan-ı Deryalık ve Rumeli Beylerbeyliği gibi devletin en kritik basamaklarından geçtikten sonra 1565 yılında Veziriazam (Sadrazam) tayin edildi.",
+      "Kanuni Sultan Süleyman'ın son yılları, II. Selim'in tüm saltanatı ve III. Murad'ın ilk yılları boyunca on dört yıl kesintisiz sadrazamlık yaparak imparatorluğun altın çağındaki idari ve diplomatik istikrarını sağladı.",
+      "1571 yılında Kıbrıs'ın fethini tamamlattı; aynı yıl yaşanan İnebahtı deniz bozgununun ardından yalnızca beş ay içinde iki yüz gemilik yeni bir donanma inşa ettirerek Akdeniz'de Osmanlı caydırıcılığını yeniden tesis etti ve Tunus'u fethettirdi.",
+      "Kuzeyde Rus yayılmasını durdurmak için Don-Volga Kanalı, Hint Okyanusu ticaretini canlandırmak için ise Süveyş Kanalı projelerini başlatan Sokullu Mehmed Paşa, 11 Ekim 1579 tarihinde İstanbul'da bir suikast sonucu hayatını kaybetti."
+    ],
+    dusunceleri: [
+      "Sokullu Mehmed Paşa, büyük bir imparatorluğun geleceğini yalnızca anlık askerî seferlerle değil; uzun vadeli jeopolitik mühendislik projeleriyle (Don-Volga ve Süveyş kanalları) güvence altına almayı hedeflemiştir.",
+      "Kriz anlarında soğukkanlılığı ve kurumsal devlet kapasitesini en üst düzeyde işletmiş; Kanuni Sultan Süleyman'ın Zigetvar kuşatmasında vefatını ordunun morali bozulmasın diye kırk sekiz gün boyunca gizleyerek devlet düzenini korumuştur.",
+      "Diplomasiyi en az ordu kadar etkili bir güç unsuru olarak kullanmış, Avrupa devletleri arasındaki dengeleri Osmanlı lehine yönetmiştir."
+    ],
+    eserleri: [
+      {
+        tur: "Jeopolitik Mühendislik • 1568–1569",
+        baslik: "Don-Volga ve Süveyş Kanal Projeleri",
+        aciklama: "Karadeniz ile Hazar Denizi'ni ve Akdeniz ile Kızıldeniz'i birleştirmeyi amaçlayan, çağının ötesindeki stratejik su yolu projeleri."
+      },
+      {
+        tur: "Mimari & Vakıf Eserleri • 1571–1577",
+        baslik: "Kadırga ve Azapkapı Sokullu Külliyeleri ile Vişegrad Köprüsü",
+        aciklama: "Mimar Sinan'a inşa ettirdiği İstanbul'daki külliyeler ile Drina Nehri üzerindeki on bir kemerli anıtsal Vişegrad Köprüsü."
+      }
+    ],
+    sozleri: [
+      "Biz Kıbrıs'ı almakla sizin kolunuzu kestik; siz İnebahtı'da donanmamızı yakmakla sakalımızı tıraş ettiniz. Kesilen kol yerine gelmez ama tıraş edilen sakal daha gür çıkar.",
+      "Bu devlet öyle bir kudrete sahiptir ki isterse gemilerinin demirlerini gümüşten, halatlarını ibrişimden, yelkenlerini atlastan yapar.",
+      "Devlet işlerinde soğukkanlılık ve tedbir, en zor fırtınaları dahi selamete çıkarır.",
+      "Büyük devletler geleceği elli yıl sonrasının haritasına bakarak kurar."
+    ],
+    kaynakca: [
+      "Erhan Afyoncu, 'Sokullu Mehmed Paşa', TDV İslâm Ansiklopedisi, Cilt 37.",
+      "Halil İnalcık, Osmanlı İmparatorluğu Klasik Çağ (1300–1600), Yapı Kredi Yayınları, İstanbul.",
+      "İsmail Hakkı Uzunçarşılı, Osmanlı Tarihi III, Türk Tarih Kurumu Yayınları, Ankara.",
+      "Gülru Necipoğlu, Sinan Çağı: Osmanlı İmparatorluğu'nda Mimari Kültür, İstanbul Bilgi Üniversitesi Yayınları."
+    ]
+  },
+
+  {
+    ad: "Evliya Çelebi",
+    donem: "OSMANLI 17. YÜZYIL",
+    unvan: "CİHAN SEYYAHI & KÜLTÜR TARİHÇİSİ",
+    kategoriler: ["Bilgeler"],
+    altBaslik: "Elli yılı aşkın sürede üç kıtayı gezerek on ciltlik Seyahatnâme'yi insanlığa armağan eden büyük seyyah",
+    gorsel: "evliya-celebi.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%236B4E31' d='M245 70 C295 70 325 115 315 170 L335 390 L195 390 L215 170 C205 115 220 70 245 70 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "evliya-celebi-sahne.jpg",
+    sahneAciklama: "İstanbul'dan Viyana'ya, Kahire'den Kafkasya'ya uzanan elli yıllık seyahat rotaları",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23ECE7DF'/><circle cx='360' cy='130' r='68' fill='none' stroke='%236B4E31' stroke-width='2.5'/></svg>",
+    tema: {
+      arkaPlan: "#F6F2EC",
+      solPanel: "#ECE6DC",
+      kartRengi: "#FFFFFF",
+      vurguRengi: "#6B4E31",
+      vurguAcik: "rgba(107, 78, 49, 0.11)",
+      baslikFontu: "'EB Garamond', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Seyahat eden sıhhat bulur; dünyayı gezen insan, milletlerin dilini, töresini ve hikmetini öğrenir.",
+    biyografi: [
+      "25 Mart 1611 tarihinde İstanbul Unkapanı'nda saray kuyumcubaşısı Derviş Mehmed Zıllî'nin oğlu olarak dünyaya gelen Evliya Çelebi, medrese ve Enderun terbiyesiyle musiki, hat, edebiyat ve tarih alanlarında çok yönlü bir eğitim aldı.",
+      "1630 yılında gördüğü meşhur rüyasında 'Şefâat yâ Resûlallah' yerine heyecanla 'Seyahat yâ Resûlallah' demesinin ardından önce İstanbul'u adım adım gezerek kayda geçirdi; ardından yaklaşık elli yıl boyunca Anadolu, Rumeli, Balkanlar, Kafkasya, İran, Mısır, Hicaz, Sudan ve Viyana'ya kadar uzanan geniş bir coğrafyayı dolaştı.",
+      "Melek Ahmed Paşa ve Köprülü Mehmed Paşa gibi devlet adamlarının maiyetinde elçilik heyetlerine, seferlere ve teftiş yolculuklarına katılarak gördüğü şehirlerin mimarisini, yemek kültürünü, esnaf loncalarını, folklorunu ve konuşulan dillerden kelime örneklerini büyük bir merakla not etti.",
+      "Ömrünün son yıllarında yerleştiği Kahire'de notlarını düzenleyerek on ciltlik dev başyapıtı 'Seyahatnâme'yi tamamlayan Evliya Çelebi, 1682 yılı civarında vefat etti."
+    ],
+    dusunceleri: [
+      "Evliya Çelebi, tarihi yalnızca saray savaşları ve padişah kronolojilerinden ibaret görmemiş; sıradan insanların günlük hayatını, çarşı esnafını, türkülerini, şakalarını ve şehir dokusunu tarihin merkezine yerleştirerek erken dönem kültür ve kent sosyolojisi yapmıştır.",
+      "Gittiği her bölgede konuşulan farklı dillerden ve lehçelerden kelime listeleri derleyerek karşılaştırmalı dil ve halk bilimi (folklor) araştırmalarına eşsiz bir hazine bırakmıştır.",
+      "Gözlemlerini mizah, canlı tasvirler ve merak duygusuyla birleştirerek okuru yüzyıllar öncesinin şehir sokaklarında gezdiren eşsiz bir anlatı dili kurmuştur."
+    ],
+    eserleri: [
+      {
+        tur: "Gezi, Kültür Tarihi & Sosyoloji • 10 Cilt",
+        baslik: "Evliya Çelebi Seyahatnâmesi",
+        aciklama: "17. yüzyıl Osmanlı coğrafyasını ve komşu ülkeleri şehir tarihi, mimari, dil bilimi, mutfak ve halk kültürü açısından belgeleyen on ciltlik dünya klasiği."
+      }
+    ],
+    sozleri: [
+      "Seyahat eden sıhhat bulur; dünyayı gezen insan, milletlerin dilini, töresini ve hikmetini öğrenir.",
+      "Bir şehri tanımak isteyen önce çarşısına, kütüphanesine ve halkının sohbetine kulak vermelidir.",
+      "Yazıya geçirilmeyen her hatıra ve her şehir hikâyesi zaman rüzgârında silinip gider.",
+      "Dünya bir kitaptır; hiç seyahat etmeyenler onun yalnızca ilk sayfasını okumuş olur."
+    ],
+    kaynakca: [
+      "Evliya Çelebi Seyahatnâmesi (Haz. Seyit Ali Kahraman - Yücel Dağlı - Robert Dankoff), Yapı Kredi Yayınları, İstanbul.",
+      "Mücteba İlgürel, 'Evliya Çelebi', TDV İslâm Ansiklopedisi, Cilt 11.",
+      "Robert Dankoff, Seyyah-ı Âlem Evliya Çelebi'nin Dünyaya Bakışı, Yapı Kredi Yayınları, İstanbul.",
+      "Nuran Tezcan (Ed.), Çağının Sıradışı Yazarı Evliya Çelebi, Yapı Kredi Yayınları, İstanbul."
+    ]
+  },
+
+  {
+    ad: "İsmet İnönü",
+    donem: "MİLLÎ MÜCADELE & CUMHURİYET",
+    unvan: "KOMUTAN, DİPLOMAT & CUMHURBAŞKANI",
+    kategoriler: ["Komutanlar", "Devlet Adamları"],
+    altBaslik: "İnönü zaferlerinin komutanı, Lozan Barış Antlaşması'nın başmurahhası ve Türkiye'nin ikinci Cumhurbaşkanı",
+    gorsel: "ismet-inonu.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%233E5245' d='M245 68 C295 68 325 110 315 165 L340 390 L190 390 L215 165 C205 112 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "ismet-inonu-sahne.jpg",
+    sahneAciklama: "Batı Cephesi karargâhı ve 1923 Lozan Barış Konferansı diplomasi mücadelesi",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E7ECE8'/><path d='M0 190 Q240 150 480 185 T720 170 L720 260 L0 260 Z' fill='%23C2CEC5'/></svg>",
+    tema: {
+      arkaPlan: "#F5F7F5",
+      solPanel: "#E8EDE9",
+      kartRengi: "#FFFFFF",
+      vurguRengi: "#3E5245",
+      vurguAcik: "rgba(62, 82, 69, 0.11)",
+      baslikFontu: "'Cinzel', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Bir memlekette namuslular, namussuzlar kadar cesur olmadıkça, o memlekette kurtuluş yoktur.",
+    biyografi: [
+      "24 Eylül 1884 tarihinde İzmir'de dünyaya gelen Mustafa İsmet, Harp Akademisi'ni birincilikle bitirerek kurmay yüzbaşı oldu; Yemen, Balkan ve I. Dünya Savaşı cephelerinde üstün kurmaylık görevleri üstlendi ve 1920 yılında Ankara'ya geçerek Millî Mücadele'nin ilk Genelkurmay Başkanı ile Batı Cephesi Komutanı oldu.",
+      "Kuruluş aşamasındaki düzenli ordunun başında 1921 yılında Birinci ve İkinci İnönü zaferlerini kazanarak TBMM Hükûmeti'nin hem içerideki otoritesini hem de uluslararası saygınlığını pekiştirdi; Sakarya Meydan Muharebesi ve Büyük Taarruz'da Batı Cephesi Komutanı olarak zaferin kazanılmasında kilit rol oynadı.",
+      "Mudanya Mütarekesi'nin ardından Dışişleri Bakanı ve Başmurahhas olarak katıldığı Lozan Barış Konferansı'nda sekiz ay süren zorlu diplomatik müzakereler sonucunda kapitülasyonların kaldırılmasını ve yeni Türk devletinin tam bağımsızlığının tanınmasını sağladı.",
+      "Cumhuriyet'in ilk Başbakanı olarak inkılapların kurumsallaşmasını yönetti; Atatürk'ün vefatının ardından 1938–1950 yılları arasında Türkiye'nin ikinci Cumhurbaşkanı olarak II. Dünya Savaşı felaketinden ülkeyi uzak tuttu, çok partili demokratik hayata geçişi başlattı ve 25 Aralık 1973 tarihinde Ankara'da vefat etti."
+    ],
+    dusunceleri: [
+      "İsmet İnönü, devlet idaresinde soğukkanlı kurmay aklını, bütçe disiplinini ve uzun vadeli barış diplomasisini esas almıştır. Lozan'da ve II. Dünya Savaşı yıllarında duygusal maceralar yerine ülkenin gerçek gücünü hesaplayan temkinli bir gerçekçilikle hareket etmiştir.",
+      "Demokrasi ve çok partili siyasi hayatın kalıcı olabilmesi için iktidarın barışçıl seçimlerle el değiştirmesini Cumhuriyet'in olgunlaşma şartı olarak görmüştür.",
+      "Millî sanayi, demiryolu ağları ve köy enstitüleri gibi kalkınma hamleleriyle ekonomik bağımsızlığı desteklemiştir."
+    ],
+    eserleri: [
+      {
+        tur: "Uluslararası Hukuk & Diplomasi • 24 Temmuz 1923",
+        baslik: "Lozan Barış Antlaşması",
+        aciklama: "Türkiye Cumhuriyeti'nin tam bağımsızlığını, sınırlarını ve ekonomik egemenliğini uluslararası hukuk önünde tescilleyen kurucu antlaşma."
+      },
+      {
+        tur: "Tarih & Hatırat • 1985–1987",
+        baslik: "Hatıralar (2 Cilt) ve Defterler",
+        aciklama: "Millî Mücadele cephelerini, Lozan müzakerelerini ve erken Cumhuriyet dönemi devlet yönetimini birinci ağızdan aktaran temel tarih kaynağı."
+      }
+    ],
+    sozleri: [
+      "Bir memlekette namuslular, namussuzlar kadar cesur olmadıkça, o memlekette kurtuluş yoktur.",
+      "Siz orada yalnız düşmanı değil, milletin makûs talihini de yendiniz. (Mustafa Kemal Paşa'nın II. İnönü tebriğiyle ölümsüzleşen zafer)",
+      "Çok ıstırap çektik, çok kan akıttık; bütün medeni milletler gibi hürriyet ve istiklal istiyoruz.",
+      "Devlet adamı, heyecanla değil akıl, hesap ve soğukkanlılıkla karar verir."
+    ],
+    kaynakca: [
+      "İsmet İnönü, Hatıralar I-II (Haz. Sabahattin Selek), Bilgi Yayınevi, Ankara.",
+      "Şerafettin Turan, İsmet İnönü: Yaşamı, Dönemi ve Kişiliği, Bilgi Yayınevi, Ankara.",
+      "Metin Heper, İsmet İnönü: Yeni Bir Yorum Denemesi, Tarih Vakfı Yurt Yayınları, İstanbul.",
+      "Cemil Koçak, Türkiye'de Millî Şef Dönemi (1938–1945), İletişim Yayınları, İstanbul."
+    ]
+  },
+
+  {
+    ad: "Fevzi Çakmak",
+    donem: "MİLLÎ MÜCADELE & CUMHURİYET",
+    unvan: "MAREŞAL & GENELKURMAY BAŞKANI",
+    kategoriler: ["Komutanlar", "Devlet Adamları"],
+    altBaslik: "Millî Mücadele'nin lojistik ve harekât mimarı, Türkiye Cumhuriyeti'nin iki mareşalinden biri",
+    gorsel: "fevzi-cakmak.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%234A5836' d='M245 68 C295 68 325 110 315 165 L340 390 L190 390 L215 165 C205 112 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "fevzi-cakmak-sahne.jpg",
+    sahneAciklama: "Sakarya Meydan Muharebesi ve Büyük Taarruz harekât planlaması",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E9EDE4'/><path d='M0 190 Q240 145 480 185 T720 165 L720 260 L0 260 Z' fill='%23C6CEBC'/></svg>",
+    tema: {
+      arkaPlan: "#F5F7F2",
+      solPanel: "#E8ECE2",
+      kartRengi: "#FFFFFF",
+      vurguRengi: "#4A5836",
+      vurguAcik: "rgba(74, 88, 54, 0.11)",
+      baslikFontu: "'Cinzel', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Vatanın istiklali söz konusu olduğunda her tepe, her karış toprak son neferimize kadar savunulur.",
+    biyografi: [
+      "12 Ocak 1876 tarihinde İstanbul'da dünyaya gelen Mustafa Fevzi, Harp Akademisi'ni bitirdikten sonra Balkan Savaşları ve I. Dünya Savaşı'nda Çanakkale, Kafkas ve Filistin cephelerinde kolordu ve ordu komutanlığı yaptı; İstanbul'da Harbiye Nazırlığı görevindeyken Anadolu'ya gizlice silah ve subay sevkiyatını destekledi.",
+      "Nisan 1920'de İstanbul'dan ayrılarak Ankara'ya geçti ve TBMM'nin ilk Millî Savunma Bakanı ile İcra Vekilleri Heyeti Reisi (Başbakan) olarak sıfırdan düzenli bir ordunun kurulması, donatılması ve cepheye sevk edilmesini yönetti.",
+      "Sakarya Meydan Muharebesi ve Büyük Taarruz'un askerî harekât planlarının hazırlanmasında Başkomutan Mustafa Kemal Paşa'nın en yakın silah arkadaşı olarak görev yaptı; 30 Ağustos 1922 Başkomutanlık Meydan Muharebesi'nin hemen ardından 31 Ağustos 1922 tarihinde TBMM kararıyla 'Mareşal' rütbesine yükseltildi.",
+      "1921'den 1944 yılına kadar yirmi üç yıl boyunca Türk Silahlı Kuvvetlerinin Genelkurmay Başkanlığını yürüten Mareşal Fevzi Çakmak, 10 Nisan 1950 tarihinde İstanbul'da hayatını kaybetti."
+    ],
+    dusunceleri: [
+      "Fevzi Çakmak, modern savaşların yalnızca cephe hattındaki kahramanlıkla değil; kusursuz ikmal, cephane üretimi, demiryolu-menzil lojistiği ve güçlü kurmay planlamasıyla kazanıldığına inanmıştır.",
+      "Ordunun günlük siyasi çekişmelerin dışında kalarak yalnızca vatan savunmasına ve meslekî disipline odaklanması gerektiği ilkesini Cumhuriyet ordusunun temel geleneği haline getirmiştir.",
+      "Tevazu, görev sadakati ve sade yaşam biçimiyle askerî ahlakın örnek şahsiyeti olmuştur."
+    ],
+    eserleri: [
+      {
+        tur: "Askerî Tarih & Strateji • 1927–1936",
+        baslik: "Garbî Rumeli'nin Suret-i Ziyaı ve Büyük Harpte Şark Cephesi Hareketleri",
+        aciklama: "Balkan Savaşları ve I. Dünya Savaşı Kafkas Cephesi harekâtlarını haritalar ve kurmay analizleriyle inceleyen temel askerî tarih eserleri."
+      },
+      {
+        tur: "Ordu Teşkilatı • 1921–1944",
+        baslik: "Cumhuriyet Dönemi Türk Silahlı Kuvvetleri Savunma Doktrini",
+        aciklama: "Millî Mücadele'den II. Dünya Savaşı yıllarına kadar Türk ordusunun eğitim, seferberlik ve savunma yapılanmasını kuran kurumsal sistem."
+      }
+    ],
+    sozleri: [
+      "Vatanın istiklali söz konusu olduğunda her tepe, her karış toprak son neferimize kadar savunulur.",
+      "Ordu, milletin bağrından çıkan ve yalnızca vatanın bekasına adanmış sarsılmaz bir kaledir.",
+      "Zafer, cephe gerisindeki ikmal ve sabrın cephedeki süngüyle birleşmesinden doğar.",
+      "Disiplin ve vazife aşkı olmayan bir kıta, sayıca ne kadar kalabalık olursa olsun başarıya ulaşamaz."
+    ],
+    kaynakca: [
+      "Nilüfer Hatemi, Mareşal Fevzi Çakmak ve Günlükleri I-II, Yapı Kredi Yayınları, İstanbul.",
+      "Ali Birinci, 'Çakmak, Mustafa Fevzi', TDV İslâm Ansiklopedisi, Cilt 8.",
+      "Süleyman Külçe, Mareşal Fevzi Çakmak: Askerî, Hususî Hayatı, Cumhuriyet Matbaası, İstanbul.",
+      "Genelkurmay ATASE Başkanlığı, Türk İstiklâl Harbi Serisi, Ankara."
+    ]
+  },
+
+  {
+    ad: "Mehmet Âkif Ersoy",
+    donem: "MİLLÎ MÜCADELE & CUMHURİYET",
+    unvan: "İSTİKLÂL ŞAİRİ & MÜTEFEKKİR",
+    kategoriler: ["Bilgeler"],
+    altBaslik: "İstiklâl Marşı ve Safahat ile bir milletin bağımsızlık ruhunu ve ahlak uyanışını dile getiren büyük şair",
+    gorsel: "mehmet-akif.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%238B1E24' d='M245 70 C295 70 325 115 315 170 L335 390 L195 390 L215 170 C205 115 220 70 245 70 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "mehmet-akif-sahne.jpg",
+    sahneAciklama: "Tacettin Dergâhı'nda İstiklâl Marşı'nın yazılışı ve Anadolu vaazları",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23F0E9E8'/><rect x='250' y='60' width='220' height='140' rx='8' fill='%23FFFDFC' stroke='%238B1E24' stroke-width='2.5'/></svg>",
+    tema: {
+      arkaPlan: "#F8F6F4",
+      solPanel: "#EDEAE6",
+      kartRengi: "#FFFFFF",
+      vurguRengi: "#8B1E24",
+      vurguAcik: "rgba(139, 30, 36, 0.10)",
+      baslikFontu: "'Cinzel', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Allah bu millete bir daha İstiklâl Marşı yazdırmasın!",
+    biyografi: [
+      "20 Aralık 1873 tarihinde İstanbul Fatih'te dünyaya gelen Mehmet Âkif, Baytar Mektebi'ni birincilikle bitirerek Anadolu ve Rumeli'nin pek çok bölgesinde veteriner hekim olarak görev yaptı; bu yolculuklar sırasında halkın yoksulluğunu, çalışma azmini ve toplumsal meselelerini yakından gözlemledi.",
+      "1908'den itibaren 'Sırât-ı Müstakîm' ve 'Sebîlürreşâd' dergilerinin başyazarlığını üstlenerek cehalet, tembellik ve yeis (ümitsizlik) ile mücadele eden şiir ve makaleler yayımladı; Çanakkale Şehitlerine yazdığı destansı şiirle milletin hafızasında ölümsüzleşti.",
+      "1920 yılında oğlu Emin ile birlikte Anadolu'ya geçerek Burdur milletvekili olarak Birinci TBMM'ye katıldı; Balıkesir Zağnos Paşa Camii ve Kastamonu Nasrullah Camii'nde verdiği coşkulu vaazlarla Anadolu halkını Millî Mücadele etrafında kenetledi.",
+      "Ankara'daki Tacettin Dergâhı'nda kaleme aldığı 'İstiklâl Marşı', 12 Mart 1921 tarihinde TBMM tarafından millî marş olarak kabul edildi; ödül parasını kabul etmeyip yoksul kadın ve çocuklara meslek öğreten Dârülmesâi vakfına bağışlayan Mehmet Âkif Ersoy, 27 Aralık 1936 tarihinde İstanbul'da vefat etti."
+    ],
+    dusunceleri: [
+      "Mehmet Âkif, toplumların geri kalmasının sebebini kadere değil; tembelliğe, bilgisizliğe, tefrikaya ve ümitsizliğe bağlamıştır. 'Âsım' nesli idealiyle ahlaklı, çalışkan, bilim ve fenle donanmış bir gençlik yetiştirilmesini kurtuluşun şartı saymıştır.",
+      "Edebiyatın fildişi kulelerde süslü hayaller kurmak yerine sokağın gerçekliğini, mazlumun sesini ve milletin onurunu dile getirmesi gerektiğini savunmuştur.",
+      "Sözü ile yaşantısı arasındaki mutlak tutarlılık ve verdiği sözden asla dönmeyen karakteriyle Türk düşünce tarihinde ahlak timsali olmuştur."
+    ],
+    eserleri: [
+      {
+        tur: "Millî Marş • 12 Mart 1921",
+        baslik: "İstiklâl Marşı",
+        aciklama: "Türk milletinin bağımsızlık tutkusunu, bayrak sevgisini ve hürriyet inancını ebedîleştiren millî marşımız; Mehmet Âkif tarafından 'Kahraman Ordumuza' ithaf edilmiştir."
+      },
+      {
+        tur: "Şiir & Toplum Eleştirisi Külliyatı • 1911–1933",
+        baslik: "Safahat (7 Kitap)",
+        aciklama: "Safahat, Süleymaniye Kürsüsünde, Hakkın Sesleri, Fatih Kürsüsünde, Hatıralar, Âsım ve Gölgeler kitaplarından oluşan anıtsal şiir külliyatı."
+      }
+    ],
+    sozleri: [
+      "Allah bu millete bir daha İstiklâl Marşı yazdırmasın!",
+      "Sahipsiz olan memleketin batması haktır; sen sahip olursan bu vatan batmayacaktır.",
+      "Âtiyi karanlık görerek azmi bırakmak, alçak bir ölüm varsa eminim budur ancak.",
+      "Sözüm odun gibi olsun, hakikat olsun tek.",
+      "Girmeden tefrika bir millete düşman giremez; toplu vurdukça yürekler, onu top sindiremez."
+    ],
+    kaynakca: [
+      "Mehmet Âkif Ersoy, Safahat (Haz. M. Ertuğrul Düzdağ), Kültür ve Turizm Bakanlığı Yayınları, Ankara.",
+      "Orhan Okay - Mustafa Uzun, 'Mehmed Âkif Ersoy', TDV İslâm Ansiklopedisi, Cilt 28.",
+      "Mithat Cemal Kuntay, Mehmet Âkif: Hayatı, Seciyesi, Sanatı, Oğlak Yayıncılık, İstanbul.",
+      "Nurettin Topçu, Mehmet Âkif, Dergâh Yayınları, İstanbul."
+    ]
+  },
+
+  {
+    ad: "Halide Edib Adıvar",
+    donem: "MİLLÎ MÜCADELE & CUMHURİYET",
+    unvan: "MİLLÎ MÜCADELE HATİBİ, YAZAR & AKADEMİSYEN",
+    kategoriler: ["Bilgeler", "Komutanlar"],
+    altBaslik: "Sultanahmet Mitingi'nden cephe karargâhına uzanan bağımsızlık sesi, romancı ve edebiyat profesörü",
+    gorsel: "halide-edib.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%237D2631' d='M250 68 C295 68 322 110 312 168 L335 390 L195 390 L218 168 C208 112 222 68 250 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "halide-edib-sahne.jpg",
+    sahneAciklama: "1919 Sultanahmet Mitingi ve Batı Cephesi'nde Onbaşı rütbesiyle yürüttüğü çalışmalar",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23EFE8E9'/><path d='M0 190 Q240 150 480 185 T720 170 L720 260 L0 260 Z' fill='%23D4C0C3'/></svg>",
+    tema: {
+      arkaPlan: "#F8F5F5",
+      solPanel: "#EFE8E9",
+      kartRengi: "#FFFFFF",
+      vurguRengi: "#7D2631",
+      vurguAcik: "rgba(125, 38, 49, 0.10)",
+      baslikFontu: "'Cinzel', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Milletler dostumuz, hükûmetler düşmanımızdır; kalbimizdeki hak ve istiklal ateşini hiçbir güç söndüremez.",
+    biyografi: [
+      "1884 yılında İstanbul Beşiktaş'ta dünyaya gelen Halide Edib, Üsküdar Amerikan Kız Koleji'nden mezun olduktan sonra Rıza Tevfik ve Salih Zeki Bey'den felsefe, sosyoloji ve matematik dersleri alarak Doğu ve Batı kültürünü birleştiren güçlü bir entelektüel birikim edindi.",
+      "İzmir'in işgalinin hemen ardından 23 Mayıs 1919 tarihinde Sultanahmet Meydanı'nda yüz binlerce İstanbulluya hitaben yaptığı tarihî konuşmayla işgallere karşı millî vicdanı ayağa kaldırdı; 1920'de eşi Adnan Adıvar ile birlikte Ankara'ya geçerek Anadolu Ajansı'nın kuruluşunda ve bilgilendirme çalışmalarında görev aldı.",
+      "Sakarya Meydan Muharebesi ve Büyük Taarruz sırasında bizzat Batı Cephesi karargâhına katılarak 'Onbaşı' ve ardından 'Çavuş' rütbeleriyle savaş meydanındaki insanlık dramlarını ve kahramanlıkları kayıt altına aldı.",
+      "Cumhuriyet döneminde Hindistan, İngiltere ve ABD'deki üniversitelerde dersler veren, 1940 yılında ise İstanbul Üniversitesi İngiliz Dili ve Edebiyatı Kürsüsünü kuran Halide Edib Adıvar, 9 Ocak 1964 tarihinde İstanbul'da vefat etti."
+    ],
+    dusunceleri: [
+      "Halide Edib Adıvar, Türk kadınının yalnızca ev içinde değil; eğitimde, edebiyatta, siyasette ve vatan savunmasında erkeklerle omuz omuza sorumluluk alması gerektiğini bizzat kendi yaşamıyla ortaya koymuştur.",
+      "Romanlarında bireysel psikoloji ile toplumsal dönüşümü birleştirmiş; Millî Mücadele'nin yalnızca askerî bir çarpışma değil, aynı zamanda köylüsü, öğretmeni, askeri ve kadınıyla topyekûn bir millet uyanışı olduğunu edebiyata taşımıştır.",
+      "Kültürler arası diyalogda taklitçi hayranlığı da kapalı taassubu da reddederek kendi köklerine bağlı, dünyaya açık ve eleştirel bir aydın duruşunu savunmuştur."
+    ],
+    eserleri: [
+      {
+        tur: "Millî Mücadele Romanı • 1922",
+        baslik: "Ateşten Gömlek",
+        aciklama: "İzmir'in işgalinden Sakarya Zaferi'ne uzanan Kurtuluş Savaşı destanını cephe tanıklığıyla anlatan ilk Millî Mücadele romanı."
+      },
+      {
+        tur: "Toplum & Kültür Romanı • 1936",
+        baslik: "Sinekli Bakkal",
+        aciklama: "İstanbul'un kenar mahalle kültürünü, halk sanatını, musikiyi ve Doğu-Batı sentezini derin karakter tahlilleriyle işleyen başyapıt."
+      },
+      {
+        tur: "Tarih & Hatırat • 1926–1928",
+        baslik: "Türk'ün Ateşle İmtihanı ve Mor Salkımlı Ev",
+        aciklama: "Çocukluk yıllarından Sultanahmet Mitingi'ne ve Batı Cephesi hatıralarına uzanan birinci elden tarihî tanıklık kitapları."
+      }
+    ],
+    sozleri: [
+      "Milletler dostumuz, hükûmetler düşmanımızdır; kalbimizdeki hak ve istiklal ateşini hiçbir güç söndüremez.",
+      "Her Türk kadını, gerektiğinde vatanı için bir nefer gibi cepheye koşacak ruh asaletine sahiptir.",
+      "Bir milletin gerçek gücü, en karanlık günlerde dahi onurundan ve umudundan vazgeçmemesinde saklıdır.",
+      "Edebiyat, bir toplumun hafızasını ve vicdanını gelecek nesillere taşıyan en canlı tanığıdır."
+    ],
+    kaynakca: [
+      "İnci Enginün, Halide Edib Adıvar'ın Eserlerinde Doğu ve Batı Meselesi, Dergâh Yayınları, İstanbul.",
+      "İnci Enginün, 'Adıvar, Halide Edib', TDV İslâm Ansiklopedisi, Cilt 1.",
+      "Halide Edib Adıvar, Türk'ün Ateşle İmtihanı, Can Yayınları, İstanbul.",
+      "Ayşe Durakbaşa, Halide Edib: Türk Modernleşmesi ve Feminizm, İletişim Yayınları, İstanbul."
+    ]
+  },
+
+  {
+    ad: "Fuzûlî",
+    donem: "OSMANLI KLASİK ÇAĞ",
+    unvan: "BÜYÜK DİVAN ŞAİRİ & MÜTEFEKKİR",
+    kategoriler: ["Bilgeler"],
+    altBaslik: "Leylâ vü Mecnûn ve Su Kasidesi ile Türk şiirine derin bir felsefi ve lirik ufuk kazandıran üstat",
+    gorsel: "fuzuli.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%23255E6E' d='M245 70 C295 70 325 115 315 170 L335 390 L195 390 L215 170 C205 115 220 70 245 70 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "fuzuli-sahne.jpg",
+    sahneAciklama: "Bağdat'ta ilim ve şiir meclisleri ile Su Kasidesi'nin yazılışı",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E4ECEE'/><path d='M0 190 Q240 155 480 185 T720 170 L720 260 L0 260 Z' fill='%23B8C9CC'/></svg>",
+    tema: {
+      arkaPlan: "#F1F5F6",
+      solPanel: "#E4ECEE",
+      kartRengi: "#FFFFFF",
+      vurguRengi: "#255E6E",
+      vurguAcik: "rgba(37, 94, 110, 0.11)",
+      baslikFontu: "'EB Garamond', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "İlimsiz şiir temelsiz duvar gibidir; temelsiz duvar ise gayet itibarsız olur.",
+    biyografi: [
+      "1483 yılı civarında Irak'ın Kerbelâ veya Hille şehrinde Oğuzların Bayat boyuna mensup bir ailede dünyaya gelen ve asıl adı Mehmed bin Süleyman olan Fuzûlî, Bağdat ve çevresindeki medreselerde mantık, astronomi, tıp, felsefe ve üç dilde (Türkçe, Arapça, Farsça) edebiyat tahsili gördü.",
+      "1534 yılında Kanuni Sultan Süleyman'ın Irakeyn Seferi ile Bağdat'ı fethetmesi üzerine padişaha meşhur 'Bağdat Kasidesi'ni sundu; kendisine bağlanan vakıf maaşının bürokratik engellerle ödenmemesi üzerine kaleme aldığı 'Şikâyetnâme', Türk edebiyatının en keskin ve zarif hiciv mektubu olarak tarihe geçti.",
+      "Türkçe, Arapça ve Farsça üç ayrı divan tertip edecek kadar üç dile de hâkim olmasına rağmen ana dili Türkçeyle yazmayı bilinçli bir gönül davası saydı; 'Leylâ vü Mecnûn' mesnevisi ve 'Su Kasidesi' ile klasik Türk şiirinin zirvesine ulaştı.",
+      "1556 yılında Bağdat ve Kerbelâ'yı vuran büyük veba salgınında hayatını kaybeden Fuzûlî'nin şiirleri, Anadolu'dan Azerbaycan ve Türkistan'a kadar bütün Türk coğrafyasının ortak edebiyat dili oldu."
+    ],
+    dusunceleri: [
+      "Fuzûlî, şairliğin yalnızca yetenek veya süslü söz söylemek olmadığını; derin bir bilim, mantık ve felsefe birikimi gerektirdiğini Türkçe Divanı'nın ön sözünde açıkça ilan etmiştir.",
+      "Bürokrasideki rüşvet, kayırmacılık ve liyakatsizliği 'Selâm verdim rüşvet değildir deyü almadılar' sözüyle ölümsüzleştirerek edebiyatı toplumsal adalet eleştirisinin güçlü bir aracına dönüştürmüştür.",
+      "Aşkı beşerî tutkudan ilahi hakikate yükselen bir arınma ve kemal yolculuğu olarak yorumlamıştır."
+    ],
+    eserleri: [
+      {
+        tur: "Klasik Mesnevi • 1535",
+        baslik: "Leylâ vü Mecnûn",
+        aciklama: "Türk edebiyatında bu konuda yazılmış en yüksek sanat eseri kabul edilen, aşkı felsefi ve tasavvufi derinlikle işleyen 3096 beyitlik mesnevi."
+      },
+      {
+        tur: "Edebî Hiciv & Nesir • 1535",
+        baslik: "Şikâyetnâme",
+        aciklama: "Nişancı Celâlzâde Mustafa Çelebi'ye hitaben yazılan, bürokratik yozlaşmayı ince bir mizah ve üstün bir Türkçe nesirle eleştiren tarihî mektup."
+      },
+      {
+        tur: "Şiir Külliyatı • Türkçe, Farsça, Arapça",
+        baslik: "Türkçe Divan ve Hadîkatü's-Süedâ",
+        aciklama: "İçinde meşhur Su Kasidesi'nin de yer aldığı Türkçe Divan ile Kerbelâ olayını etkileyici bir üslupla anlatan Hadîkatü's-Süedâ."
+      }
+    ],
+    sozleri: [
+      "İlimsiz şiir temelsiz duvar gibidir; temelsiz duvar ise gayet itibarsız olur.",
+      "Selâm verdim rüşvet değildir deyü almadılar; hüküm gösterdim fâidesizdir deyü mültefit olmadılar.",
+      "Söylemekten maksat ancak bir hoş sedadır; gönül yıkmak değil, gönül yapmaktır.",
+      "Aşk imiş her ne var âlemde; ilim bir kıyl ü kâl imiş ancak."
+    ],
+    kaynakca: [
+      "Abdülkadir Karahan, Fuzûlî: Muhiti, Hayatı ve Şahsiyeti, Kültür Bakanlığı Yayınları, Ankara.",
+      "Hasibe Mazıoğlu, 'Fuzûlî', TDV İslâm Ansiklopedisi, Cilt 13.",
+      "Fuzûlî, Türkçe Divan (Haz. Kenan Akyüz - Süheyl Beken - Sedit Yüksel - Müjgân Cunbur), Akçağ Yayınları, Ankara.",
+      "Mehmed Fuad Köprülü, Türk Edebiyatı Tarihi, Ötüken Neşriyat, İstanbul."
+    ]
+  },
+
+  {
+    ad: "Bâkî",
+    donem: "OSMANLI KLASİK ÇAĞ",
+    unvan: "SULTÂNÜ'Ş-ŞUARÂ (ŞAİRLER SULTANI)",
+    kategoriler: ["Bilgeler"],
+    altBaslik: "İstanbul Türkçesini klasik şiirin ahenk zirvesine taşıyan 'Sultânü'ş-Şuarâ' unvanlı büyük şair ve kazasker",
+    gorsel: "baki.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%238B2432' d='M245 70 C295 70 325 115 315 170 L335 390 L195 390 L215 170 C205 115 220 70 245 70 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "baki-sahne.jpg",
+    sahneAciklama: "Süleymaniye Medresesi müderrisliği ve Kanuni Mersiyesi'nin yazılışı",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23F0E9E8'/><path d='M240 190 Q360 105 480 190 Z' fill='%238B2432' opacity='0.24'/></svg>",
+    tema: {
+      arkaPlan: "#FAF6F2",
+      solPanel: "#F1EAE3",
+      kartRengi: "#FFFFFF",
+      vurguRengi: "#8B2432",
+      vurguAcik: "rgba(139, 36, 50, 0.11)",
+      baslikFontu: "'EB Garamond', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Âvâzeyi bu âleme Dâvûd gibi sal / Bâkî kalan bu kubbede bir hoş sadâ imiş.",
+    biyografi: [
+      "1526 yılında İstanbul'da Fatih Camii müezzinlerinden Mehmed Efendi'nin oğlu olarak dünyaya gelen Mahmud Abdülbâkî, gençliğinde saraç çıraklığı yaparken şiire ve ilme olan olağanüstü tutkusuyla medrese eğitimine yöneldi; devrin en büyük âlimlerinden Karamanlı Mehmed ve Kadızâde Şemseddin Ahmed Efendi'nin öğrencisi oldu.",
+      "Kanuni Sultan Süleyman'ın Nahçıvan Seferi dönüşünde sunduğu kasideyle padişahın büyük takdirini kazandı ve saraydaki sanat meclislerinin başköşesine oturdu; şiirdeki üstün ustalığı sebebiyle devrin edebiyat çevrelerince 'Sultânü'ş-Şuarâ' (Şairler Sultanı) unvanıyla taçlandırıldı.",
+      "1566 yılında Kanuni Sultan Süleyman'ın Zigetvar kuşatmasında vefatı üzerine kaleme aldığı 'Kanuni Mersiyesi', Türk edebiyatının en görkemli ağıt şiiri kabul edildi.",
+      "Süleymaniye medreselerinde müderrislik, Mekke, Medine ve İstanbul kadılıkları ile Anadolu ve Rumeli Kazaskerliği makamlarında bulunan Bâkî, 7 Nisan 1600 tarihinde İstanbul'da hayatını kaybetti."
+    ],
+    dusunceleri: [
+      "Bâkî, Osmanlı klasik çağının ihtişamını, yaşama sevincini ve şehir kültürünü İstanbul Türkçesinin en duru ve ahenkli söyleyişiyle şiire aktarmıştır.",
+      "Kelime seçimindeki titizlik, ses uyumu ve anlam katmanlarıyla Türkçenin aruz vezniyle kusursuz bir musikiye dönüşebileceğini kanıtlamıştır.",
+      "Dünya makamlarının ve saltanatların geçiciliğine karşılık, insanlık hafızasında kalıcı olan tek şeyin güzel eser ve 'hoş bir sadâ' olduğunu vurgulamıştır."
+    ],
+    eserleri: [
+      {
+        tur: "Klasik Türk Şiiri • 16. Yüzyıl",
+        baslik: "Bâkî Divanı",
+        aciklama: "Gazelleri, kasideleri ve Kanuni Sultan Süleyman için yazdığı ölümsüz mersiyesiyle Divan edebiyatının estetik zirvesini temsil eden külliyat."
+      },
+      {
+        tur: "Tarih & Tercüme • 16. Yüzyıl",
+        baslik: "Fezâilü'l-Cihâd ve Fezâil-i Mekke Tercümeleri",
+        aciklama: "Sokullu Mehmed Paşa'nın isteğiyle Türkçeye kazandırdığı, sade ve akıcı Osmanlı nesrinin seçkin örnekleri."
+      }
+    ],
+    sozleri: [
+      "Âvâzeyi bu âleme Dâvûd gibi sal / Bâkî kalan bu kubbede bir hoş sadâ imiş.",
+      "Kadrini seng-i musallâda bilip ey Bâkî / Durup el bağlayalar karşına yârân saf saf.",
+      "Fermân-ı aşka cân iledir inkıyâdımız / Hükm-i kazâya zerre kadar yok inâdımız.",
+      "Baş eğmeziz edâniye dünyâ-yı dûn içün / Allâh'adır tevekkülümüz i'timâdımız."
+    ],
+    kaynakca: [
+      "Sabahattin Küçük, Bâkî Dîvânı: Tenkitli Basım, Türk Dil Kurumu Yayınları, Ankara.",
+      "Haluk İpekten, Bâkî: Hayatı, Edebî Kişiliği ve Bazı Şiirlerinin Açıklamaları, Akçağ Yayınları, Ankara.",
+      "Mehmed Çavuşoğlu, 'Bâkî', TDV İslâm Ansiklopedisi, Cilt 4.",
+      "Ahmet Hamdi Tanpınar, XIX. Asır Türk Edebiyatı Tarihi (Klasik Şiir Değerlendirmesi), Dergâh Yayınları."
+    ]
+  },
+
+  {
+    ad: "Takiyüddin er-Râsıd",
+    donem: "OSMANLI KLASİK ÇAĞ",
+    unvan: "ASTRONOM, MATEMATİKÇİ & MÜHENDİS",
+    kategoriler: ["Bilgeler"],
+    altBaslik: "İstanbul Rasathanesi'ni kuran ve mekanik saatler ile trigonometride çığır açan Osmanlı bilim insanı",
+    gorsel: "takiyuddin.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%231E5478' d='M245 70 C295 70 325 115 315 170 L335 390 L195 390 L215 170 C205 115 220 70 245 70 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "takiyuddin-sahne.jpg",
+    sahneAciklama: "Tophane sırtlarında kurulan İstanbul Rasathanesi ve mekanik astronomi saatleri",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E3EBF0'/><circle cx='360' cy='125' r='64' fill='none' stroke='%231E5478' stroke-width='2.5'/></svg>",
+    tema: {
+      arkaPlan: "#EFF3F6",
+      solPanel: "#E2E9EF",
+      kartRengi: "#FFFFFF",
+      vurguRengi: "#1E5478",
+      vurguAcik: "rgba(30, 84, 120, 0.11)",
+      baslikFontu: "'EB Garamond', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Gözlem aletlerinin hassasiyeti ne kadar artarsa, gökyüzünün sırları da o denli kesinlikle çözülür.",
+    biyografi: [
+      "1526 yılında Şam'da dünyaya gelen Takiyüddin Muhammed bin Ma'rûf, Mısır ve İstanbul medreselerinde matematik, astronomi, optik ve mekanik tahsilini tamamladıktan sonra müderrislik ve kadılık görevlerinde bulundu; 1571 yılında Sultan II. Selim tarafından Osmanlı Devleti'nin Müneccimbaşılığına tayin edildi.",
+      "Uluğ Bey'in Semerkant'ta hazırladığı yıldız cetvellerinin aradan geçen zamanla güncellenmesi gerektiğini savunarak Sokullu Mehmed Paşa ve Hoca Sâdeddin Efendi'nin desteğiyle Sultan III. Murad'ın fermanıyla 1575–1577 yıllarında İstanbul Tophane sırtlarında devrin en modern gözlemevi olan İstanbul Rasathanesi'ni kurdu.",
+      "Danimarkalı astronom Tycho Brahe'nin gözlemeviyle aynı yıllarda çalışan İstanbul Rasathanesi'nde kendi tasarladığı dokuz hassas astronomi aleti ve saniyeyi ölçebilen mekanik gözlem saatleriyle güneş ve yıldız gözlemleri yürüttü.",
+      "Optik, ondalık kesirler, trigonometri ve mekanik saat mühendisliği alanlarında yazdığı çığır açıcı eserlerle bilim tarihine geçen Takiyüddin er-Râsıd, 1585 yılında İstanbul'da vefat etti."
+    ],
+    dusunceleri: [
+      "Takiyüddin, astronomi gözlemlerinde zaman ölçümünün hayati önemini fark ederek su ve kum saatleri yerine dişli çarklara ve pandül-denge düzenine dayalı hassas mekanik saatler geliştirmiştir.",
+      "Ondalık kesirleri Avrupa'da Simon Stevin'den önce trigonometri ve astronomi hesaplamalarında sistemli biçimde kullanarak sinüs-kosinüs cetvellerinin hassasiyetini artırmıştır.",
+      "Işığın yayılması, yansıması ve kırılması üzerine yaptığı deneylerle optik bilimini geometrik ve deneysel temeller üzerinde geliştirmiştir."
+    ],
+    eserleri: [
+      {
+        tur: "Astronomi & Trigonometri • 1577–1580",
+        baslik: "Sidretü Müntehe'l-Efkâr fî Melekûti'l-Feleki'd-Devvâr",
+        aciklama: "İstanbul Rasathanesi'nde yapılan gözlemleri, ondalık kesir yöntemlerini ve yeni yıldız hesaplamalarını içeren başyapıt."
+      },
+      {
+        tur: "Mekanik Mühendisliği & Saatçilik • 1559",
+        baslik: "El-Kevâkibü'd-Dürriyye fî Vaz'i'l-Benkâmâti'd-Devriyye",
+        aciklama: "Ağırlıklı, yaylı ve astronomik mekanik saatlerin yapım tekniğini anlatan, Osmanlı ve İslam dünyasında mekanik saatçilik üzerine yazılmış ilk kapsamlı eser."
+      },
+      {
+        tur: "Optik Bilimi • 1574",
+        baslik: "Kitâbü Nûri Hadakati'l-Ebsâr ve Nûri Hadîkati'l-Enzâr",
+        aciklama: "Görmenin oluşumu, ışığın kırılması, mercekler ve renk teorisini deneysel yöntemlerle inceleyen optik kitabı."
+      }
+    ],
+    sozleri: [
+      "Gözlem aletlerinin hassasiyeti ne kadar artarsa, gökyüzünün sırları da o denli kesinlikle çözülür.",
+      "Hesap ve ölçümde küçük bir ihmal, gök cisimlerinin yörüngesinde büyük sapmalara yol açar.",
+      "Yeni gözlemler yapmadan yalnızca eski cetvellerle yetinmek, bilimi yerinde saydırır.",
+      "Mekanik sanatlar, aklın tabiat kanunlarını insan hizmetine sunmasıdır."
+    ],
+    kaynakca: [
+      "Sevim Tekeli, 16'ncı Asırda Osmanlılarda Saat ve Takiyüddin'in 'Mekanik Saat Konstrüksüyonuna Dair En Parlak Yıldızlar' Adlı Eseri, TTK Yayınları, Ankara.",
+      "Aydın Sayılı, The Observatory in Islam, Türk Tarih Kurumu Yayınları, Ankara.",
+      "İhsan Fazlıoğlu, 'Takiyüddin er-Râsıd', TDV İslâm Ansiklopedisi, Cilt 39.",
+      "Remzi Demir, Takiyüddin'de Matematik ve Astronomi, Atatürk Kültür Merkezi Yayınları, Ankara."
+    ]
+  },
+
+  {
+    ad: "Sabiha Gökçen",
+    donem: "MİLLÎ MÜCADELE & CUMHURİYET",
+    unvan: "DÜNYANIN İLK KADIN SAVAŞ PİLOTU",
+    kategoriler: ["Komutanlar"],
+    altBaslik: "'İstikbal göklerdedir' ülküsünü gökyüzüne taşıyan dünyanın ilk kadın savaş pilotu ve uçuş öğretmeni",
+    gorsel: "sabiha-gokcen.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%231E4F7A' d='M250 68 C295 68 322 110 312 168 L335 390 L195 390 L218 168 C208 112 222 68 250 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "sabiha-gokcen-sahne.jpg",
+    sahneAciklama: "Türkkuşu uçuş okulu, Eskişehir Tayyare Mektebi ve 1938 Balkan Turu",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E3EAF2'/><path d='M160 150 L360 115 L560 150' fill='none' stroke='%231E4F7A' stroke-width='3'/></svg>",
+    tema: {
+      arkaPlan: "#F0F4F8",
+      solPanel: "#E3EAF2",
+      kartRengi: "#FFFFFF",
+      vurguRengi: "#1E4F7A",
+      vurguAcik: "rgba(30, 79, 122, 0.11)",
+      baslikFontu: "'Cinzel', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "İstikbal göklerdedir; Türk kadını gökyüzünde de vatan savunmasının en ön safında yerini almıştır.",
+    biyografi: [
+      "22 Mart 1913 tarihinde Bursa'da dünyaya gelen Sabiha Gökçen, küçük yaşta anne ve babasını kaybettikten sonra 1925 yılında Bursa'yı ziyaret eden Cumhurbaşkanı Mustafa Kemal Atatürk tarafından evlat edinilerek Ankara'da Çankaya Köşkü'nde eğitim gördü ve 1934 Soyadı Kanunu ile bizzat Atatürk tarafından kendisine 'Gökçen' soyadı verildi.",
+      "1935 yılında Türk Hava Kurumu'nun Türkkuşu Sivil Havacılık Okulu'nun açılış töreninde paraşüt ve planör gösterilerinden büyük heyecan duyarak havacılığa yöneldi; yüksek planörcülük brövesini aldıktan sonra Kırım'daki Koktebel Yüksek Planör Okulu'nda ileri eğitim tamamladı.",
+      "1936 yılında Eskişehir Askerî Hava Okulu'na girerek av ve bombardıman uçaklarıyla tek başına uçuş gerçekleştirdi; 1937'de askerî harekâtlara katılarak Türk Hava Kurumu Murassa (İftihar) Madalyası ile ödüllendirildi ve dünyanın ilk kadın savaş pilotu unvanını aldı.",
+      "1938 yılında tek başına gerçekleştirdiği beş günlük Balkan Turu ile uluslararası havacılık tarihinde büyük yankı uyandıran, Türkkuşu Başöğretmenliği görevinde yüzlerce genç pilot yetiştiren ve 1996 yılında ABD Hava Kuvvetleri tarafından 'Dünya Havacılık Tarihine Adını Yazdıran 20 Havacıdan Biri' seçilen Sabiha Gökçen, 22 Mart 2001 tarihinde Ankara'da vefat etti."
+    ],
+    dusunceleri: [
+      "Sabiha Gökçen, havacılığı yalnızca teknik bir meslek değil, genç Cumhuriyet'in çağdaşlaşma cesaretinin ve bağımsız hava savunma gücünün sembolü olarak görmüştür.",
+      "Kadınların en zorlu bilim, mühendislik ve savunma alanlarında erkeklerle eşit başarı gösterebileceğini bizzat kokpitteki disiplini ve cesaretiyle dünyaya kanıtlamıştır.",
+      "Türkkuşu'nda başöğretmen olarak görev yaptığı yıllarda yeni nesillere gökyüzü sevgisi ve havacılık bilinci aşılamayı hayatının en büyük görevi saymıştır."
+    ],
+    eserleri: [
+      {
+        tur: "Havacılık Tarihi • 1936–1964",
+        baslik: "22 Farklı Uçak Tipiyle 8.000 Saatlik Uçuş Kariyeri",
+        aciklama: "Planörlerden av ve bombardıman uçaklarına kadar uzanan, dünya havacılık tarihinde kadın pilotların önünü açan öncü uçuş ve eğitmenlik mirası."
+      },
+      {
+        tur: "Hatırat & Tarih • 1982",
+        baslik: "Atatürk'le Bir Ömür",
+        aciklama: "Çankaya Köşkü yıllarını, Atatürk'ün havacılık vizyonunu ve Türk havacılığının kuruluş sürecini anlatan tarihî anı kitabı."
+      }
+    ],
+    sozleri: [
+      "İstikbal göklerdedir; Türk kadını gökyüzünde de vatan savunmasının en ön safında yerini almıştır.",
+      "Gökyüzüne yükseldiğim her an, Atatürk'ün Türk gençliğine duyduğu sonsuz güveni omuzlarımda hissettim.",
+      "Cesaret, korkmamak değil; vatan ve vazife uğruna korkunun üzerine uçabilmektir.",
+      "Kanatlarımızı güçlendirdikçe vatanımızın semaları ebediyen hür kalacaktır."
+    ],
+    kaynakca: [
+      "Sabiha Gökçen, Atatürk'le Bir Ömür (Haz. Oktay Verel), Altın Kitaplar, İstanbul.",
+      "İsmet Görgülü, On Yıllık Harbin Kadrosu ve Cumhuriyet Havacılığı, Türk Tarih Kurumu Yayınları, Ankara.",
+      "Türk Hava Kurumu Arşivi, Türkkuşu ve Sabiha Gökçen Belgeleri, Ankara.",
+      "Utkan Kocatürk, Kaynakçalı Atatürk Günlüğü, Atatürk Araştırma Merkezi Yayınları, Ankara."
+    ]
+  },
+
+  {
+    ad: "Cahit Arf",
+    donem: "MİLLÎ MÜCADELE & CUMHURİYET",
+    unvan: "ORDİNARYÜS PROFESÖR & MATEMATİKÇİ",
+    kategoriler: ["Bilgeler"],
+    altBaslik: "Arf Değişmezi, Arf Halkaları ve Hasse-Arf Teoremi ile dünya matematiğine adını yazdıran büyük bilim insanı",
+    gorsel: "cahit-arf.png",
+    varsayilanSiluet: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%231F4E78' d='M245 70 C295 70 325 115 315 170 L335 390 L195 390 L215 170 C205 115 220 70 245 70 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    sahneGorsel: "cahit-arf-sahne.jpg",
+    sahneAciklama: "Matematiksel soyutlama, TÜBİTAK'ın kuruluşu ve 'Makine Düşünebilir mi?' konferansı",
+    varsayilanSahne: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E4ECF2'/><circle cx='360' cy='125' r='62' fill='none' stroke='%231F4E78' stroke-width='2.5'/></svg>",
+    tema: {
+      arkaPlan: "#F2F5F8",
+      solPanel: "#E5ECF2",
+      kartRengi: "#FFFFFF",
+      vurguRengi: "#1F4E78",
+      vurguAcik: "rgba(31, 78, 120, 0.10)",
+      baslikFontu: "'Cinzel', serif",
+      govdeFontu: "'Lora', serif"
+    },
+    anaSoz: "Matematik esas olarak sabır olayıdır; belleyerek değil, keşfederek anlamak gerekir.",
+    biyografi: [
+      "11 Ekim 1910 tarihinde Selânik'te dünyaya gelen Cahit Arf, Balkan Savaşları sırasında ailesiyle İstanbul'a ve ardından İzmir'e göç etti; matematiğe olan olağanüstü yeteneği ortaokul yıllarında fark edilerek devlet bursuyla Fransa'ya gönderildi ve Paris'teki ünlü École Normale Supérieure'ü bitirdi.",
+      "Almanya'da Göttingen Üniversitesi'nde ünlü matematikçi Helmut Hasse'nin danışmanlığında doktorasını tamamlarken cebirsel sayılar kuramında 'Hasse-Arf Teoremi' olarak literatüre geçen buluşunu gerçekleştirdi; ardından kuadratik formların sınıflandırılmasında 'Arf Değişmezi' ve 'Arf Halkaları' kavramlarını dünya matematiğine kazandırdı.",
+      "İstanbul Üniversitesi, Robert Kolej, Princeton İleri Araştırmalar Enstitüsü ve Orta Doğu Teknik Üniversitesi'nde (ODTÜ) öğretim üyeliği yaptı; 1963 yılında Türkiye Bilimsel ve Teknolojik Araştırma Kurumu'nun (TÜBİTAK) kuruluşuna öncülük ederek ilk Bilim Kurulu Başkanlığını üstlendi.",
+      "1959 yılında Erzurum'da verdiği 'Makine Düşünebilir mi ve Nasıl Düşünebilir?' konferansıyla yapay zekâ ve bilişim felsefesi tartışmalarını Türkiye'de ilk kez gündeme getiren Cahit Arf, 26 Aralık 1997 tarihinde İstanbul'da hayatını kaybetti."
+    ],
+    dusunceleri: [
+      "Cahit Arf, bilimsel araştırmanın ezbercilikle değil; merak, özgür düşünce ve problemin özünü bizzat keşfetme sabrıyla yapılabileceğini savunmuştur. Öğrencilerine formülleri hazır vermek yerine onları düşünmeye ve kendi ispatlarını kurmaya teşvik etmiştir.",
+      "Bir ülkenin bilim üretebilmesi için araştırmacıların bürokratik baskılardan uzak, merak odaklı temel bilim çalışabilecekleri özgür akademik kurumların (TÜBİTAK gibi) şart olduğuna inanmıştır.",
+      "İnsan aklı ile makineler arasındaki farkı irdelerken, makinelerin kural tabanlı işlemleri hızla yapabileceğini, ancak estetik sezgi ve yaratıcı özgürlüğün insana özgü kaldığını vurgulamıştır."
+    ],
+    eserleri: [
+      {
+        tur: "Cebir & Sayılar Teorisi • 1939–1941",
+        baslik: "Hasse-Arf Teoremi, Arf Değişmezi ve Arf Halkaları",
+        aciklama: "Cebirsel geometri, kuadratik formlar ve topolojide günümüzde de dünya çapında araştırmalara temel oluşturan özgün matematiksel teoremler."
+      },
+      {
+        tur: "Bilim Felsefesi & Yapay Zekâ • 1959",
+        baslik: "Makine Düşünebilir mi ve Nasıl Düşünebilir?",
+        aciklama: "Alan Turing'in sorusunu kendi özgün bakış açısıyla ele alan, hesaplama teorisi ve insan zihni üzerine çığır açıcı konferans metni."
+      },
+      {
+        tur: "Bilim Politikası & Kurumsallaşma • 1963",
+        baslik: "TÜBİTAK Kuruluş Çalışmaları ve Bilim Kurulu Başkanlığı",
+        aciklama: "Türkiye'de temel ve uygulamalı bilimsel araştırmaları destekleyen kurumsal altyapının oluşturulması."
+      }
+    ],
+    sozleri: [
+      "Matematik esas olarak sabır olayıdır; belleyerek değil, keşfederek anlamak gerekir.",
+      "Ben matematiğe hayatımı adadım, karşılığında bana hayatımı geri verdi.",
+      "Bilim insanı, herkesin baktığı şeye bakıp kimsenin görmediğini görmeye çalışan kişidir.",
+      "Çocuklarımıza ezberlemeyi değil, soru sormayı ve kendi başına düşünmeyi öğretmeliyiz."
+    ],
+    kaynakca: [
+      "Tosun Terzioğlu - Akın Yılmaz, Anlamak Tutkunu Bir Matematikçi: Cahit Arf, Türkiye Bilimler Akademisi (TÜBA) Yayınları, Ankara.",
+      "Cahit Arf, Collected Papers of Cahit Arf, Türk Matematik Derneği Yayınları, İstanbul.",
+      "Ali Nesin, Cahit Arf ve Matematik Üzerine Yazılar, Nesin Yayınevi, İstanbul.",
+      "TÜBİTAK Bilim ve Teknik Arşivi, Cahit Arf Özel Sayısı, Ankara."
+    ]
   }
 ];
