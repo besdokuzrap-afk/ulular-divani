@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta name="google-site-verification" content="JksUByCkvjJ1Q88CkRnRQvl9-bMHi3g3kl-KBTMN58w" />
+  <meta name="google-site-verification" content="q_bT5p3wPx4Tcg7tDfTTKbFmG1MiK5h0J7cXYHcAjXQ" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ulular Divanı | Türk Tarihinin İz Bırakan Şahsiyetleri</title>
@@ -960,6 +960,28 @@
     const okumaCubuguEl = document.getElementById("okumaCubugu");
     const bildirimEl = document.getElementById("bildirimKutusu");
 
+    function slugOlustur(metin) {
+      if (!metin) return "";
+      const harita = {
+        "ç": "c", "Ç": "c",
+        "ğ": "g", "Ğ": "g",
+        "ı": "i", "I": "i", "İ": "i",
+        "ö": "o", "Ö": "o",
+        "ş": "s", "Ş": "s",
+        "ü": "u", "Ü": "u",
+        "â": "a", "Â": "a",
+        "î": "i", "Î": "i",
+        "û": "u", "Û": "u"
+      };
+      return metin
+        .split("")
+        .map(h => harita[h] || h)
+        .join("")
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "");
+    }
+
     function animasyonuTetikle(el) {
       if (!el) return;
       el.classList.remove("animasyon-giris");
@@ -1158,10 +1180,16 @@
       document.getElementById("sonrakiKisiBtn").onclick = () => kisiyiSec(sonraki);
     }
 
-    function kisiyiSec(kisi, kaydir = true) {
+    function kisiyiSec(kisi, kaydir = true, urlGuncelle = true) {
       if (!kisi) return;
       seciliKisi = kisi;
       temayiUygula(kisi.tema);
+
+      const slug = slugOlustur(kisi.ad);
+      if (urlGuncelle && slug) {
+        history.replaceState(null, "", "#" + slug);
+      }
+      document.title = `${kisi.ad} | Ulular Divanı`;
 
       document.getElementById("donemFiligrani").innerHTML = donemFiligraniUret(kisi.donem);
       document.getElementById("kisiDonem").textContent = kisi.donem || "";
@@ -1285,6 +1313,12 @@
       setTimeout(okumaCubugunuGuncelle, 60);
     }
 
+    function hashIleKisiBul() {
+      const hash = window.location.hash.replace(/^#/, "").trim().toLowerCase();
+      if (!hash || !Array.isArray(SAHSIYETLER)) return null;
+      return SAHSIYETLER.find(k => slugOlustur(k.ad) === hash) || null;
+    }
+
     document.querySelectorAll(".filtre-btn").forEach(pill => {
       pill.onclick = () => {
         document.querySelectorAll(".filtre-btn").forEach(b => b.classList.remove("aktif"));
@@ -1345,10 +1379,17 @@
 
     window.addEventListener("scroll", okumaCubugunuGuncelle, { passive: true });
     window.addEventListener("resize", okumaCubugunuGuncelle);
+    window.addEventListener("hashchange", () => {
+      const hedeftekiKisi = hashIleKisiBul();
+      if (hedeftekiKisi && (!seciliKisi || hedeftekiKisi.ad !== seciliKisi.ad)) {
+        kisiyiSec(hedeftekiKisi, true, false);
+      }
+    });
 
     if (Array.isArray(SAHSIYETLER) && SAHSIYETLER.length > 0) {
       listeyiCiz();
-      kisiyiSec(SAHSIYETLER[0], false);
+      const baslangicKisi = hashIleKisiBul() || SAHSIYETLER[0];
+      kisiyiSec(baslangicKisi, false, Boolean(hashIleKisiBul()));
     }
   </script>
 </body>
