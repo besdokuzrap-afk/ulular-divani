@@ -710,6 +710,13 @@
       flex: 1;
     }
 
+    .soz-butonlar {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
     .kopyala-btn {
       font-style: normal;
       padding: 5px 11px;
@@ -729,13 +736,6 @@
       border-color: var(--vurgu-rengi);
       color: var(--vurgu-rengi);
       background-color: var(--vurgu-acik);
-    }
-
-    .soz-butonlar {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      flex-shrink: 0;
     }
 
     .kopyala-btn.png-btn {
@@ -1161,7 +1161,6 @@
     function kronolojiBilgisiCikar(kisi) {
       const metin = Array.isArray(kisi.biyografi) ? kisi.biyografi.join(" ") : "";
 
-      // 1. MÖ tarihleri (ör. MÖ 530, MÖ 234, MÖ 6. yüzyıl)
       const moEslesme = metin.match(/MÖ\s*(\d+)(?:\.\s*yüzyıl)?/i);
       if (moEslesme) {
         const sayi = parseInt(moEslesme[1], 10);
@@ -1172,7 +1171,6 @@
         };
       }
 
-      // 2. İlk cümledeki 3 veya 4 basamaklı MS yılı (1612 tarihinde, 1432 yılında, 1881'de vb.)
       const ilkCumle = (kisi.biyografi && kisi.biyografi[0]) || "";
       const ilkYilEslesme = ilkCumle.match(/\b(\d{3,4})(?:\s*(?:yılı|tarihinde|civarı)|['’](?:da|de|ta|te|dan|den))?/i);
       if (ilkYilEslesme) {
@@ -1182,7 +1180,6 @@
         }
       }
 
-      // 3. Yüzyıl ifadeleri (ör. 11. yüzyıl, 15. yüzyıl)
       const msYuzyilEslesme = ilkCumle.match(/\b(\d{1,2})\.\s*yüzyıl/i);
       if (msYuzyilEslesme) {
         const yy = parseInt(msYuzyilEslesme[1], 10);
@@ -1545,7 +1542,6 @@
       const anaMetin = "#22201E";
       const ikincilMetin = "#5C564F";
 
-      // 1. Zemin ve Hafif Radyal Işık
       ctx.fillStyle = arkaPlan;
       ctx.fillRect(0, 0, boyut, boyut);
 
@@ -1555,7 +1551,6 @@
       ctx.fillStyle = grad;
       ctx.fillRect(0, 0, boyut, boyut);
 
-      // 2. Arka Plan Geometrik Filigran (Sekiz Köşeli Yıldız)
       ctx.save();
       ctx.translate(540, 540);
       ctx.strokeStyle = vurgu;
@@ -1569,7 +1564,6 @@
       ctx.stroke();
       ctx.restore();
 
-      // 3. Çift Arşiv Çerçevesi ve Köşe Süsleri
       ctx.strokeStyle = vurgu;
       ctx.lineWidth = 5;
       ctx.strokeRect(48, 48, boyut - 96, boyut - 96);
@@ -1592,14 +1586,12 @@
         ctx.restore();
       });
 
-      // 4. Üst Dönem Rozeti
       ctx.textAlign = "center";
       ctx.fillStyle = vurgu;
       ctx.font = "700 22px Georgia, serif";
       const donemYazisi = (kisi.donem || "ULULAR DİVANI").toLocaleUpperCase("tr-TR");
       ctx.fillText(donemYazisi, 540, 145);
 
-      // Üst Dekoratif Çizgi
       ctx.beginPath();
       ctx.moveTo(430, 172);
       ctx.lineTo(650, 172);
@@ -1609,14 +1601,12 @@
       ctx.stroke();
       ctx.globalAlpha = 1;
 
-      // 5. Büyük Tırnak İşareti
       ctx.fillStyle = vurgu;
       ctx.globalAlpha = 0.22;
       ctx.font = "bold 150px Georgia, serif";
       ctx.fillText("“", 540, 295);
       ctx.globalAlpha = 1;
 
-      // 6. Söz Metni (Dinamik Punto Ayarlı)
       const tamSoz = `“${soz}”`;
       let punto = tamSoz.length > 170 ? 34 : tamSoz.length > 110 ? 40 : 46;
       ctx.font = `italic ${punto}px Georgia, serif`;
@@ -1637,7 +1627,6 @@
         ctx.fillText(satir, 540, baslangicY + i * satirYuksekligi);
       });
 
-      // 7. Alt Ayırıcı Çizgi, Şahsiyet Adı ve Unvan
       const altCizgiY = Math.max(740, baslangicY + toplamMetinYuksekligi + 36);
       ctx.beginPath();
       ctx.moveTo(460, altCizgiY);
@@ -1654,14 +1643,12 @@
       ctx.font = "600 20px Georgia, serif";
       ctx.fillText(kisi.unvan || "", 540, altCizgiY + 92);
 
-      // 8. En Alt Arşiv İmzası
       ctx.fillStyle = ikincilMetin;
       ctx.globalAlpha = 0.75;
       ctx.font = "bold 18px Georgia, serif";
       ctx.fillText("ULULAR DİVANI  •  TÜRK TARİHİ ARŞİVİ", 540, 992);
       ctx.globalAlpha = 1;
 
-      // 9. PNG Olarak İndir
       const link = document.createElement("a");
       const dosyaAdi = `${slugOlustur(kisi.ad)}-soz-karti.png`;
       link.download = dosyaAdi;
@@ -1726,7 +1713,7 @@
           `;
           sekmeIcerikEl.appendChild(kart);
         });
-     } else if (sekmeAdi === "sozleri") {
+      } else if (sekmeAdi === "sozleri") {
         (seciliKisi.sozleri || []).forEach(soz => {
           const kart = document.createElement("div");
           kart.className = "soz-karti";
@@ -1763,6 +1750,10 @@
         });
       }
 
+      animasyonuTetikle(sekmeIcerikEl);
+      setTimeout(okumaCubugunuGuncelle, 60);
+    }
+
     function hashIleKisiBul() {
       const hash = window.location.hash.replace(/^#/, "").trim().toLowerCase();
       if (!hash || !Array.isArray(SAHSIYETLER)) return null;
@@ -1789,7 +1780,6 @@
       if (zamanCizelgesiAcik) zamanCizelgesiniCiz();
     });
 
-    // Kronolojik Zaman Çizelgesi Aç / Kapat
     zamanBtnEl.onclick = () => {
       zamanCizelgesiDurumuAyarla(!zamanCizelgesiAcik);
     };
@@ -1798,7 +1788,6 @@
       zamanCizelgesiDurumuAyarla(false);
     };
 
-    // Rastgele Şahsiyet Butonu
     document.getElementById("rastgeleBtn").onclick = () => {
       if (!Array.isArray(SAHSIYETLER) || SAHSIYETLER.length === 0) return;
       if (zamanCizelgesiAcik) zamanCizelgesiDurumuAyarla(false);
@@ -1813,7 +1802,6 @@
       kisiyiSec(aday);
     };
 
-    // Yazı Boyutu Ayarı
     document.getElementById("yaziKucultBtn").onclick = () => {
       yaziOlcegi = Math.max(0.88, +(yaziOlcegi - 0.06).toFixed(2));
       document.documentElement.style.setProperty("--yazi-olcegi", yaziOlcegi);
@@ -1824,7 +1812,6 @@
       document.documentElement.style.setProperty("--yazi-olcegi", yaziOlcegi);
     };
 
-    // Odak Modu
     const odakModuBtn = document.getElementById("odakModuBtn");
     odakModuBtn.onclick = () => {
       const aktifMi = document.body.classList.toggle("odak-modu");
@@ -1832,7 +1819,6 @@
       setTimeout(okumaCubugunuGuncelle, 60);
     };
 
-    // Kaynakçayı Kopyala
     document.getElementById("kaynakcaKopyalaBtn").onclick = () => {
       if (!seciliKisi || !Array.isArray(seciliKisi.kaynakca)) return;
       const metin = `${seciliKisi.ad} — Kaynakça:\n` + seciliKisi.kaynakca.map(k => `- ${k}`).join("\n");
