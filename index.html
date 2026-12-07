@@ -250,7 +250,7 @@
 
     .arama-kutusu {
       position: relative;
-      width: 220px;
+      width: 215px;
     }
 
     .arama-kutusu input {
@@ -528,6 +528,151 @@
 
     .animasyon-giris {
       animation: yumusakYukselis 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    /* Eserler & Külliyat Dizini Bölümü */
+    .eserler-dizini-bolumu {
+      display: none;
+    }
+
+    .dizin-ust {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 22px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--altin-acik);
+      flex-wrap: wrap;
+    }
+
+    .dizin-baslik {
+      font-family: 'Cinzel', serif;
+      font-size: 2.05rem;
+      color: var(--metin-ana);
+      margin-bottom: 4px;
+    }
+
+    .dizin-aciklama {
+      font-size: 0.96rem;
+      color: var(--metin-ikincil);
+      font-style: italic;
+    }
+
+    .dizin-kontrol-cubugu {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .dizin-tur-filtreleri {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .dizin-arama-kutusu {
+      position: relative;
+      width: 265px;
+    }
+
+    .dizin-arama-kutusu input {
+      width: 100%;
+      padding: 8px 34px 8px 14px;
+      border: 1px solid var(--altin-acik);
+      border-radius: 999px;
+      background-color: var(--kart-rengi);
+      color: var(--metin-ana);
+      font-family: var(--govde-fontu);
+      font-size: 0.85rem;
+      outline: none;
+    }
+
+    .dizin-arama-kutusu input:focus {
+      border-color: var(--altin);
+      box-shadow: 0 0 0 3px var(--altin-acik);
+    }
+
+    .dizin-sayac-bilgi {
+      font-size: 0.82rem;
+      color: var(--metin-ikincil);
+      margin-bottom: 16px;
+      font-weight: 600;
+    }
+
+    .dizin-izgara {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 16px;
+    }
+
+    .dizin-eser-karti {
+      background-color: var(--kart-rengi);
+      border: 1px solid var(--kenarlik);
+      border-top: 3.5px solid var(--vurgu-rengi);
+      border-radius: 13px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.035);
+      transition: all 0.22s ease;
+    }
+
+    .dizin-eser-karti:hover {
+      border-color: var(--altin);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.07);
+    }
+
+    .dizin-eser-tur {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      color: var(--altin);
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+
+    .dizin-eser-ad {
+      font-family: 'Cinzel', serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--metin-ana);
+      line-height: 1.35;
+      margin-bottom: 8px;
+    }
+
+    .dizin-eser-ozet {
+      font-size: 0.9rem;
+      color: var(--metin-ikincil);
+      line-height: 1.6;
+    }
+
+    .dizin-eser-alt {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--kenarlik);
+      font-size: 0.8rem;
+    }
+
+    .dizin-muellif {
+      font-weight: 700;
+      color: var(--vurgu-rengi);
+    }
+
+    .dizin-git-ok {
+      color: var(--altin);
+      font-weight: 600;
+      white-space: nowrap;
     }
 
     /* Etkileşimli Tarih Coğrafyası Bölümü */
@@ -1346,7 +1491,7 @@
         justify-content: space-between;
       }
 
-      .arama-kutusu {
+      .arama-kutusu, .dizin-arama-kutusu {
         width: 100%;
       }
 
@@ -1456,6 +1601,8 @@
     </div>
 
     <div class="ust-araclar">
+      <button type="button" class="arac-btn" id="eserlerDiziniBtn" title="Tüm kitap, yazıt, mimari eser ve kurumları katalogda gör">&#128218; Eserler Dizini</button>
+
       <button type="button" class="arac-btn" id="cografyaBtn" title="Türk tarihinin medeniyet merkezlerini haritada keşfet">&#129517; Tarih Coğrafyası</button>
 
       <button type="button" class="arac-btn" id="zamanCizelgesiBtn" title="Tüm şahsiyetleri kronolojik tarih şeridinde gör">&#9203; Zaman Çizelgesi</button>
@@ -1494,6 +1641,35 @@
     </aside>
 
     <main class="icerik-alani" id="icerikAlani">
+      <!-- Eserler & Külliyat Dizini Görünümü -->
+      <section class="eserler-dizini-bolumu" id="eserlerDiziniBolumu">
+        <div class="dizin-ust">
+          <div>
+            <h1 class="dizin-baslik">Eserler &amp; Külliyat Dizini</h1>
+            <p class="dizin-aciklama">Yazıtlar, başyapıtlar, mimari külliyeler, kanunnameler ve tarihî kurumlar kataloğu</p>
+          </div>
+          <button type="button" class="arac-btn" id="eserlerDiziniKapatBtn">&larr; Portre Görünümüne Dön</button>
+        </div>
+
+        <div class="dizin-kontrol-cubugu">
+          <div class="dizin-tur-filtreleri" id="dizinTurFiltreleri">
+            <button type="button" class="filtre-btn aktif" data-dizin-tur="Tümü">Tümü</button>
+            <button type="button" class="filtre-btn" data-dizin-tur="Yazılı Eser & Bilim">Yazılı Eser &amp; Bilim</button>
+            <button type="button" class="filtre-btn" data-dizin-tur="Mimari & İmar">Mimari &amp; İmar</button>
+            <button type="button" class="filtre-btn" data-dizin-tur="Hukuk & Siyaset">Hukuk &amp; Siyaset</button>
+            <button type="button" class="filtre-btn" data-dizin-tur="Askerî & Denizcilik">Askerî &amp; Denizcilik</button>
+          </div>
+
+          <div class="dizin-arama-kutusu">
+            <input type="text" id="dizinAramaGirdisi" placeholder="Eser adı veya müellif ara..." autocomplete="off">
+            <span class="arama-ikon">&#128269;</span>
+          </div>
+        </div>
+
+        <div class="dizin-sayac-bilgi" id="dizinSayacBilgi"></div>
+        <div class="dizin-izgara" id="dizinIzgara"></div>
+      </section>
+
       <!-- Etkileşimli Tarih Coğrafyası Görünümü -->
       <section class="cografya-bolumu" id="cografyaBolumu">
         <div class="cografya-ust">
@@ -1545,13 +1721,12 @@
             <path d="M 810,132 Q 705,155 620,185 T 490,218 T 365,232 T 295,218 T 232,208 T 142,155"
                   fill="none" stroke="rgba(184, 139, 74, 0.52)" stroke-width="1.8" stroke-dasharray="6 5"/>
 
-            <!-- Dinamik Merkez Noktaları Buraya Eklenecek -->
+            <!-- Dinamik Merkez Noktaları -->
             <g id="haritaPinKatmani"></g>
           </svg>
         </div>
 
         <div class="sehir-rozet-listesi" id="sehirRozetListesi"></div>
-
         <div class="sehir-detay-karti" id="sehirDetayKarti"></div>
       </section>
 
@@ -1636,9 +1811,11 @@
     let aktifSekme = "biyografi";
     let yaziOlcegi = 1;
     let bildirimZamanlayici = null;
-    let aktifGorunum = "detay"; // "detay" | "zaman" | "cografya"
+    let aktifGorunum = "detay"; // "detay" | "zaman" | "cografya" | "eserler"
     let donemGruplamasiAcik = true;
     let seciliMerkezId = "istanbul";
+    let aktifDizinTuru = "Tümü";
+    let dizinAramaMetni = "";
     const kapaliGruplar = new Set();
 
     const listeEl = document.getElementById("sahsiyetListesi");
@@ -1650,9 +1827,83 @@
     const bildirimEl = document.getElementById("bildirimKutusu");
     const zamanBolumuEl = document.getElementById("zamanCizelgesiBolumu");
     const cografyaBolumuEl = document.getElementById("cografyaBolumu");
+    const eserlerDiziniBolumuEl = document.getElementById("eserlerDiziniBolumu");
     const detayKapsayiciEl = document.getElementById("sahsiyetDetayKapsayici");
     const zamanBtnEl = document.getElementById("zamanCizelgesiBtn");
     const cografyaBtnEl = document.getElementById("cografyaBtn");
+    const eserlerDiziniBtnEl = document.getElementById("eserlerDiziniBtn");
+
+    function eserKategoriSinifla(turMetni) {
+      const t = (turMetni || "").toLocaleUpperCase("tr-TR");
+      if (t.includes("MİMARİ") || t.includes("SARAY") || t.includes("ŞEHİRCİLİK") || t.includes("KÜLLİYE") || t.includes("BAYINDIRLIK") || t.includes("ÇİNİ")) {
+        return "Mimari & İmar";
+      }
+      if (t.includes("ASKERÎ") || t.includes("DENİZ") || t.includes("ZAFER") || t.includes("SAVUNMA") || t.includes("HAVACILIK") || t.includes("ORDU") || t.includes("KIYAM")) {
+        return "Askerî & Denizcilik";
+      }
+      if (t.includes("HUKUK") || t.includes("SİYASET") || t.includes("DEVLET") || t.includes("DİPLOMASİ") || t.includes("İDARE") || t.includes("ISLAHAT") || t.includes("KANUN")) {
+        return "Hukuk & Siyaset";
+      }
+      return "Yazılı Eser & Bilim";
+    }
+
+    function eserlerDizininiCiz() {
+      const izgaraEl = document.getElementById("dizinIzgara");
+      const sayacEl = document.getElementById("dizinSayacBilgi");
+      izgaraEl.innerHTML = "";
+
+      if (!Array.isArray(SAHSIYETLER)) return;
+
+      const tumEserler = [];
+      SAHSIYETLER.forEach(kisi => {
+        (kisi.eserleri || []).forEach(eser => {
+          tumEserler.push({
+            kisi,
+            eser,
+            ustKategori: eserKategoriSinifla(eser.tur)
+          });
+        });
+      });
+
+      const aranan = dizinAramaMetni.trim().toLocaleLowerCase("tr-TR");
+      const filtrelenmis = tumEserler.filter(item => {
+        const turUygun = aktifDizinTuru === "Tümü" || item.ustKategori === aktifDizinTuru;
+        if (!turUygun) return false;
+        if (!aranan) return true;
+
+        const birlesik = `${item.eser.baslik} ${item.eser.tur} ${item.eser.aciklama} ${item.kisi.ad} ${item.kisi.donem}`.toLocaleLowerCase("tr-TR");
+        return birlesik.includes(aranan);
+      });
+
+      sayacEl.textContent = `Arşivde ${filtrelenmis.length} eser ve tarihî miras kaydı listeleniyor`;
+
+      if (filtrelenmis.length === 0) {
+        izgaraEl.innerHTML = '<div class="bos-uyari">Seçili kategori veya aramaya uygun eser bulunamadı.</div>';
+        return;
+      }
+
+      filtrelenmis.forEach(({ kisi, eser }) => {
+        const kart = document.createElement("article");
+        kart.className = "dizin-eser-karti";
+        kart.innerHTML = `
+          <div>
+            <div class="dizin-eser-tur">${eser.tur || ""}</div>
+            <h3 class="dizin-eser-ad">${eser.baslik || ""}</h3>
+            <p class="dizin-eser-ozet">${eser.aciklama || ""}</p>
+          </div>
+          <div class="dizin-eser-alt">
+            <span class="dizin-muellif">${kisi.ad}</span>
+            <span class="dizin-git-ok">Eserleri İncele &rarr;</span>
+          </div>
+        `;
+        kart.onclick = () => {
+          aktifSekme = "eserleri";
+          gorunumDegistir("detay");
+          kisiyiSec(kisi, true, true);
+        };
+        izgaraEl.appendChild(kart);
+      });
+    }
 
     const MEDENIYET_MERKEZLERI = [
       {
@@ -1812,7 +2063,6 @@
         const kisiler = merkezKisileriniBul(merkez);
         const seciliMi = merkez.id === seciliMerkezId;
 
-        // SVG Pin
         const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
         g.setAttribute("class", "harita-pin" + (seciliMi ? " secili" : ""));
         g.setAttribute("transform", `translate(${merkez.x}, ${merkez.y})`);
@@ -1847,7 +2097,6 @@
         g.onclick = () => merkezSec(merkez.id);
         pinKatmani.appendChild(g);
 
-        // Alt Şehir Rozeti
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "sehir-rozet-btn" + (seciliMi ? " aktif" : "");
@@ -1899,10 +2148,12 @@
       aktifGorunum = hedef;
       zamanBtnEl.classList.toggle("aktif", hedef === "zaman");
       cografyaBtnEl.classList.toggle("aktif", hedef === "cografya");
+      eserlerDiziniBtnEl.classList.toggle("aktif", hedef === "eserler");
 
       detayKapsayiciEl.style.display = hedef === "detay" ? "block" : "none";
       zamanBolumuEl.style.display = hedef === "zaman" ? "block" : "none";
       cografyaBolumuEl.style.display = hedef === "cografya" ? "block" : "none";
+      eserlerDiziniBolumuEl.style.display = hedef === "eserler" ? "block" : "none";
 
       if (hedef === "zaman") {
         zamanCizelgesiniCiz();
@@ -1911,6 +2162,10 @@
       } else if (hedef === "cografya") {
         cografyaHaritasiniCiz();
         animasyonuTetikle(cografyaBolumuEl);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } else if (hedef === "eserler") {
+        eserlerDizininiCiz();
+        animasyonuTetikle(eserlerDiziniBolumuEl);
         window.scrollTo({ top: 0, behavior: "smooth" });
       }
       setTimeout(okumaCubugunuGuncelle, 60);
@@ -2632,14 +2887,28 @@
       return SAHSIYETLER.find(k => slugOlustur(k.ad) === hash) || null;
     }
 
-    document.querySelectorAll(".filtre-btn").forEach(pill => {
+    document.querySelectorAll(".filtre-btn[data-kategori]").forEach(pill => {
       pill.onclick = () => {
-        document.querySelectorAll(".filtre-btn").forEach(b => b.classList.remove("aktif"));
+        document.querySelectorAll(".filtre-btn[data-kategori]").forEach(b => b.classList.remove("aktif"));
         pill.classList.add("aktif");
         aktifKategori = pill.dataset.kategori;
         listeyiCiz();
         if (aktifGorunum === "zaman") zamanCizelgesiniCiz();
       };
+    });
+
+    document.querySelectorAll(".filtre-btn[data-dizin-tur]").forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll(".filtre-btn[data-dizin-tur]").forEach(b => b.classList.remove("aktif"));
+        btn.classList.add("aktif");
+        aktifDizinTuru = btn.dataset.dizinTur;
+        eserlerDizininiCiz();
+      };
+    });
+
+    document.getElementById("dizinAramaGirdisi").addEventListener("input", e => {
+      dizinAramaMetni = e.target.value;
+      eserlerDizininiCiz();
     });
 
     gruplamaBtnEl.onclick = () => {
@@ -2656,6 +2925,14 @@
       listeyiCiz();
       if (aktifGorunum === "zaman") zamanCizelgesiniCiz();
     });
+
+    eserlerDiziniBtnEl.onclick = () => {
+      gorunumDegistir(aktifGorunum === "eserler" ? "detay" : "eserler");
+    };
+
+    document.getElementById("eserlerDiziniKapatBtn").onclick = () => {
+      gorunumDegistir("detay");
+    };
 
     cografyaBtnEl.onclick = () => {
       gorunumDegistir(aktifGorunum === "cografya" ? "detay" : "cografya");
