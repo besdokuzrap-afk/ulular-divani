@@ -119,11 +119,11 @@
     .ust-baslik {
       background-color: var(--kart-rengi);
       border-bottom: 2px solid var(--altin-acik);
-      padding: 14px 28px;
+      padding: 13px 24px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      gap: 12px;
       position: sticky;
       top: 0;
       z-index: 30;
@@ -146,20 +146,20 @@
     .site-kimlik {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 11px;
       flex-wrap: wrap;
     }
 
     .site-amblem {
-      width: 35px;
-      height: 35px;
+      width: 34px;
+      height: 34px;
       border-radius: 9px;
       background: linear-gradient(135deg, var(--vurgu-rengi), #3D1418);
       border: 1.5px solid var(--altin);
       color: #FAF6EE;
       font-family: 'Cinzel', serif;
       font-weight: 800;
-      font-size: 1.12rem;
+      font-size: 1.08rem;
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -168,7 +168,7 @@
 
     .site-logo {
       font-family: 'Cinzel', serif;
-      font-size: 1.42rem;
+      font-size: 1.38rem;
       font-weight: 800;
       letter-spacing: 0.1em;
       color: var(--metin-ana);
@@ -176,33 +176,33 @@
     }
 
     .site-alt-baslik {
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       color: var(--metin-ikincil);
       border-left: 1px solid var(--altin-acik);
-      padding-left: 11px;
+      padding-left: 10px;
       font-style: italic;
     }
 
     .ust-araclar {
       display: flex;
       align-items: center;
-      gap: 7px;
+      gap: 6px;
       flex-wrap: wrap;
     }
 
     .arac-btn {
-      padding: 6px 11px;
+      padding: 6px 10px;
       border-radius: 999px;
       border: 1px solid var(--kenarlik);
       background-color: var(--arka-plan);
       color: var(--metin-ana);
       font-family: var(--govde-fontu);
-      font-size: 0.78rem;
+      font-size: 0.77rem;
       font-weight: 600;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
-      gap: 5px;
+      gap: 4px;
       transition: all 0.22s ease;
       white-space: nowrap;
     }
@@ -219,6 +219,20 @@
       border-color: var(--altin);
     }
 
+    .defter-sayac-rozet {
+      background-color: var(--vurgu-acik);
+      color: var(--vurgu-rengi);
+      padding: 0 6px;
+      border-radius: 999px;
+      font-size: 0.71rem;
+      font-weight: 800;
+    }
+
+    .arac-btn.aktif .defter-sayac-rozet {
+      background-color: rgba(255, 255, 255, 0.25);
+      color: #FFFFFF;
+    }
+
     .yazi-boyut-grubu {
       display: inline-flex;
       border: 1px solid var(--kenarlik);
@@ -230,9 +244,9 @@
     .yazi-boyut-grubu button {
       border: none;
       background: transparent;
-      padding: 6px 9px;
+      padding: 6px 8px;
       font-family: var(--govde-fontu);
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       font-weight: 700;
       color: var(--metin-ana);
       cursor: pointer;
@@ -250,18 +264,18 @@
 
     .arama-kutusu {
       position: relative;
-      width: 205px;
+      width: 190px;
     }
 
     .arama-kutusu input {
       width: 100%;
-      padding: 7px 32px 7px 13px;
+      padding: 7px 30px 7px 12px;
       border: 1px solid var(--kenarlik);
       border-radius: 999px;
       background-color: var(--arka-plan);
       color: var(--metin-ana);
       font-family: var(--govde-fontu);
-      font-size: 0.83rem;
+      font-size: 0.82rem;
       outline: none;
       transition: border-color 0.25s ease, box-shadow 0.25s ease;
     }
@@ -273,11 +287,11 @@
 
     .arama-ikon {
       position: absolute;
-      right: 11px;
+      right: 10px;
       top: 50%;
       transform: translateY(-50%);
       color: var(--metin-ikincil);
-      font-size: 0.86rem;
+      font-size: 0.84rem;
       pointer-events: none;
     }
 
@@ -293,18 +307,18 @@
 
     /* Sol Panel */
     .sol-panel {
-      width: 310px;
-      min-width: 310px;
+      width: 306px;
+      min-width: 306px;
       background-color: var(--sol-panel);
       border-right: 1px solid var(--altin-acik);
-      padding: 20px 16px;
+      padding: 18px 15px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 11px;
       position: sticky;
-      top: 68px;
+      top: 66px;
       align-self: flex-start;
-      height: calc(100vh - 68px);
+      height: calc(100vh - 66px);
       transition: background-color 0.35s ease;
     }
 
@@ -315,17 +329,17 @@
     .kategori-filtreleri {
       display: flex;
       flex-wrap: wrap;
-      gap: 7px;
+      gap: 6px;
     }
 
     .filtre-btn {
-      padding: 5px 13px;
+      padding: 5px 12px;
       border-radius: 999px;
       border: 1px solid var(--kenarlik);
       background-color: var(--kart-rengi);
       color: var(--metin-ana);
       font-family: var(--govde-fontu);
-      font-size: 0.8rem;
+      font-size: 0.79rem;
       cursor: pointer;
       transition: all 0.2s ease;
     }
@@ -350,7 +364,7 @@
     }
 
     .liste-sayaci {
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       color: var(--metin-ikincil);
       letter-spacing: 0.03em;
     }
@@ -360,9 +374,9 @@
       background-color: var(--kart-rengi);
       color: var(--vurgu-rengi);
       font-family: var(--govde-fontu);
-      font-size: 0.72rem;
+      font-size: 0.71rem;
       font-weight: 600;
-      padding: 3px 10px;
+      padding: 3px 9px;
       border-radius: 999px;
       cursor: pointer;
       transition: all 0.2s ease;
@@ -404,7 +418,7 @@
       background-color: var(--kart-rengi);
       color: var(--metin-ana);
       font-family: 'Cinzel', serif;
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       font-weight: 700;
       letter-spacing: 0.04em;
       text-align: left;
@@ -484,7 +498,7 @@
 
     .sahsiyet-ogesi-ad {
       font-family: var(--baslik-fontu);
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       font-weight: 700;
       color: var(--metin-ana);
       display: block;
@@ -495,17 +509,26 @@
     }
 
     .sahsiyet-ogesi-donem {
-      font-size: 0.7rem;
+      font-size: 0.69rem;
       letter-spacing: 0.05em;
       color: var(--metin-ikincil);
       display: block;
       margin-top: 2px;
     }
 
+    .klavye-ipucu-cubugu {
+      font-size: 0.7rem;
+      color: var(--metin-ikincil);
+      text-align: center;
+      padding-top: 6px;
+      border-top: 1px solid var(--kenarlik);
+      opacity: 0.85;
+    }
+
     /* Sağ İçerik Alanı */
     .icerik-alani {
       flex: 1;
-      padding: 36px 52px 80px;
+      padding: 36px 50px 80px;
       max-width: 1080px;
       transition: max-width 0.3s ease, margin 0.3s ease;
     }
@@ -530,14 +553,8 @@
       animation: yumusakYukselis 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
     }
 
-    /* ============================================================
-       1. AKADEMİK ARAŞTIRMA REHBERİ & ROTALAR MODÜLÜ
-       ============================================================ */
-    .rehber-bolumu {
-      display: none;
-    }
-
-    .rehber-ust {
+    /* Ortak Alt Görünüm Başlığı */
+    .bolum-ust-baslik {
       display: flex;
       align-items: flex-end;
       justify-content: space-between;
@@ -548,17 +565,130 @@
       flex-wrap: wrap;
     }
 
-    .rehber-baslik {
+    .bolum-ana-baslik {
       font-family: 'Cinzel', serif;
-      font-size: 2.05rem;
+      font-size: 2.02rem;
       color: var(--metin-ana);
       margin-bottom: 4px;
     }
 
-    .rehber-aciklama {
-      font-size: 0.96rem;
+    .bolum-alt-aciklama {
+      font-size: 0.95rem;
       color: var(--metin-ikincil);
       font-style: italic;
+    }
+
+    /* ============================================================
+       KAVRAMLAR & KURUMLAR SÖZLÜĞÜ
+       ============================================================ */
+    .sozluk-bolumu {
+      display: none;
+    }
+
+    .sozluk-izgara {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(305px, 1fr));
+      gap: 16px;
+    }
+
+    .kavram-karti {
+      background-color: var(--kart-rengi);
+      border: 1px solid var(--altin-acik);
+      border-top: 3.5px solid var(--altin);
+      border-radius: 13px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.035);
+    }
+
+    .kavram-alan {
+      font-size: 0.71rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--altin);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .kavram-ad {
+      font-family: 'Cinzel', serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--vurgu-rengi);
+      margin-bottom: 6px;
+    }
+
+    .kavram-tanim {
+      font-size: 0.9rem;
+      color: var(--metin-ana);
+      line-height: 1.65;
+    }
+
+    .kavram-kisiler {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--kenarlik);
+      align-items: center;
+    }
+
+    /* ============================================================
+       KİŞİSEL ARAŞTIRMA DEFTERİ (YER İMLERİ)
+       ============================================================ */
+    .defter-bolumu {
+      display: none;
+    }
+
+    .defter-aksiyon-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background-color: var(--kart-rengi);
+      border: 1.5px solid var(--altin-acik);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .defter-izgara {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 16px;
+    }
+
+    .defter-karti {
+      background-color: var(--kart-rengi);
+      border: 1px solid var(--altin-acik);
+      border-left: 4px solid var(--vurgu-rengi);
+      border-radius: 12px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+    }
+
+    .defter-kart-alt {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding-top: 10px;
+      border-top: 1px solid var(--kenarlik);
+    }
+
+    /* ============================================================
+       AKADEMİK ARAŞTIRMA REHBERİ & ROTALAR MODÜLÜ
+       ============================================================ */
+    .rehber-bolumu {
+      display: none;
     }
 
     .rehber-alt-baslik {
@@ -772,34 +902,10 @@
     }
 
     /* ============================================================
-       2. ESERLER & KÜLLİYAT DİZİNİ BÖLÜMÜ
+       ESERLER & KÜLLİYAT DİZİNİ BÖLÜMÜ
        ============================================================ */
     .eserler-dizini-bolumu {
       display: none;
-    }
-
-    .dizin-ust {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 22px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid var(--altin-acik);
-      flex-wrap: wrap;
-    }
-
-    .dizin-baslik {
-      font-family: 'Cinzel', serif;
-      font-size: 2.05rem;
-      color: var(--metin-ana);
-      margin-bottom: 4px;
-    }
-
-    .dizin-aciklama {
-      font-size: 0.96rem;
-      color: var(--metin-ikincil);
-      font-style: italic;
     }
 
     .dizin-kontrol-cubugu {
@@ -919,34 +1025,10 @@
     }
 
     /* ============================================================
-       3. ETKİLEŞİMLİ TARİH COĞRAFYASI BÖLÜMÜ
+       ETKİLEŞİMLİ TARİH COĞRAFYASI BÖLÜMÜ
        ============================================================ */
     .cografya-bolumu {
       display: none;
-    }
-
-    .cografya-ust {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 24px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid var(--altin-acik);
-      flex-wrap: wrap;
-    }
-
-    .cografya-baslik {
-      font-family: 'Cinzel', serif;
-      font-size: 2.05rem;
-      color: var(--metin-ana);
-      margin-bottom: 4px;
-    }
-
-    .cografya-aciklama {
-      font-size: 0.96rem;
-      color: var(--metin-ikincil);
-      font-style: italic;
     }
 
     .portolan-harita-cerceve {
@@ -1108,34 +1190,10 @@
     }
 
     /* ============================================================
-       4. KRONOLOJİK ZAMAN ÇİZELGESİ GÖRÜNÜMÜ
+       KRONOLOJİK ZAMAN ÇİZELGESİ GÖRÜNÜMÜ
        ============================================================ */
     .zaman-cizelgesi-bolumu {
       display: none;
-    }
-
-    .zaman-cizelgesi-ust {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 28px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid var(--altin-acik);
-      flex-wrap: wrap;
-    }
-
-    .zaman-cizelgesi-baslik {
-      font-family: 'Cinzel', serif;
-      font-size: 2.1rem;
-      color: var(--metin-ana);
-      margin-bottom: 4px;
-    }
-
-    .zaman-cizelgesi-aciklama {
-      font-size: 0.96rem;
-      color: var(--metin-ikincil);
-      font-style: italic;
     }
 
     .zaman-seridi {
@@ -1242,7 +1300,7 @@
     }
 
     /* ============================================================
-       5. ŞAHSİYET DETAY & MÜZE PORTRE KARTI
+       ŞAHSİYET DETAY & MÜZE PORTRE KARTI
        ============================================================ */
     .kahraman-bolumu {
       position: relative;
@@ -1327,6 +1385,30 @@
       letter-spacing: 0.08em;
       color: var(--altin);
       font-weight: 700;
+    }
+
+    .defter-ekle-btn {
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--altin-acik);
+      background-color: var(--arka-plan);
+      color: var(--metin-ana);
+      font-family: var(--govde-fontu);
+      font-size: 0.75rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .defter-ekle-btn:hover {
+      border-color: var(--altin);
+      color: var(--vurgu-rengi);
+    }
+
+    .defter-ekle-btn.kayitli {
+      background-color: var(--vurgu-rengi);
+      color: #FFFFFF;
+      border-color: var(--altin);
     }
 
     .kisi-baslik {
@@ -1647,6 +1729,51 @@
       align-items: center;
     }
 
+    /* Sayfaya Atıf Yap (Ansiklopedi Atıf Oluşturucu) */
+    .sayfa-atif-bolumu {
+      margin-top: 24px;
+      background-color: var(--kart-rengi);
+      border: 1.5px solid var(--altin-acik);
+      border-radius: 14px;
+      padding: 20px 24px;
+    }
+
+    .atif-baslik {
+      font-family: var(--baslik-fontu);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--vurgu-rengi);
+      margin-bottom: 10px;
+      letter-spacing: 0.04em;
+    }
+
+    .atif-sekme-satiri {
+      display: flex;
+      gap: 7px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .atif-onizleme-kutusu {
+      background-color: var(--arka-plan);
+      border: 1px solid var(--kenarlik);
+      border-left: 3.5px solid var(--altin);
+      border-radius: 9px;
+      padding: 12px 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .atif-metin-alani {
+      font-size: 0.88rem;
+      color: var(--metin-ana);
+      flex: 1;
+      min-width: 240px;
+    }
+
     /* Aynı Dönemden İsimler */
     .ayni-donem-bolumu {
       margin-top: 24px;
@@ -1834,6 +1961,10 @@
         background-color: var(--kart-rengi);
       }
 
+      .klavye-ipucu-cubugu {
+        display: none;
+      }
+
       .icerik-alani {
         padding: 24px 18px 56px;
       }
@@ -1896,13 +2027,17 @@
     </div>
 
     <div class="ust-araclar">
-      <button type="button" class="arac-btn" id="arastirmaRehberiBtn" title="Tematik okuma rotaları, İSNAD/APA künyeleri ve dijital arşiv rehberi">&#127891; Araştırma Rehberi</button>
+      <button type="button" class="arac-btn" id="arastirmaRehberiBtn" title="Tematik okuma rotaları, İSNAD/APA künyeleri ve dijital arşiv rehberi">&#127891; Rehber</button>
 
-      <button type="button" class="arac-btn" id="eserlerDiziniBtn" title="Tüm kitap, yazıt, mimari eser ve kurumları katalogda gör">&#128218; Eserler Dizini</button>
+      <button type="button" class="arac-btn" id="sozlukBtn" title="Türk tarihi kavram ve kurumlar sözlüğü">&#128220; Kavramlar</button>
+
+      <button type="button" class="arac-btn" id="eserlerDiziniBtn" title="Tüm kitap, yazıt, mimari eser ve kurumları katalogda gör">&#128218; Eserler</button>
 
       <button type="button" class="arac-btn" id="cografyaBtn" title="Türk tarihinin medeniyet merkezlerini haritada keşfet">&#129517; Coğrafya</button>
 
       <button type="button" class="arac-btn" id="zamanCizelgesiBtn" title="Tüm şahsiyetleri kronolojik tarih şeridinde gör">&#9203; Zaman</button>
+
+      <button type="button" class="arac-btn" id="defterBtn" title="Kaydettiğin şahsiyetler ve araştırma notları">&#128278; Defterim <span class="defter-sayac-rozet" id="defterSayacRozet">0</span></button>
 
       <button type="button" class="arac-btn" id="rastgeleBtn" title="Rastgele bir şahsiyet aç">&#127922; Rastgele</button>
 
@@ -1916,7 +2051,7 @@
       <button type="button" class="arac-btn" id="odakModuBtn" title="Sol menüyü gizleyip okumaya odaklan">&#128214; Odak</button>
 
       <div class="arama-kutusu">
-        <input type="text" id="aramaGirdisi" placeholder="İsim, eser veya dönem ara..." autocomplete="off">
+        <input type="text" id="aramaGirdisi" placeholder="Ara (/)..." autocomplete="off">
         <span class="arama-ikon">&#128269;</span>
       </div>
     </div>
@@ -1935,15 +2070,66 @@
         <button type="button" class="gruplama-btn" id="gruplamaBtn" title="Dönem gruplaması ile düz liste arasında geçiş yap">Düz Liste</button>
       </div>
       <ul class="sahsiyet-listesi" id="sahsiyetListesi"></ul>
+      <div class="klavye-ipucu-cubugu">Kısayollar: &larr; &rarr; Gezin &bull; / Ara &bull; ESC Portre</div>
     </aside>
 
     <main class="icerik-alani" id="icerikAlani">
+      <!-- Kavramlar & Kurumlar Sözlüğü Görünümü -->
+      <section class="sozluk-bolumu" id="sozlukBolumu">
+        <div class="bolum-ust-baslik">
+          <div>
+            <h1 class="bolum-ana-baslik">Tarihsel Kavramlar &amp; Kurumlar Sözlüğü</h1>
+            <p class="bolum-alt-aciklama">Türk devlet, hukuk, bilim ve kültür tarihinin temel terimleri ve ilgili şahsiyetler dizini</p>
+          </div>
+          <button type="button" class="arac-btn" id="sozlukKapatBtn">&larr; Portre Görünümüne Dön</button>
+        </div>
+
+        <div class="dizin-kontrol-cubugu">
+          <div class="dizin-tur-filtreleri" id="sozlukAlanFiltreleri">
+            <button type="button" class="filtre-btn aktif" data-sozluk-alan="Tümü">Tümü</button>
+            <button type="button" class="filtre-btn" data-sozluk-alan="Devlet & Hukuk">Devlet &amp; Hukuk</button>
+            <button type="button" class="filtre-btn" data-sozluk-alan="Bilim & Eğitim">Bilim &amp; Eğitim</button>
+            <button type="button" class="filtre-btn" data-sozluk-alan="Askerî & Teşkilat">Askerî &amp; Teşkilat</button>
+            <button type="button" class="filtre-btn" data-sozluk-alan="Kültür & Düşünce">Kültür &amp; Düşünce</button>
+          </div>
+
+          <div class="dizin-arama-kutusu">
+            <input type="text" id="sozlukAramaGirdisi" placeholder="Kavram veya kurum ara..." autocomplete="off">
+            <span class="arama-ikon">&#128269;</span>
+          </div>
+        </div>
+
+        <div class="dizin-sayac-bilgi" id="sozlukSayacBilgi"></div>
+        <div class="sozluk-izgara" id="sozlukIzgara"></div>
+      </section>
+
+      <!-- Kişisel Araştırma Defteri Görünümü -->
+      <section class="defter-bolumu" id="defterBolumu">
+        <div class="bolum-ust-baslik">
+          <div>
+            <h1 class="bolum-ana-baslik">Kişisel Araştırma Defterim</h1>
+            <p class="bolum-alt-aciklama">Çalışmalarınız için işaretlediğiniz şahsiyetler ve toplu kaynakça çıktısı</p>
+          </div>
+          <button type="button" class="arac-btn" id="defterKapatBtn">&larr; Portre Görünümüne Dön</button>
+        </div>
+
+        <div class="defter-aksiyon-bar" id="defterAksiyonBar">
+          <span class="liste-sayaci" id="defterDurumBilgi"></span>
+          <div class="kaynakca-ust-butonlar">
+            <button type="button" class="kopyala-btn png-btn" id="defterRaporKopyalaBtn">Toplu Kaynakça Raporu Kopyala</button>
+            <button type="button" class="kopyala-btn" id="defterTemizleBtn">Listeyi Temizle</button>
+          </div>
+        </div>
+
+        <div class="defter-izgara" id="defterIzgara"></div>
+      </section>
+
       <!-- Akademik Araştırma Rehberi & Ana Bibliyografya Görünümü -->
       <section class="rehber-bolumu" id="rehberBolumu">
-        <div class="rehber-ust">
+        <div class="bolum-ust-baslik">
           <div>
-            <h1 class="rehber-baslik">Akademik Araştırma Rehberi</h1>
-            <p class="rehber-aciklama">Araştırmacılar için tematik okuma rotaları, İSNAD 2 / APA hazır künyeler ve birincil arşiv kılavuzu</p>
+            <h1 class="bolum-ana-baslik">Akademik Araştırma Rehberi</h1>
+            <p class="bolum-alt-aciklama">Araştırmacılar için tematik okuma rotaları, İSNAD 2 / APA hazır künyeler ve birincil arşiv kılavuzu</p>
           </div>
           <button type="button" class="arac-btn" id="rehberKapatBtn">&larr; Portre Görünümüne Dön</button>
         </div>
@@ -1974,10 +2160,10 @@
 
       <!-- Eserler & Külliyat Dizini Görünümü -->
       <section class="eserler-dizini-bolumu" id="eserlerDiziniBolumu">
-        <div class="dizin-ust">
+        <div class="bolum-ust-baslik">
           <div>
-            <h1 class="dizin-baslik">Eserler &amp; Külliyat Dizini</h1>
-            <p class="dizin-aciklama">Yazıtlar, başyapıtlar, mimari külliyeler, kanunnameler ve tarihî kurumlar kataloğu</p>
+            <h1 class="bolum-ana-baslik">Eserler &amp; Külliyat Dizini</h1>
+            <p class="bolum-alt-aciklama">Yazıtlar, başyapıtlar, mimari külliyeler, kanunnameler ve tarihî kurumlar kataloğu</p>
           </div>
           <button type="button" class="arac-btn" id="eserlerDiziniKapatBtn">&larr; Portre Görünümüne Dön</button>
         </div>
@@ -2003,10 +2189,10 @@
 
       <!-- Etkileşimli Tarih Coğrafyası Görünümü -->
       <section class="cografya-bolumu" id="cografyaBolumu">
-        <div class="cografya-ust">
+        <div class="bolum-ust-baslik">
           <div>
-            <h1 class="cografya-baslik">Etkileşimli Tarih Coğrafyası</h1>
-            <p class="cografya-aciklama">Ötüken'den Tuna'ya, Semerkant'tan İstanbul'a Türk medeniyetinin kurucu şehir ve havzaları</p>
+            <h1 class="bolum-ana-baslik">Etkileşimli Tarih Coğrafyası</h1>
+            <p class="bolum-alt-aciklama">Ötüken'den Tuna'ya, Semerkant'tan İstanbul'a Türk medeniyetinin kurucu şehir ve havzaları</p>
           </div>
           <button type="button" class="arac-btn" id="cografyaKapatBtn">&larr; Portre Görünümüne Dön</button>
         </div>
@@ -2020,7 +2206,6 @@
             </defs>
             <rect width="960" height="410" fill="url(#portolanIzgara)"/>
 
-            <!-- Pusula Gülü (Sol Alt) -->
             <g transform="translate(88, 325)" opacity="0.35" stroke="#B88B4A" fill="none">
               <circle cx="0" cy="0" r="38" stroke-width="1.5"/>
               <circle cx="0" cy="0" r="28" stroke-width="1" stroke-dasharray="3 3"/>
@@ -2028,7 +2213,6 @@
               <text x="0" y="-48" text-anchor="middle" font-size="10" font-family="Cinzel, serif" fill="#B88B4A" stroke="none">K</text>
             </g>
 
-            <!-- Stilize Avrasya Kara Siluetleri -->
             <g fill="rgba(184, 139, 74, 0.13)" stroke="rgba(184, 139, 74, 0.42)" stroke-width="1.4">
               <path d="M 45,120 L 145,95 L 220,115 L 245,165 L 215,205 L 175,200 L 145,220 L 105,195 L 60,180 Z"/>
               <path d="M 225,208 L 355,202 L 372,235 L 230,242 Z"/>
@@ -2056,10 +2240,10 @@
 
       <!-- Kronolojik Zaman Çizelgesi Görünümü -->
       <section class="zaman-cizelgesi-bolumu" id="zamanCizelgesiBolumu">
-        <div class="zaman-cizelgesi-ust">
+        <div class="bolum-ust-baslik">
           <div>
-            <h1 class="zaman-cizelgesi-baslik">Kronolojik Zaman Çizelgesi</h1>
-            <p class="zaman-cizelgesi-aciklama">MÖ 6. yüzyıldan Cumhuriyet çağına uzanan Türk tarihi ve medeniyet yürüyüşü</p>
+            <h1 class="bolum-ana-baslik">Kronolojik Zaman Çizelgesi</h1>
+            <p class="bolum-alt-aciklama">MÖ 6. yüzyıldan Cumhuriyet çağına uzanan Türk tarihi ve medeniyet yürüyüşü</p>
           </div>
           <button type="button" class="arac-btn" id="zamanCizelgesiKapatBtn">&larr; Portre Görünümüne Dön</button>
         </div>
@@ -2075,6 +2259,7 @@
             <div class="ust-etiketler">
               <span class="donem-etiketi" id="kisiDonem"></span>
               <span class="unvan-etiketi" id="kisiUnvan"></span>
+              <button type="button" class="defter-ekle-btn" id="defterEkleBtn" title="Bu şahsiyeti kişisel araştırma defterine ekle/çıkar">&#9734; Deftere Ekle</button>
             </div>
             <h1 class="kisi-baslik" id="kisiAd"></h1>
             <p class="kisi-alt-baslik" id="kisiAltBaslik"></p>
@@ -2105,6 +2290,20 @@
             </div>
           </div>
           <ul class="kaynakca-listesi" id="kaynakcaListesi"></ul>
+        </section>
+
+        <!-- Sayfaya Atıf Yap (Ansiklopedi Atıf Oluşturucu) -->
+        <section class="sayfa-atif-bolumu" id="sayfaAtifBolumu">
+          <h2 class="atif-baslik">Bu Maddeye Atıf Yap (Akademik Künye Oluşturucu)</h2>
+          <div class="atif-sekme-satiri" id="atifStilSecici">
+            <button type="button" class="filtre-btn aktif" data-atif-stil="ISNAD">İSNAD 2</button>
+            <button type="button" class="filtre-btn" data-atif-stil="APA">APA 7</button>
+            <button type="button" class="filtre-btn" data-atif-stil="CHICAGO">Chicago</button>
+          </div>
+          <div class="atif-onizleme-kutusu">
+            <div class="atif-metin-alani" id="atifMetinAlani"></div>
+            <button type="button" class="kopyala-btn png-btn" id="sayfaAtifKopyalaBtn">Atfı Kopyala</button>
+          </div>
         </section>
 
         <section class="ayni-donem-bolumu" id="ayniDonemBolumu" style="display:none;">
@@ -2139,14 +2338,20 @@
     let aktifSekme = "biyografi";
     let yaziOlcegi = 1;
     let bildirimZamanlayici = null;
-    let aktifGorunum = "detay"; // "detay" | "zaman" | "cografya" | "eserler" | "rehber"
+    let aktifGorunum = "detay"; // "detay" | "zaman" | "cografya" | "eserler" | "rehber" | "sozluk" | "defter"
     let donemGruplamasiAcik = true;
     let seciliMerkezId = "istanbul";
     let aktifDizinTuru = "Tümü";
     let dizinAramaMetni = "";
     let aktifBibTuru = "Tümü";
     let bibAramaMetni = "";
+    let aktifSozlukAlani = "Tümü";
+    let sozlukAramaMetni = "";
+    let aktifSayfaAtifStili = "ISNAD";
     const kapaliGruplar = new Set();
+
+    const DEFTER_STORAGE_KEY = "ulular_divani_defter_v1";
+    let arastirmaDefteri = new Set(JSON.parse(localStorage.getItem(DEFTER_STORAGE_KEY) || "[]"));
 
     const listeEl = document.getElementById("sahsiyetListesi");
     const listeSayaciEl = document.getElementById("listeSayaci");
@@ -2159,23 +2364,301 @@
     const cografyaBolumuEl = document.getElementById("cografyaBolumu");
     const eserlerDiziniBolumuEl = document.getElementById("eserlerDiziniBolumu");
     const rehberBolumuEl = document.getElementById("rehberBolumu");
+    const sozlukBolumuEl = document.getElementById("sozlukBolumu");
+    const defterBolumuEl = document.getElementById("defterBolumu");
     const detayKapsayiciEl = document.getElementById("sahsiyetDetayKapsayici");
+
     const zamanBtnEl = document.getElementById("zamanCizelgesiBtn");
     const cografyaBtnEl = document.getElementById("cografyaBtn");
     const eserlerDiziniBtnEl = document.getElementById("eserlerDiziniBtn");
     const arastirmaRehberiBtnEl = document.getElementById("arastirmaRehberiBtn");
+    const sozlukBtnEl = document.getElementById("sozlukBtn");
+    const defterBtnEl = document.getElementById("defterBtn");
 
     /* ============================================================
-       AKADEMİK ATIF FORMATLAYICI & DİJİTAL ARŞİV BAĞLANTILARI
+       1. KAVRAMLAR & KURUMLAR SÖZLÜĞÜ
+       ============================================================ */
+    const TARIHSEL_KAVRAMLAR = [
+      {
+        terim: "Töre",
+        alan: "Devlet & Hukuk",
+        tanim: "Eski Türk devletlerinde hükümdar dâhil herkesin uymak zorunda olduğu, adalet, eşitlik ve toplumsal düzeni sağlayan yazılı olmayan anayasal hukuk ve gelenek bütünü.",
+        anahtarlar: ["Bumin Kağan", "Bilge Kağan", "Tonyukuk", "Yusuf Has Hacib"]
+      },
+      {
+        terim: "Kut İnancı",
+        alan: "Devlet & Hukuk",
+        tanim: "Eski Türk devlet anlayışında siyasi iktidar ve ülke yönetme yetkisinin Tanrı tarafından kağana verildiğine, ancak kağan adalet ve refahı sağlayamazsa geri alınacağına inanılan meşruiyet anlayışı.",
+        anahtarlar: ["Mete Han", "Bilge Kağan", "Bumin Kağan", "Mukan Kağan"]
+      },
+      {
+        terim: "İkili Devlet Teşkilatı",
+        alan: "Devlet & Hukuk",
+        tanim: "Geniş Avrasya coğrafyasına yayılan Türk imparatorluklarının merkez (Doğu) Kağan ve Batı Yabgu kanatlarına ayrılarak eşgüdüm içinde yönetildiği idari sistem.",
+        anahtarlar: ["Mete Han", "Bumin Kağan", "İstemi Yabgu", "Mukan Kağan"]
+      },
+      {
+        terim: "Onluk Ordu Sistemi",
+        alan: "Askerî & Teşkilat",
+        tanim: "Mete Han tarafından MÖ 209 yılında kurulan; askeri birliklerin onbaşı, yüzbaşı, binbaşı ve tümenbaşı hiyerarşisiyle düzenlendiği evrensel ordu teşkilatı.",
+        anahtarlar: ["Mete Han", "Attila", "Kül Tigin", "Timur"]
+      },
+      {
+        terim: "Bengü Taş (Orhun Yazıtları)",
+        alan: "Kültür & Düşünce",
+        tanim: "Göktürk alfabesiyle taşa kazınan, Türk milletinin bağımsızlık mücadelesini, devlet felsefesini ve gelecek nesillere bırakılan tarihî uyarıları içeren ebedî anıt kitabeler.",
+        anahtarlar: ["Bilge Kağan", "Kül Tigin", "Tonyukuk"]
+      },
+      {
+        terim: "Beytülhikme (Bilgelik Evi)",
+        alan: "Bilim & Eğitim",
+        tanim: "9. yüzyılda Bağdat'ta kurulan, Hârizmî'nin başkanlığını yaptığı; çeviri faaliyetleri, kütüphane ve rasathane çalışmalarını birleştiren dev bilim akademisi.",
+        anahtarlar: ["Hârizmî", "Fârâbî"]
+      },
+      {
+        terim: "El-Medînetü'l-Fâzıla (Erdemli Şehir)",
+        alan: "Kültür & Düşünce",
+        tanim: "Fârâbî'nin siyaset felsefesinde, insanların gerçek mutluluğa ulaşmak için akıl, adalet ve yardımlaşma temelinde birleştiği ideal toplum ve devlet modeli.",
+        anahtarlar: ["Fârâbî", "Yusuf Has Hacib"]
+      },
+      {
+        terim: "İkta Sistemi",
+        alan: "Devlet & Hukuk",
+        tanim: "Büyük Selçuklularda Nizamülmülk tarafından sistemleştirilen; devlete ait arazilerin gelirlerinin hizmet ve asker yetiştirme karşılığında komutan ve memurlara tahsis edildiği toprak-maliye düzeni.",
+        anahtarlar: ["Nizamülmülk", "Sultan Alparslan", "Melikşah"]
+      },
+      {
+        terim: "Nizamiye Medreseleri",
+        alan: "Bilim & Eğitim",
+        tanim: "11. yüzyılda Bağdat başta olmak üzere Selçuklu şehirlerinde açılan; müderris ve öğrencilere burs ve yurt imkânı sağlayan ilk kurumsal yükseköğretim ağı.",
+        anahtarlar: ["Nizamülmülk", "Sultan Alparslan", "İmam Gazzâlî"]
+      },
+      {
+        terim: "Kervansaray (Ribat)",
+        alan: "Devlet & Hukuk",
+        tanim: "Anadolu Selçuklu ticaret yolları üzerinde bir günlük yürüyüş mesafesinde inşa edilen, tüccarlara ücretsiz konaklama ve devlet sigortası güvencesi sunan kale görünümlü hanlar.",
+        anahtarlar: ["I. Alâeddin Keykubad", "I. Kılıç Arslan"]
+      },
+      {
+        terim: "Sibernetik & Otomasyon",
+        alan: "Bilim & Eğitim",
+        tanim: "Canlılarda ve makinelerde kendi kendini denetleyen denge ve geri besleme mekanizmalarını inceleyen bilim dalı; 12. yüzyılda Cezerî'nin su gücü ve dişli sistemleriyle temelini attığı mühendislik alanı.",
+        anahtarlar: ["Cezerî"]
+      },
+      {
+        terim: "Ahîlik Teşkilatı",
+        alan: "Kültür & Düşünce",
+        tanim: "Anadolu'da esnaf ve zanaatkârları meslek ahlakı, dürüstlük, dayanışma ve kalite standartları etrafında örgütleyen sivil toplum ve iktisat kurumu.",
+        anahtarlar: ["Osman Gazi", "Hacı Bektaş-ı Velî", "Âşık Paşa"]
+      },
+      {
+        terim: "İstimâlet Siyaseti",
+        alan: "Devlet & Hukuk",
+        tanim: "Osmanlı kuruluş ve yükselme dönemlerinde fethedilen topraklardaki yerli halkın inancını, can ve mal güvenliğini koruyarak gönüllerini kazanmayı esas alan hoşgörü ve adalet politikası.",
+        anahtarlar: ["Osman Gazi", "Orhan Gazi", "I. Murad", "Fatih Sultan Mehmed"]
+      },
+      {
+        terim: "Tımar Sistemi & Yeniçeri Ocağı",
+        alan: "Askerî & Teşkilat",
+        tanim: "Osmanlı taşra ordusu (tımarlı sipahiler) ile merkezdeki daimî kapıkulu piyade birliğini birleştiren, tarımsal üretimle askerî gücü dengeleyen teşkilat.",
+        anahtarlar: ["I. Murad", "Orhan Gazi", "Yıldırım Bayezid"]
+      },
+      {
+        terim: "Sahn-ı Semân Medreseleri",
+        alan: "Bilim & Eğitim",
+        tanim: "Fatih Sultan Mehmed tarafından İstanbul'da kurulan ve ders programı Ali Kuşçu ile Molla Hüsrev tarafından hazırlanan sekiz yüksek ihtisas medresesi.",
+        anahtarlar: ["Fatih Sultan Mehmed", "Ali Kuşçu", "Akşemseddin"]
+      },
+      {
+        terim: "Kanunnâme-i Âl-i Osman",
+        alan: "Devlet & Hukuk",
+        tanim: "Osmanlı devlet teşkilatı, yargı, vergi ve ceza hukukunu yazılı kurallara bağlayan; Fatih ve Kanuni dönemlerinde sistemleştirilen temel devlet kanunları.",
+        anahtarlar: ["Fatih Sultan Mehmed", "Kanuni Sultan Süleyman"]
+      },
+      {
+        terim: "Zîc (Astronomi Cetvelleri)",
+        alan: "Bilim & Eğitim",
+        tanim: "Rasathanelerde yapılan uzun süreli gözlemler sonucunda yıldızların koordinatlarını, gezegen hareketlerini ve trigonometri tablolarını içeren bilimsel katalog.",
+        anahtarlar: ["Uluğ Bey", "Ali Kuşçu", "Takiyüddin er-Râsıd", "Bîrûnî"]
+      },
+      {
+        terim: "Portolan Haritacılığı",
+        alan: "Bilim & Eğitim",
+        tanim: "Denizciler için kıyı çizgilerini, liman derinliklerini, rüzgâr yönlerini ve akıntıları pusula kerterizleriyle gösteren bilimsel deniz haritası geleneği.",
+        anahtarlar: ["Pîrî Reis", "Çaka Bey", "Barbaros Hayreddin Paşa"]
+      },
+      {
+        terim: "Usûl-i Cedîd (Yeni Yöntem)",
+        alan: "Bilim & Eğitim",
+        tanim: "İsmail Gaspıralı'nın 1884'te Bahçesaray'da başlattığı; ses temelli alfabe öğretimi ve fen bilimleriyle donatılmış modern eğitim reformu.",
+        anahtarlar: ["İsmail Gaspıralı"]
+      },
+      {
+        terim: "Hars ve Medeniyet",
+        alan: "Kültür & Düşünce",
+        tanim: "Ziya Gökalp'in sosyoloji sisteminde, bir milletin dili, ahlakı ve sanatından oluşan özgün 'millî kültür' (hars) ile evrensel bilim ve teknolojiyi ifade eden 'medeniyet' ayrımı.",
+        anahtarlar: ["Ziya Gökalp", "Mehmet Âkif Ersoy"]
+      },
+      {
+        terim: "Millî Egemenlik & Tam Bağımsızlık",
+        alan: "Devlet & Hukuk",
+        tanim: "Yönetim yetkisinin kayıtsız şartsız millete ait olduğu ve siyasi, mali, hukuki hiçbir kısıtlamanın kabul edilmediği Türkiye Cumhuriyeti'nin kurucu ilkesi.",
+        anahtarlar: ["Mustafa Kemal Atatürk", "İsmet İnönü", "Fevzi Çakmak", "Kâzım Karabekir"]
+      }
+    ];
+
+    function sozluguCiz() {
+      const izgaraEl = document.getElementById("sozlukIzgara");
+      const sayacEl = document.getElementById("sozlukSayacBilgi");
+      izgaraEl.innerHTML = "";
+
+      const aranan = sozlukAramaMetni.trim().toLocaleLowerCase("tr-TR");
+      const filtrelenmis = TARIHSEL_KAVRAMLAR.filter(item => {
+        const alanUygun = aktifSozlukAlani === "Tümü" || item.alan === aktifSozlukAlani;
+        if (!alanUygun) return false;
+        if (!aranan) return true;
+        return `${item.terim} ${item.alan} ${item.tanim} ${item.anahtarlar.join(" ")}`.toLocaleLowerCase("tr-TR").includes(aranan);
+      });
+
+      sayacEl.textContent = `Tarihsel Kavramlar Sözlüğünde ${filtrelenmis.length} terim ve kurum listeleniyor`;
+
+      if (filtrelenmis.length === 0) {
+        izgaraEl.innerHTML = '<div class="bos-uyari">Seçili alan veya aramaya uygun kavram bulunamadı.</div>';
+        return;
+      }
+
+      filtrelenmis.forEach(item => {
+        const kart = document.createElement("article");
+        kart.className = "kavram-karti";
+
+        const kisilerHtml = item.anahtarlar.map(ad =>
+          `<button type="button" class="bib-kisi-link" data-kavram-kisi="${ad}">${ad}</button>`
+        ).join("");
+
+        kart.innerHTML = `
+          <div>
+            <div class="kavram-alan">${item.alan}</div>
+            <h3 class="kavram-ad">${item.terim}</h3>
+            <p class="kavram-tanim">${item.tanim}</p>
+          </div>
+          <div class="kavram-kisiler">
+            <span class="bib-etiket">İlgili Şahsiyetler:</span>
+            ${kisilerHtml}
+          </div>
+        `;
+
+        kart.querySelectorAll(".bib-kisi-link").forEach(btn => {
+          btn.onclick = () => {
+            const hedef = SAHSIYETLER.find(k => k.ad === btn.dataset.kavramKisi);
+            if (hedef) {
+              gorunumDegistir("detay");
+              kisiyiSec(hedef, true, true);
+            }
+          };
+        });
+
+        izgaraEl.appendChild(kart);
+      });
+    }
+
+    /* ============================================================
+       2. KİŞİSEL ARAŞTIRMA DEFTERİ (YER İMLERİ)
+       ============================================================ */
+    function defterVerisiniKaydet() {
+      localStorage.setItem(DEFTER_STORAGE_KEY, JSON.stringify(Array.from(arastirmaDefteri)));
+      defterArayuzunuGuncelle();
+    }
+
+    function defterArayuzunuGuncelle() {
+      const sayacRozet = document.getElementById("defterSayacRozet");
+      if (sayacRozet) sayacRozet.textContent = arastirmaDefteri.size;
+
+      const ekleBtn = document.getElementById("defterEkleBtn");
+      if (ekleBtn && seciliKisi) {
+        const kayitliMi = arastirmaDefteri.has(seciliKisi.ad);
+        ekleBtn.classList.toggle("kayitli", kayitliMi);
+        ekleBtn.innerHTML = kayitliMi ? "&#9733; Defterimde Kayıtlı" : "&#9734; Deftere Ekle";
+      }
+    }
+
+    function arastirmaDefteriniCiz() {
+      const izgaraEl = document.getElementById("defterIzgara");
+      const durumEl = document.getElementById("defterDurumBilgi");
+      izgaraEl.innerHTML = "";
+
+      const kayitliKisiler = SAHSIYETLER.filter(k => arastirmaDefteri.has(k.ad));
+      durumEl.textContent = `Araştırma defterinizde ${kayitliKisiler.length} şahsiyet kayıtlı`;
+
+      if (kayitliKisiler.length === 0) {
+        izgaraEl.innerHTML = '<div class="bos-uyari" style="grid-column: 1 / -1;">Henüz araştırma defterinize şahsiyet eklemediniz. Herhangi bir şahsiyet sayfasındaki "☆ Deftere Ekle" düğmesiyle kendi okuma listenizi oluşturabilirsiniz.</div>';
+        return;
+      }
+
+      kayitliKisiler.forEach(kisi => {
+        const kart = document.createElement("div");
+        kart.className = "defter-karti";
+        kart.innerHTML = `
+          <div>
+            <span class="sehir-kisi-donem">${kisi.donem}</span>
+            <h3 class="sehir-kisi-ad">${kisi.ad}</h3>
+            <p class="sehir-kisi-unvan">${kisi.altBaslik}</p>
+          </div>
+          <div class="defter-kart-alt">
+            <button type="button" class="kopyala-btn png-btn" data-ac="${kisi.ad}">Portreyi Aç &rarr;</button>
+            <button type="button" class="kopyala-btn" data-sil="${kisi.ad}">Listeden Çıkar</button>
+          </div>
+        `;
+
+        kart.querySelector("[data-ac]").onclick = () => {
+          gorunumDegistir("detay");
+          kisiyiSec(kisi, true, true);
+        };
+
+        kart.querySelector("[data-sil]").onclick = () => {
+          arastirmaDefteri.delete(kisi.ad);
+          defterVerisiniKaydet();
+          arastirmaDefteriniCiz();
+          bildirimGoster(`${kisi.ad} defterden çıkarıldı`);
+        };
+
+        izgaraEl.appendChild(kart);
+      });
+    }
+
+    /* ============================================================
+       3. SAYFAYA ATIF YAP (ANSİKLOPEDİ ATIF OLUŞTURUCU)
+       ============================================================ */
+    function sayfaAtifMetniUret(kisi, stil) {
+      if (!kisi) return "";
+      const slug = slugOlustur(kisi.ad);
+      const url = `https://besdokuzrap-afk.github.io/ulular-divani/#${slug}`;
+      const erisimTarihi = "7 Aralık 2026";
+
+      if (stil === "APA") {
+        return `Ulular Divanı. (2026). "${kisi.ad}" maddesi. Türk Tarihinin İz Bırakan Şahsiyetleri Dijital Arşivi. Erişim adresi: ${url}`;
+      }
+      if (stil === "CHICAGO") {
+        return `"${kisi.ad}." Ulular Divanı: Türk Tarihinin İz Bırakan Şahsiyetleri. Erişim ${erisimTarihi}. ${url}.`;
+      }
+      // İSNAD 2 Web / Ansiklopedi Maddesi Atıf Düzeni
+      return `Ulular Divanı, "${kisi.ad}", Türk Tarihinin İz Bırakan Şahsiyetleri Arşivi (Erişim: ${erisimTarihi}), ${url}.`;
+    }
+
+    function sayfaAtifKutusunuGuncelle() {
+      const alanEl = document.getElementById("atifMetinAlani");
+      if (!alanEl || !seciliKisi) return;
+      alanEl.textContent = sayfaAtifMetniUret(seciliKisi, aktifSayfaAtifStili);
+    }
+
+    /* ============================================================
+       4. AKADEMİK ATIF FORMATLAYICI & DİJİTAL ARŞİV BAĞLANTILARI
        ============================================================ */
     function kunyeDonustur(hamKunye, stil) {
       if (!hamKunye) return "";
       const temiz = hamKunye.trim().replace(/\.$/, "");
       if (stil === "APA") {
-        // Yazar (Yıl), Eser, Yayınevi -> Yazar (Yıl). Eser. Yayınevi.
         return temiz.replace(/\),\s*/, "). ") + ".";
       }
-      // İSNAD 2 Kaynakça Düzeni: Yazar. Eser. Yer: Yayınevi, Yıl.
       const eslesme = temiz.match(/^(.+?)\s*\((\d{4}|Ed\.\s*\)\s*\(\d{4})\),\s*(.+)$/);
       if (eslesme) {
         const yazar = eslesme[1].trim();
@@ -2434,7 +2917,7 @@
     }
 
     /* ============================================================
-       ESERLER & KÜLLİYAT DİZİNİ
+       5. ESERLER & KÜLLİYAT DİZİNİ
        ============================================================ */
     function eserKategoriSinifla(turMetni) {
       const t = (turMetni || "").toLocaleUpperCase("tr-TR");
@@ -2509,7 +2992,7 @@
     }
 
     /* ============================================================
-       ETKİLEŞİMLİ TARİH COĞRAFYASI
+       6. ETKİLEŞİMLİ TARİH COĞRAFYASI
        ============================================================ */
     const MEDENIYET_MERKEZLERI = [
       {
@@ -2756,12 +3239,16 @@
       cografyaBtnEl.classList.toggle("aktif", hedef === "cografya");
       eserlerDiziniBtnEl.classList.toggle("aktif", hedef === "eserler");
       arastirmaRehberiBtnEl.classList.toggle("aktif", hedef === "rehber");
+      sozlukBtnEl.classList.toggle("aktif", hedef === "sozluk");
+      defterBtnEl.classList.toggle("aktif", hedef === "defter");
 
       detayKapsayiciEl.style.display = hedef === "detay" ? "block" : "none";
       zamanBolumuEl.style.display = hedef === "zaman" ? "block" : "none";
       cografyaBolumuEl.style.display = hedef === "cografya" ? "block" : "none";
       eserlerDiziniBolumuEl.style.display = hedef === "eserler" ? "block" : "none";
       rehberBolumuEl.style.display = hedef === "rehber" ? "block" : "none";
+      sozlukBolumuEl.style.display = hedef === "sozluk" ? "block" : "none";
+      defterBolumuEl.style.display = hedef === "defter" ? "block" : "none";
 
       if (hedef === "zaman") {
         zamanCizelgesiniCiz();
@@ -2778,6 +3265,14 @@
       } else if (hedef === "rehber") {
         arastirmaRehberiniCiz();
         animasyonuTetikle(rehberBolumuEl);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } else if (hedef === "sozluk") {
+        sozluguCiz();
+        animasyonuTetikle(sozlukBolumuEl);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } else if (hedef === "defter") {
+        arastirmaDefteriniCiz();
+        animasyonuTetikle(defterBolumuEl);
         window.scrollTo({ top: 0, behavior: "smooth" });
       }
       setTimeout(okumaCubugunuGuncelle, 60);
@@ -3213,7 +3708,6 @@
       document.getElementById("kisiAltBaslik").textContent = kisi.altBaslik || "";
       document.getElementById("kisiAnaSoz").textContent = kisi.anaSoz ? `“${kisi.anaSoz}”` : "";
 
-      // Dijital Kütüphane ve Birincil Kaynak Bağlantıları
       const dijitalSeritEl = document.getElementById("dijitalArsivSeridi");
       const linkler = akademikAramaBaglantilariUret(kisi.ad);
       dijitalSeritEl.innerHTML = '<span class="dijital-arsiv-etiket">Birincil Arşivler:</span>' +
@@ -3228,6 +3722,8 @@
       portreEl.src = kisi.gorsel || kisi.varsayilanSiluet || "";
 
       kaynakcaOgeleriCiz(kisi);
+      sayfaAtifKutusunuGuncelle();
+      defterArayuzunuGuncelle();
 
       animasyonuTetikle(document.getElementById("kahramanBolumu"));
       sekmeyiGoster(aktifSekme);
@@ -3530,6 +4026,66 @@
       masterBibliyografyayiCiz();
     });
 
+    document.querySelectorAll(".filtre-btn[data-sozluk-alan]").forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll(".filtre-btn[data-sozluk-alan]").forEach(b => b.classList.remove("aktif"));
+        btn.classList.add("aktif");
+        aktifSozlukAlani = btn.dataset.sozlukAlan;
+        sozluguCiz();
+      };
+    });
+
+    document.getElementById("sozlukAramaGirdisi").addEventListener("input", e => {
+      sozlukAramaMetni = e.target.value;
+      sozluguCiz();
+    });
+
+    document.querySelectorAll(".filtre-btn[data-atif-stil]").forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll(".filtre-btn[data-atif-stil]").forEach(b => b.classList.remove("aktif"));
+        btn.classList.add("aktif");
+        aktifSayfaAtifStili = btn.dataset.atifStil;
+        sayfaAtifKutusunuGuncelle();
+      };
+    });
+
+    document.getElementById("sayfaAtifKopyalaBtn").onclick = () => {
+      const metin = document.getElementById("atifMetinAlani").textContent;
+      panoyaKopyala(metin, `${aktifSayfaAtifStili} madde atfı kopyalandı`);
+    };
+
+    document.getElementById("defterEkleBtn").onclick = () => {
+      if (!seciliKisi) return;
+      if (arastirmaDefteri.has(seciliKisi.ad)) {
+        arastirmaDefteri.delete(seciliKisi.ad);
+        bildirimGoster(`${seciliKisi.ad} araştırma defterinden çıkarıldı`);
+      } else {
+        arastirmaDefteri.add(seciliKisi.ad);
+        bildirimGoster(`${seciliKisi.ad} araştırma defterine eklendi`);
+      }
+      defterVerisiniKaydet();
+    };
+
+    document.getElementById("defterRaporKopyalaBtn").onclick = () => {
+      const kayitliKisiler = SAHSIYETLER.filter(k => arastirmaDefteri.has(k.ad));
+      if (kayitliKisiler.length === 0) {
+        bildirimGoster("Defterinizde henüz kayıtlı şahsiyet yok");
+        return;
+      }
+      const rapor = kayitliKisiler.map(k => {
+        const kaynaklar = (k.kaynakca || []).map(kay => `  - ${kunyeDonustur(kay, "ISNAD")}`).join("\n");
+        return `### ${k.ad} (${k.donem})\n${k.altBaslik}\nKaynakça (İSNAD 2):\n${kaynaklar}`;
+      }).join("\n\n");
+      panoyaKopyala(`ULULAR DİVANI — KİŞİSEL ARAŞTIRMA RAPORU\n\n${rapor}`, "Toplu araştırma raporu panoya kopyalandı");
+    };
+
+    document.getElementById("defterTemizleBtn").onclick = () => {
+      arastirmaDefteri.clear();
+      defterVerisiniKaydet();
+      arastirmaDefteriniCiz();
+      bildirimGoster("Araştırma defteri temizlendi");
+    };
+
     gruplamaBtnEl.onclick = () => {
       donemGruplamasiAcik = !donemGruplamasiAcik;
       listeyiCiz();
@@ -3545,37 +4101,23 @@
       if (aktifGorunum === "zaman") zamanCizelgesiniCiz();
     });
 
-    arastirmaRehberiBtnEl.onclick = () => {
-      gorunumDegistir(aktifGorunum === "rehber" ? "detay" : "rehber");
-    };
+    sozlukBtnEl.onclick = () => gorunumDegistir(aktifGorunum === "sozluk" ? "detay" : "sozluk");
+    document.getElementById("sozlukKapatBtn").onclick = () => gorunumDegistir("detay");
 
-    document.getElementById("rehberKapatBtn").onclick = () => {
-      gorunumDegistir("detay");
-    };
+    defterBtnEl.onclick = () => gorunumDegistir(aktifGorunum === "defter" ? "detay" : "defter");
+    document.getElementById("defterKapatBtn").onclick = () => gorunumDegistir("detay");
 
-    eserlerDiziniBtnEl.onclick = () => {
-      gorunumDegistir(aktifGorunum === "eserler" ? "detay" : "eserler");
-    };
+    arastirmaRehberiBtnEl.onclick = () => gorunumDegistir(aktifGorunum === "rehber" ? "detay" : "rehber");
+    document.getElementById("rehberKapatBtn").onclick = () => gorunumDegistir("detay");
 
-    document.getElementById("eserlerDiziniKapatBtn").onclick = () => {
-      gorunumDegistir("detay");
-    };
+    eserlerDiziniBtnEl.onclick = () => gorunumDegistir(aktifGorunum === "eserler" ? "detay" : "eserler");
+    document.getElementById("eserlerDiziniKapatBtn").onclick = () => gorunumDegistir("detay");
 
-    cografyaBtnEl.onclick = () => {
-      gorunumDegistir(aktifGorunum === "cografya" ? "detay" : "cografya");
-    };
+    cografyaBtnEl.onclick = () => gorunumDegistir(aktifGorunum === "cografya" ? "detay" : "cografya");
+    document.getElementById("cografyaKapatBtn").onclick = () => gorunumDegistir("detay");
 
-    document.getElementById("cografyaKapatBtn").onclick = () => {
-      gorunumDegistir("detay");
-    };
-
-    zamanBtnEl.onclick = () => {
-      gorunumDegistir(aktifGorunum === "zaman" ? "detay" : "zaman");
-    };
-
-    document.getElementById("zamanCizelgesiKapatBtn").onclick = () => {
-      gorunumDegistir("detay");
-    };
+    zamanBtnEl.onclick = () => gorunumDegistir(aktifGorunum === "zaman" ? "detay" : "zaman");
+    document.getElementById("zamanCizelgesiKapatBtn").onclick = () => gorunumDegistir("detay");
 
     document.getElementById("rastgeleBtn").onclick = () => {
       if (!Array.isArray(SAHSIYETLER) || SAHSIYETLER.length === 0) return;
@@ -3627,6 +4169,39 @@
       panoyaKopyala(metin, "İSNAD 2 kaynakça listesi kopyalandı");
     };
 
+    /* Klavye Kısayolları: Sol/Sağ Oklar, '/', 'ESC' */
+    document.addEventListener("keydown", e => {
+      const aktifEtiket = document.activeElement ? document.activeElement.tagName : "";
+      const yaziYaziyorMu = aktifEtiket === "INPUT" || aktifEtiket === "TEXTAREA";
+
+      if (e.key === "Escape") {
+        if (yaziYaziyorMu) {
+          document.activeElement.blur();
+          return;
+        }
+        if (aktifGorunum !== "detay") {
+          gorunumDegistir("detay");
+        } else if (document.body.classList.contains("odak-modu")) {
+          document.body.classList.remove("odak-modu");
+          odakModuBtn.classList.remove("aktif");
+        }
+        return;
+      }
+
+      if (yaziYaziyorMu) return;
+
+      if (e.key === "/") {
+        e.preventDefault();
+        aramaEl.focus();
+      } else if (e.key === "ArrowRight" && aktifGorunum === "detay" && seciliKisi) {
+        const idx = SAHSIYETLER.findIndex(k => k.ad === seciliKisi.ad);
+        if (idx !== -1) kisiyiSec(SAHSIYETLER[(idx + 1) % SAHSIYETLER.length]);
+      } else if (e.key === "ArrowLeft" && aktifGorunum === "detay" && seciliKisi) {
+        const idx = SAHSIYETLER.findIndex(k => k.ad === seciliKisi.ad);
+        if (idx !== -1) kisiyiSec(SAHSIYETLER[(idx - 1 + SAHSIYETLER.length) % SAHSIYETLER.length]);
+      }
+    });
+
     window.addEventListener("scroll", okumaCubugunuGuncelle, { passive: true });
     window.addEventListener("resize", okumaCubugunuGuncelle);
     window.addEventListener("hashchange", () => {
@@ -3638,6 +4213,7 @@
     });
 
     if (Array.isArray(SAHSIYETLER) && SAHSIYETLER.length > 0) {
+      defterArayuzunuGuncelle();
       listeyiCiz();
       const baslangicKisi = hashIleKisiBul() || SAHSIYETLER[0];
       kisiyiSec(baslangicKisi, false, Boolean(hashIleKisiBul()));
