@@ -247,14 +247,14 @@
 
     /* Sol Panel */
     .sol-panel {
-      width: 300px;
-      min-width: 300px;
+      width: 308px;
+      min-width: 308px;
       background-color: var(--sol-panel);
       border-right: 1px solid var(--kenarlik);
-      padding: 20px 18px;
+      padding: 18px 16px;
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 12px;
       position: sticky;
       top: 68px;
       align-self: flex-start;
@@ -295,11 +295,37 @@
       font-weight: 600;
     }
 
-    .liste-sayaci {
-      font-size: 0.76rem;
-      color: var(--metin-ikincil);
-      letter-spacing: 0.04em;
+    .liste-ust-bilgi {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
       padding: 0 4px;
+    }
+
+    .liste-sayaci {
+      font-size: 0.75rem;
+      color: var(--metin-ikincil);
+      letter-spacing: 0.03em;
+    }
+
+    .gruplama-btn {
+      border: 1px solid var(--kenarlik);
+      background-color: var(--kart-rengi);
+      color: var(--vurgu-rengi);
+      font-family: var(--govde-fontu);
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .gruplama-btn:hover {
+      background-color: var(--vurgu-acik);
+      border-color: var(--vurgu-rengi);
     }
 
     .sahsiyet-listesi {
@@ -312,9 +338,88 @@
       padding-right: 4px;
     }
 
+    /* Dönem Akordeon Grupları */
+    .donem-grubu {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      margin-bottom: 4px;
+    }
+
+    .donem-grup-baslik {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 11px;
+      border-radius: 9px;
+      border: 1px solid var(--kenarlik);
+      background-color: rgba(255, 255, 255, 0.55);
+      color: var(--metin-ana);
+      font-family: 'Cinzel', serif;
+      font-size: 0.77rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .donem-grup-baslik:hover {
+      border-color: var(--vurgu-rengi);
+      background-color: var(--kart-rengi);
+    }
+
+    .donem-grup-baslik.aktif-grup {
+      border-left: 3px solid var(--vurgu-rengi);
+      background-color: rgba(255, 255, 255, 0.82);
+    }
+
+    .donem-grup-sag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .donem-grup-sayi {
+      font-family: var(--govde-fontu);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background-color: var(--vurgu-acik);
+      color: var(--vurgu-rengi);
+    }
+
+    .donem-grup-ok {
+      font-size: 0.72rem;
+      color: var(--metin-ikincil);
+      transition: transform 0.2s ease;
+    }
+
+    .donem-grubu.kapali .donem-grup-ok {
+      transform: rotate(-90deg);
+    }
+
+    .donem-grup-icerik {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      padding-left: 8px;
+      border-left: 2px solid var(--vurgu-acik);
+      margin-left: 6px;
+    }
+
+    .donem-grubu.kapali .donem-grup-icerik {
+      display: none;
+    }
+
     .sahsiyet-ogesi {
-      padding: 10px 14px;
-      border-radius: 10px;
+      padding: 9px 12px;
+      border-radius: 9px;
       cursor: pointer;
       border: 1px solid transparent;
       transition: all 0.2s ease;
@@ -332,7 +437,7 @@
 
     .sahsiyet-ogesi-ad {
       font-family: var(--baslik-fontu);
-      font-size: 1rem;
+      font-size: 0.98rem;
       font-weight: 700;
       color: var(--metin-ana);
       display: block;
@@ -343,7 +448,7 @@
     }
 
     .sahsiyet-ogesi-donem {
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       letter-spacing: 0.05em;
       color: var(--metin-ikincil);
       display: block;
@@ -947,6 +1052,24 @@
         padding-bottom: 6px;
       }
 
+      .donem-grubu {
+        flex-direction: row;
+        align-items: center;
+        margin-bottom: 0;
+      }
+
+      .donem-grup-baslik {
+        width: auto;
+        white-space: nowrap;
+      }
+
+      .donem-grup-icerik {
+        flex-direction: row;
+        border-left: none;
+        padding-left: 0;
+        margin-left: 0;
+      }
+
       .sahsiyet-ogesi {
         min-width: 175px;
         background-color: rgba(255, 255, 255, 0.55);
@@ -1038,7 +1161,10 @@
         <button class="filtre-btn" data-kategori="Komutanlar">Komutanlar</button>
         <button class="filtre-btn" data-kategori="Devlet Adamları">Devlet Adamları</button>
       </div>
-      <div class="liste-sayaci" id="listeSayaci"></div>
+      <div class="liste-ust-bilgi">
+        <div class="liste-sayaci" id="listeSayaci"></div>
+        <button type="button" class="gruplama-btn" id="gruplamaBtn" title="Dönem gruplaması ile düz liste arasında geçiş yap">Düz Liste</button>
+      </div>
       <ul class="sahsiyet-listesi" id="sahsiyetListesi"></ul>
     </aside>
 
@@ -1125,9 +1251,12 @@
     let yaziOlcegi = 1;
     let bildirimZamanlayici = null;
     let zamanCizelgesiAcik = false;
+    let donemGruplamasiAcik = true;
+    const kapaliGruplar = new Set();
 
     const listeEl = document.getElementById("sahsiyetListesi");
     const listeSayaciEl = document.getElementById("listeSayaci");
+    const gruplamaBtnEl = document.getElementById("gruplamaBtn");
     const aramaEl = document.getElementById("aramaGirdisi");
     const sekmeIcerikEl = document.getElementById("sekmeIcerik");
     const okumaCubuguEl = document.getElementById("okumaCubugu");
@@ -1135,6 +1264,49 @@
     const zamanBolumuEl = document.getElementById("zamanCizelgesiBolumu");
     const detayKapsayiciEl = document.getElementById("sahsiyetDetayKapsayici");
     const zamanBtnEl = document.getElementById("zamanCizelgesiBtn");
+
+    const DONEM_GRUPLARI = [
+      {
+        id: "islamiyet-oncesi",
+        baslik: "İslamiyet Öncesi Türk Tarihi",
+        anahtarlar: ["İSKİT", "SAKA", "HUN", "GÖKTÜRK", "UYGUR"]
+      },
+      {
+        id: "ilk-turk-islam",
+        baslik: "İlk Türk-İslam Devletleri",
+        anahtarlar: ["KARAHANLI", "GAZNELİ", "HÂREZM", "TÜRK-İSLAM"]
+      },
+      {
+        id: "selcuklu-beylikler",
+        baslik: "Selçuklu ve Beylikler Çağı",
+        anahtarlar: ["SELÇUKLU", "EYYÛBÎ", "ARTUKLU", "BEYLİKLER", "TİMUR"]
+      },
+      {
+        id: "osmanli-kurulus-yukselme",
+        baslik: "Osmanlı Kuruluş ve Yükselme",
+        anahtarlar: ["OSMANLI KURULUŞ", "OSMANLI YÜKSELME", "OSMANLI DÖNEMİ", "OSMANLI & TİMURLU"]
+      },
+      {
+        id: "osmanli-klasik-17yy",
+        baslik: "Osmanlı Klasik Çağ ve 17. yy",
+        anahtarlar: ["OSMANLI KLASİK", "17. YÜZYIL"]
+      },
+      {
+        id: "yakin-cag-cumhuriyet",
+        baslik: "Millî Mücadele ve Cumhuriyet",
+        anahtarlar: ["UYANIŞ", "YAKIN ÇAĞ", "MİLLÎ MÜCADELE", "CUMHURİYET"]
+      }
+    ];
+
+    function donemGrubuBul(kisi) {
+      const d = (kisi.donem || "").toLocaleUpperCase("tr-TR");
+      for (const grup of DONEM_GRUPLARI) {
+        if (grup.anahtarlar.some(a => d.includes(a))) {
+          return grup;
+        }
+      }
+      return { id: "diger", baslik: "Diğer Dönemler" };
+    }
 
     function slugOlustur(metin) {
       if (!metin) return "";
@@ -1375,30 +1547,90 @@
       kok.setProperty("--govde-fontu", tema.govdeFontu || "'Lora', serif");
     }
 
+    function sahsiyetOgesiOlustur(kisi) {
+      const li = document.createElement("li");
+      li.className = "sahsiyet-ogesi" + (seciliKisi && seciliKisi.ad === kisi.ad ? " aktif" : "");
+      li.innerHTML = `
+        <span class="sahsiyet-ogesi-ad">${kisi.ad}</span>
+        <span class="sahsiyet-ogesi-donem">${kisi.donem}</span>
+      `;
+      li.onclick = () => {
+        if (zamanCizelgesiAcik) zamanCizelgesiDurumuAyarla(false);
+        kisiyiSec(kisi);
+      };
+      return li;
+    }
+
     function listeyiCiz() {
       if (!Array.isArray(SAHSIYETLER)) return;
       listeEl.innerHTML = "";
 
       const filtrelenmis = filtrelenmisKisileriGetir();
-      listeSayaciEl.textContent = `${filtrelenmis.length} şahsiyet listeleniyor`;
+      listeSayaciEl.textContent = `${filtrelenmis.length} şahsiyet`;
+      gruplamaBtnEl.textContent = donemGruplamasiAcik ? "Düz Liste" : "Dönemlere Göre";
 
       if (filtrelenmis.length === 0) {
         listeEl.innerHTML = '<li class="bos-uyari">Aramanızla eşleşen şahsiyet bulunamadı.</li>';
         return;
       }
 
+      if (!donemGruplamasiAcik) {
+        filtrelenmis.forEach(kisi => {
+          listeEl.appendChild(sahsiyetOgesiOlustur(kisi));
+        });
+        return;
+      }
+
+      const grupHaritasi = new Map();
+      DONEM_GRUPLARI.forEach(g => grupHaritasi.set(g.id, { ...g, uyeler: [] }));
+
       filtrelenmis.forEach(kisi => {
-        const li = document.createElement("li");
-        li.className = "sahsiyet-ogesi" + (seciliKisi && seciliKisi.ad === kisi.ad ? " aktif" : "");
-        li.innerHTML = `
-          <span class="sahsiyet-ogesi-ad">${kisi.ad}</span>
-          <span class="sahsiyet-ogesi-donem">${kisi.donem}</span>
+        const grup = donemGrubuBul(kisi);
+        if (!grupHaritasi.has(grup.id)) {
+          grupHaritasi.set(grup.id, { ...grup, uyeler: [] });
+        }
+        grupHaritasi.get(grup.id).uyeler.push(kisi);
+      });
+
+      const aramaVarMi = aramaMetni.trim().length > 0;
+
+      grupHaritasi.forEach(grup => {
+        if (grup.uyeler.length === 0) return;
+
+        const grupLi = document.createElement("li");
+        const seciliBuGruptaMi = seciliKisi && grup.uyeler.some(u => u.ad === seciliKisi.ad);
+        const kapaliMi = !aramaVarMi && kapaliGruplar.has(grup.id);
+
+        grupLi.className = "donem-grubu" + (kapaliMi ? " kapali" : "");
+
+        const baslikBtn = document.createElement("button");
+        baslikBtn.type = "button";
+        baslikBtn.className = "donem-grup-baslik" + (seciliBuGruptaMi ? " aktif-grup" : "");
+        baslikBtn.innerHTML = `
+          <span>${grup.baslik}</span>
+          <span class="donem-grup-sag">
+            <span class="donem-grup-sayi">${grup.uyeler.length}</span>
+            <span class="donem-grup-ok">&#9662;</span>
+          </span>
         `;
-        li.onclick = () => {
-          if (zamanCizelgesiAcik) zamanCizelgesiDurumuAyarla(false);
-          kisiyiSec(kisi);
+        baslikBtn.onclick = () => {
+          if (kapaliGruplar.has(grup.id)) {
+            kapaliGruplar.delete(grup.id);
+          } else {
+            kapaliGruplar.add(grup.id);
+          }
+          listeyiCiz();
         };
-        listeEl.appendChild(li);
+
+        const altListe = document.createElement("ul");
+        altListe.className = "donem-grup-icerik";
+        grup.uyeler.forEach(kisi => {
+          altListe.appendChild(sahsiyetOgesiOlustur(kisi));
+        });
+
+        grupLi.appendChild(baslikBtn);
+        grupLi.appendChild(altListe);
+        listeEl.appendChild(grupLi);
       });
     }
 
@@ -1460,6 +1692,11 @@
       if (!kisi) return;
       seciliKisi = kisi;
       temayiUygula(kisi.tema);
+
+      const aktifGrup = donemGrubuBul(kisi);
+      if (aktifGrup && kapaliGruplar.has(aktifGrup.id)) {
+        kapaliGruplar.delete(aktifGrup.id);
+      }
 
       const slug = slugOlustur(kisi.ad);
       if (urlGuncelle && slug) {
@@ -1769,6 +2006,11 @@
         if (zamanCizelgesiAcik) zamanCizelgesiniCiz();
       };
     });
+
+    gruplamaBtnEl.onclick = () => {
+      donemGruplamasiAcik = !donemGruplamasiAcik;
+      listeyiCiz();
+    };
 
     document.querySelectorAll(".sekme-btn").forEach(btn => {
       btn.onclick = () => sekmeyiGoster(btn.dataset.sekme);
