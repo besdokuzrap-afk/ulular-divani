@@ -1776,6 +1776,206 @@
       }
     }
 
+
+    /* ============================================================
+       MÜHÜR / DAMGA, EŞZAMANLILIK, SERGİLER & DEFTER NOTLARI (V5)
+       ============================================================ */
+    .muhur-rozet {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 8px;
+      border: 1.5px solid var(--altin);
+      background: linear-gradient(135deg, var(--vurgu-acik), transparent);
+      color: var(--vurgu-rengi);
+      font-family: 'Cinzel', serif;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .eszamanlilik-seridi {
+      margin-top: 14px;
+      padding: 11px 15px;
+      border-radius: 11px;
+      background-color: var(--arka-plan);
+      border: 1px solid var(--altin-acik);
+      border-left: 4px solid var(--altin);
+      font-size: 0.86rem;
+      color: var(--metin-ana);
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .eszamanlilik-ikon {
+      color: var(--altin);
+      font-size: 1rem;
+      line-height: 1.4;
+      flex-shrink: 0;
+    }
+
+    .eszamanlilik-icerik strong {
+      font-family: 'Cinzel', serif;
+      font-size: 0.76rem;
+      letter-spacing: 0.05em;
+      color: var(--vurgu-rengi);
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .sergi-kartlari-izgara {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .sergi-karti {
+      background-color: var(--kart-rengi);
+      border: 1.5px solid var(--altin-acik);
+      border-top: 4px solid var(--vurgu-rengi);
+      border-radius: 14px;
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+      transition: all 0.22s ease;
+    }
+
+    .sergi-karti:hover {
+      border-color: var(--altin);
+      transform: translateY(-2px);
+    }
+
+    .sergi-ust-etiket {
+      font-size: 0.71rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      color: var(--altin);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .sergi-baslik {
+      font-family: 'Cinzel', serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--metin-ana);
+      margin-bottom: 6px;
+    }
+
+    .sergi-aciklama {
+      font-size: 0.87rem;
+      color: var(--metin-ikincil);
+      line-height: 1.55;
+      margin-bottom: 10px;
+    }
+
+    .sergi-kisiler {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .sekme-icerik-ust-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px dashed var(--kenarlik);
+      flex-wrap: wrap;
+    }
+
+    .metin-ici-arama-kutusu {
+      position: relative;
+      width: 245px;
+    }
+
+    .metin-ici-arama-kutusu input {
+      width: 100%;
+      padding: 6px 30px 6px 12px;
+      border: 1px solid var(--altin-acik);
+      border-radius: 999px;
+      background-color: var(--arka-plan);
+      color: var(--metin-ana);
+      font-family: var(--govde-fontu);
+      font-size: 0.8rem;
+      outline: none;
+    }
+
+    .metin-ici-arama-kutusu input:focus {
+      border-color: var(--altin);
+      box-shadow: 0 0 0 2px var(--altin-acik);
+    }
+
+    .capraz-kavram-link {
+      border-bottom: 1.5px dotted var(--altin);
+      color: var(--vurgu-rengi);
+      font-weight: 600;
+      cursor: pointer;
+      padding: 0 2px;
+      border-radius: 3px;
+      transition: background-color 0.2s ease;
+    }
+
+    .capraz-kavram-link:hover {
+      background-color: var(--vurgu-acik);
+    }
+
+    mark.metin-vurgu {
+      background-color: rgba(212, 175, 106, 0.38);
+      color: inherit;
+      padding: 1px 3px;
+      border-radius: 3px;
+    }
+
+    .defter-not-alani {
+      width: 100%;
+      min-height: 76px;
+      margin-top: 8px;
+      padding: 9px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--altin-acik);
+      background-color: var(--arka-plan);
+      color: var(--metin-ana);
+      font-family: var(--govde-fontu);
+      font-size: 0.84rem;
+      line-height: 1.5;
+      resize: vertical;
+      outline: none;
+    }
+
+    .defter-not-alani:focus {
+      border-color: var(--vurgu-rengi);
+    }
+
+    .defter-not-etiket {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--altin);
+      margin-top: 8px;
+      display: block;
+    }
+
+    @media print {
+      .sekme-icerik-ust-bar,
+      .eszamanlilik-seridi {
+        box-shadow: none !important;
+      }
+      .sekme-icerik-ust-bar {
+        display: none !important;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -1844,6 +2044,9 @@
 
         <h2 class="vitrin-bolum-baslik">&#10022; Divan Vitrini: Seçkin Şahsiyetler</h2>
         <div class="secme-sahsiyetler-izgara" id="secmeSahsiyetlerIzgara"></div>
+
+        <h2 class="vitrin-bolum-baslik">&#10022; Küratörlü Tematik Sergiler</h2>
+        <div class="sergi-kartlari-izgara" id="sergiKartlariIzgara"></div>
 
         <h2 class="vitrin-bolum-baslik">&#10022; Dönemlere Göre Divan Dağılımı</h2>
         <div class="donem-dagilim-karti" id="donemDagilimKarti">
@@ -2057,6 +2260,7 @@
 
           <div class="kahraman-metin">
             <div class="ust-etiketler">
+              <span class="muhur-rozet" id="kisiMuhurRozet"></span>
               <span class="donem-etiketi" id="kisiDonem"></span>
               <span class="unvan-etiketi" id="kisiUnvan"></span>
               <span class="okuma-suresi-rozet" id="okumaSuresiRozet"></span>
@@ -2084,6 +2288,13 @@
                 <span class="muze-kunye-deger" id="kunyeKaynakSayisi"></span>
               </div>
             </div>
+            <div class="eszamanlilik-seridi" id="eszamanlilikSeridi">
+              <span class="eszamanlilik-ikon">&#9203;</span>
+              <div class="eszamanlilik-icerik">
+                <strong>TARİHÎ EŞZAMANLILIK &amp; DÜNYA BAĞLAMI</strong>
+                <span id="eszamanlilikMetni"></span>
+              </div>
+            </div>
             <div class="dijital-arsiv-seridi" id="dijitalArsivSeridi"></div>
           </div>
 
@@ -2099,7 +2310,16 @@
           <button class="sekme-btn" data-sekme="sozleri">Sözleri</button>
         </nav>
 
-        <section class="sekme-icerik tezhip-kose-sus" id="sekmeIcerik"></section>
+        <section class="sekme-icerik tezhip-kose-sus" id="sekmeIcerikKapsayici">
+          <div class="sekme-icerik-ust-bar">
+            <span class="liste-sayaci" id="sekmeBilgiNotu">Kavramların üzerine tıklayarak sözlük maddesine geçebilirsiniz</span>
+            <div class="metin-ici-arama-kutusu">
+              <input type="text" id="metinIciAraGirdisi" placeholder="Metin içinde bul &amp; vurgula..." autocomplete="off">
+              <span class="arama-ikon">&#128269;</span>
+            </div>
+          </div>
+          <div id="sekmeIcerik"></div>
+        </section>
 
         <section class="kaynakca-bolumu" id="kaynakcaBolumu">
           <div class="kaynakca-ust">
@@ -2180,7 +2400,10 @@
     const kapaliGruplar = new Set();
 
     const DEFTER_STORAGE_KEY = "ulular_divani_defter_v1";
+    const DEFTER_NOTLAR_KEY = "ulular_divani_notlar_v1";
     let arastirmaDefteri = new Set(JSON.parse(localStorage.getItem(DEFTER_STORAGE_KEY) || "[]"));
+    let arastirmaNotlari = JSON.parse(localStorage.getItem(DEFTER_NOTLAR_KEY) || "{}");
+    let metinIciArama = "";
 
     const listeEl = document.getElementById("sahsiyetListesi");
     const listeSayaciEl = document.getElementById("listeSayaci");
@@ -2278,6 +2501,57 @@
         };
         vitrinEl.appendChild(kart);
       });
+
+      const sergiIzgaraEl = document.getElementById("sergiKartlariIzgara");
+      if (sergiIzgaraEl) {
+        const KURATORLU_SERGILER = [
+          {
+            etiket: "Küratörlü Koleksiyon I",
+            baslik: "Devlet Kurucuları ve Cihan Nizamı",
+            aciklama: "Bozkır kağanlıklarından üç kıtaya yayılan imparatorluklara devlet teşkilatı kuran kurucu irade.",
+            kisiler: ["Mete Han", "Bumin Kağan", "Sultan Alparslan", "Osman Gazi", "Fatih Sultan Mehmed", "Mustafa Kemal Atatürk"]
+          },
+          {
+            etiket: "Küratörlü Koleksiyon II",
+            baslik: "Bilim, Rasathane ve Mühendislik Dehaları",
+            aciklama: "Matematik, tıp, astronomi, sibernetik ve haritacılıkta insanlık mirasına yön veren bilginler.",
+            kisiler: ["Hârizmî", "Bîrûnî", "İbn-i Sînâ", "Cezerî", "Uluğ Bey", "Ali Kuşçu", "Pîrî Reis", "Cahit Arf"]
+          },
+          {
+            etiket: "Küratörlü Koleksiyon III",
+            baslik: "Kalemi ve Sözüyle Çağ Açanlar",
+            aciklama: "Türkçenin bilim, edebiyat ve irfan dili olmasını sağlayan şair, sözlükçü ve mütefekkirler.",
+            kisiler: ["Bilge Kağan", "Yusuf Has Hacib", "Kâşgarlı Mahmud", "Mevlânâ Celâleddîn-i Rûmî", "Yunus Emre", "Ali Şîr Nevâî", "Mehmet Âkif Ersoy"]
+          }
+        ];
+
+        sergiIzgaraEl.innerHTML = "";
+        KURATORLU_SERGILER.forEach(sergi => {
+          const kart = document.createElement("article");
+          kart.className = "sergi-karti";
+          const kisilerHtml = sergi.kisiler.map(ad =>
+            `<button type="button" class="rota-durak-btn" data-sergi-kisi="${ad}">${ad}</button>`
+          ).join("");
+          kart.innerHTML = `
+            <div>
+              <div class="sergi-ust-etiket">${sergi.etiket}</div>
+              <h3 class="sergi-baslik">${sergi.baslik}</h3>
+              <p class="sergi-aciklama">${sergi.aciklama}</p>
+            </div>
+            <div class="sergi-kisiler">${kisilerHtml}</div>
+          `;
+          kart.querySelectorAll("[data-sergi-kisi]").forEach(btn => {
+            btn.onclick = () => {
+              const hedef = SAHSIYETLER.find(k => k.ad === btn.dataset.sergiKisi);
+              if (hedef) {
+                gorunumDegistir("detay");
+                kisiyiSec(hedef, true, true);
+              }
+            };
+          });
+          sergiIzgaraEl.appendChild(kart);
+        });
+      }
     }
 
     function akilliKutuphaneHedefiUret(hamKunye) {
@@ -2411,7 +2685,9 @@
       if (kayitliKisiler.length === 0) return "";
       const rapor = kayitliKisiler.map(k => {
         const kaynaklar = (k.kaynakca || []).map(kay => `  - ${kunyeDonustur(kay, "ISNAD")}`).join("\n");
-        return `### ${k.ad} (${k.donem})\n${k.altBaslik}\nKaynakça (İSNAD 2):\n${kaynaklar}`;
+        const kisiselNot = (arastirmaNotlari[k.ad] || "").trim();
+        const notSatiri = kisiselNot ? `\nAraştırmacı Notu:\n  ${kisiselNot}` : "";
+        return `### ${k.ad} (${k.donem})\n${k.altBaslik}${notSatiri}\nKaynakça (İSNAD 2):\n${kaynaklar}`;
       }).join("\n\n");
       return `ULULAR DİVANI — KİŞİSEL ARAŞTIRMA RAPORU\nTarih: 8 Aralık 2026\n\n${rapor}\n`;
     }
@@ -2449,17 +2725,25 @@
       kayitliKisiler.forEach(kisi => {
         const kart = document.createElement("div");
         kart.className = "defter-karti";
+        const mevcutNot = arastirmaNotlari[kisi.ad] || "";
         kart.innerHTML = `
           <div>
             <span class="sehir-kisi-donem">${kisi.donem}</span>
             <h3 class="sehir-kisi-ad">${kisi.ad}</h3>
             <p class="sehir-kisi-unvan">${kisi.altBaslik}</p>
+            <label class="defter-not-etiket">Çalışma / Tez Notunuz (Otomatik Kaydedilir):</label>
+            <textarea class="defter-not-alani" data-not-kisi="${kisi.ad}" placeholder="Bu şahsiyetle ilgili alıntı, sayfa numarası veya araştırma notunuzu yazın...">${mevcutNot}</textarea>
           </div>
           <div class="defter-kart-alt">
             <button type="button" class="kopyala-btn png-btn" data-ac="${kisi.ad}">Portreyi Aç &rarr;</button>
             <button type="button" class="kopyala-btn" data-sil="${kisi.ad}">Listeden Çıkar</button>
           </div>
         `;
+
+        kart.querySelector("[data-not-kisi]").addEventListener("input", e => {
+          arastirmaNotlari[kisi.ad] = e.target.value;
+          localStorage.setItem(DEFTER_NOTLAR_KEY, JSON.stringify(arastirmaNotlari));
+        });
 
         kart.querySelector("[data-ac]").onclick = () => {
           gorunumDegistir("detay");
@@ -3275,6 +3559,32 @@
       const dakika = Math.max(2, Math.round(kelimeSayisi / 190));
       return `~${dakika} dk okuma (${kelimeSayisi} kelime)`;
     }
+    function donemMuhurVeEszamanlilikUret(kisi) {
+      const d = (kisi.donem || "").toLocaleUpperCase("tr-TR");
+      const krono = kronolojiBilgisiCikar(kisi);
+      const yil = krono.siraYili;
+
+      let muhur = "❖ DİVAN MÜHRÜ";
+      if (d.includes("İSKİT") || d.includes("SAKA") || d.includes("HUN")) muhur = "𐰀 BOZKIR TAMGASI";
+      else if (d.includes("GÖKTÜRK") || d.includes("UYGUR")) muhur = "𐱅𐰇𐰼𐰰 KÖK TAMGA";
+      else if (d.includes("KARAHANLI") || d.includes("GAZNELİ") || d.includes("TÜRK-İSLAM")) muhur = "❖ HİKMET MÜHRÜ";
+      else if (d.includes("SELÇUKLU") || d.includes("EYYÛBÎ") || d.includes("ARTUKLU")) muhur = "۞ ÇİFT BAŞLI KARTAL";
+      else if (d.includes("TİMUR")) muhur = "❖ SEMERKANT RASADI";
+      else if (d.includes("OSMANLI")) muhur = "❧ TUĞRA-YI HÜMÂYÛN";
+      else if (d.includes("CUMHURİYET") || d.includes("MİLLÎ") || d.includes("UYANIŞ")) muhur = "★ İSTİKLÂL MÜHRÜ";
+
+      let baglam = "Avrasya ve Akdeniz havzasında ticaret yolları, ilim merkezleri ve devlet teşkilatlarının yeniden şekillendiği dönem.";
+      if (yil < 0) baglam = "Antik Yunan'da klasik felsefe ve tarih yazıcılığı (Herodotos), Çin'de Savaşan Beylikler ve Han Hanedanı dönemleriyle eşzamanlı.";
+      else if (yil >= 300 && yil < 600) baglam = "Batı Roma İmparatorluğu'nun çözülüşü ve Avrupa'da Kavimler Göçü'nün siyasi haritayı yeniden çizdiği çağ.";
+      else if (yil >= 600 && yil < 900) baglam = "İslam medeniyetinin doğuşu, Emevî-Abbasî tercüme hareketleri ve Tang Hanedanı ile İpek Yolu rekabeti dönemi.";
+      else if (yil >= 900 && yil < 1100) baglam = "İslam dünyasında bilim ve felsefenin altın çağı; Karahanlı, Gazneli ve Büyük Selçuklu yükselişiyle eşzamanlı.";
+      else if (yil >= 1100 && yil < 1300) baglam = "Haçlı Seferleri ve Moğol istilaları karşısında Anadolu'nun bir ilim, irfan ve ticaret yurdu olarak inşası.";
+      else if (yil >= 1300 && yil < 1500) baglam = "Avrupa'da Erken Rönesans başlarken Timur Rönesansı (Semerkant) ve Osmanlı'nın cihan devletine dönüşüm çağı.";
+      else if (yil >= 1500 && yil < 1700) baglam = "Coğrafi Keşifler ve Bilimsel Devrim çağında Akdeniz ve Avrasya'da Osmanlı klasik medeniyetinin zirvesi.";
+      else if (yil >= 1850) baglam = "Sanayi ve teknoloji çağında imparatorlukların çözülüşü, modernleşme arayışları ve millî egemenlik hareketleri.";
+
+      return { muhur, baglam };
+    }
     function kisiyiSec(kisi, kaydir = true, urlGuncelle = true) {
       if (!kisi) return;
       seciliKisi = kisi;
@@ -3289,6 +3599,9 @@
       document.title = `${kisi.ad} | Ulular Divanı`;
 
       document.getElementById("donemFiligrani").innerHTML = donemFiligraniUret(kisi.donem);
+      const muhurVeBaglam = donemMuhurVeEszamanlilikUret(kisi);
+      document.getElementById("kisiMuhurRozet").textContent = muhurVeBaglam.muhur;
+      document.getElementById("eszamanlilikMetni").textContent = muhurVeBaglam.baglam;
       document.getElementById("kisiDonem").textContent = kisi.donem || "";
       document.getElementById("kisiUnvan").textContent = kisi.unvan || "";
       document.getElementById("okumaSuresiRozet").textContent = okumaSuresiHesapla(kisi);
@@ -3470,6 +3783,64 @@
       bildirimGoster("Söz kartı PNG olarak indirildi");
     }
 
+    function kacisHtml(metin) {
+      return (metin || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function zenginParagrafOlustur(metin) {
+      const p = document.createElement("p");
+      let html = kacisHtml(metin);
+
+      // 1) Tarihsel Kavramlar Sözlüğü terimlerini çapraz bağlantı yap
+      const kavramListesi = [
+        { anahtar: "Töre", terim: "Töre" },
+        { anahtar: "Kut İnancı", terim: "Kut İnancı" },
+        { anahtar: "İkili Devlet Teşkilatı", terim: "İkili Devlet Teşkilatı" },
+        { anahtar: "Onluk Ordu Sistemi", terim: "Onluk Ordu Sistemi" },
+        { anahtar: "Orhun Yazıtları", terim: "Bengü Taş (Orhun Yazıtları)" },
+        { anahtar: "Beytülhikme", terim: "Beytülhikme (Bilgelik Evi)" },
+        { anahtar: "El-Medînetü'l-Fâzıla", terim: "El-Medînetü'l-Fâzıla (Erdemli Şehir)" },
+        { anahtar: "İkta", terim: "İkta Sistemi" },
+        { anahtar: "Nizamiye Medreseleri", terim: "Nizamiye Medreseleri" },
+        { anahtar: "Kervansaray", terim: "Kervansaray (Ribat)" },
+        { anahtar: "Sibernetik", terim: "Sibernetik & Otomasyon" },
+        { anahtar: "Ahîlik", terim: "Ahîlik Teşkilatı" },
+        { anahtar: "İstimâlet", terim: "İstimâlet Siyaseti" },
+        { anahtar: "Tımar Sistemi", terim: "Tımar Sistemi & Yeniçeri Ocağı" },
+        { anahtar: "Sahn-ı Semân", terim: "Sahn-ı Semân Medreseleri" },
+        { anahtar: "Kanunnâme-i Âl-i Osman", terim: "Kanunnâme-i Âl-i Osman" },
+        { anahtar: "Usûl-i Cedîd", terim: "Usûl-i Cedîd (Yeni Yöntem)" }
+      ];
+
+      kavramListesi.forEach(item => {
+        const regex = new RegExp(`(${item.anahtar.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, "i");
+        if (regex.test(html)) {
+          html = html.replace(regex, `<span class="capraz-kavram-link" data-sozluk-terim="${item.terim}" title="Kavramlar Sözlüğünde Aç">$1</span>`);
+        }
+      });
+
+      // 2) Metin içi hızlı arama vurgusu
+      const vurguAranan = metinIciArama.trim();
+      if (vurguAranan.length >= 2) {
+        const guvenliAranan = kacisHtml(vurguAranan).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const vurguRegex = new RegExp(`(${guvenliAranan})(?![^<]*>)`, "gi");
+        html = html.replace(vurguRegex, `<mark class="metin-vurgu">$1</mark>`);
+      }
+
+      p.innerHTML = html;
+      p.querySelectorAll("[data-sozluk-terim]").forEach(el => {
+        el.onclick = () => {
+          sozlukAramaMetni = el.dataset.sozlukTerim.split("(")[0].trim();
+          document.getElementById("sozlukAramaGirdisi").value = sozlukAramaMetni;
+          gorunumDegistir("sozluk");
+        };
+      });
+      return p;
+    }
     function sekmeyiGoster(sekmeAdi) {
       aktifSekme = sekmeAdi;
       document.querySelectorAll(".sekme-btn").forEach(btn => btn.classList.toggle("aktif", btn.dataset.sekme === sekmeAdi));
@@ -3479,9 +3850,7 @@
 
       if (sekmeAdi === "biyografi") {
         (seciliKisi.biyografi || []).forEach(paragraf => {
-          const p = document.createElement("p");
-          p.textContent = paragraf;
-          sekmeIcerikEl.appendChild(p);
+          sekmeIcerikEl.appendChild(zenginParagrafOlustur(paragraf));
         });
 
         if (seciliKisi.sahneGorsel || seciliKisi.varsayilanSahne) {
@@ -3503,9 +3872,7 @@
         }
       } else if (sekmeAdi === "dusunceleri") {
         (seciliKisi.dusunceleri || []).forEach(paragraf => {
-          const p = document.createElement("p");
-          p.textContent = paragraf;
-          sekmeIcerikEl.appendChild(p);
+          sekmeIcerikEl.appendChild(zenginParagrafOlustur(paragraf));
         });
       } else if (sekmeAdi === "eserleri") {
         (seciliKisi.eserleri || []).forEach((eser, idx) => {
@@ -3810,6 +4177,11 @@
     document.getElementById("altbilgiRehberBtn").onclick = () => {
       gorunumDegistir("rehber");
     };
+
+    document.getElementById("metinIciAraGirdisi").addEventListener("input", e => {
+      metinIciArama = e.target.value;
+      if (seciliKisi) sekmeyiGoster(aktifSekme);
+    });
   </script>
 </body>
 </html>
