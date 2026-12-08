@@ -1353,13 +1353,126 @@
     .bos-uyari { padding: 16px; color: var(--metin-ikincil); font-size: 0.92rem; text-align: center; }
 
     @media print {
-      body::before, .okuma-cubugu-kapsayici, .ust-baslik, .sol-panel, .defter-ekle-btn,
-      .dijital-arsiv-seridi, .sekme-cubugu, .kaynakca-ust-butonlar, .kaynakca-araclar,
-      .atif-sekme-satiri, #sayfaAtifKopyalaBtn, .ayni-donem-bolumu, .gezinme-cubugu,
-      .bildirim-kutusu { display: none !important; }
-      body { background: #FFFFFF !important; color: #111111 !important; }
-      .icerik-alani { padding: 0 !important; max-width: 100% !important; }
-      .kahraman-bolumu, .kaynakca-bolumu, .sayfa-atif-bolumu { box-shadow: none !important; border: 1px solid #CCCCCC !important; break-inside: avoid; }
+      @page {
+        size: A4 portrait;
+        margin: 14mm 14mm;
+      }
+
+      body::before,
+      .okuma-cubugu-kapsayici,
+      .ust-baslik,
+      .sol-panel,
+      .donem-filigrani,
+      .defter-ekle-btn,
+      .dijital-arsiv-seridi,
+      .sekme-cubugu,
+      .kaynakca-ust-butonlar,
+      .kaynakca-araclar,
+      .atif-sekme-satiri,
+      #sayfaAtifKopyalaBtn,
+      .ayni-donem-bolumu,
+      .gezinme-cubugu,
+      .bildirim-kutusu {
+        display: none !important;
+      }
+
+      html, body {
+        background: #FFFFFF !important;
+        color: #1A1816 !important;
+        height: auto !important;
+        overflow: visible !important;
+        width: 100% !important;
+      }
+
+      .ana-kapsayici,
+      .icerik-alani,
+      #sahsiyetDetayKapsayici,
+      .sekme-icerik,
+      .kahraman-metin {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: visible !important;
+      }
+
+      .kahraman-bolumu {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        gap: 20px !important;
+        padding: 18px 20px !important;
+        margin-bottom: 18px !important;
+        background: #FFFFFF !important;
+        border: 1.5px solid #B88B4A !important;
+        border-radius: 10px !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+
+      .kahraman-bolumu::before,
+      .kahraman-bolumu::after {
+        display: none !important;
+      }
+
+      .kisi-baslik {
+        font-size: 1.85rem !important;
+        color: #1A1816 !important;
+      }
+
+      .portre-cerceve {
+        width: 125px !important;
+        min-width: 125px !important;
+        height: 162px !important;
+        border-radius: 65px 65px 10px 10px !important;
+        box-shadow: none !important;
+      }
+
+      .sekme-icerik p {
+        font-size: 10.5pt !important;
+        line-height: 1.62 !important;
+        text-align: left !important;
+        color: #1A1816 !important;
+        margin-bottom: 10px !important;
+        orphans: 3;
+        widows: 3;
+      }
+
+      .sekme-icerik p:first-of-type::first-letter {
+        float: none !important;
+        font-size: inherit !important;
+        font-weight: 700 !important;
+        padding: 0 !important;
+        color: #8B1E24 !important;
+      }
+
+      .sahne-karti {
+        margin-top: 14px !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+
+      .sahne-karti img {
+        max-height: 190px !important;
+      }
+
+      .kaynakca-bolumu,
+      .sayfa-atif-bolumu {
+        margin-top: 18px !important;
+        padding: 14px 16px !important;
+        background: #FFFFFF !important;
+        border: 1px solid #C8B99E !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+
+      .kaynakca-ogesi {
+        background: #FAF8F4 !important;
+        padding: 8px 10px !important;
+        break-inside: avoid;
+      }
     }
 
     @media (max-width: 860px) {
