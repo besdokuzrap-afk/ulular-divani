@@ -1683,6 +1683,99 @@
       }
     }
 
+
+    /* ============================================================
+       DÖNEM PALETLERİ, ÇİFT CEDVEL TEZHİP & DİVAN ALT BİLGİSİ
+       ============================================================ */
+    body.donem-bozkir {
+      --vurgu-rengi: #1D6356;
+      --vurgu-acik: rgba(29, 99, 86, 0.11);
+      --altin: #C49A45;
+      --altin-acik: rgba(196, 154, 69, 0.28);
+    }
+
+    body.donem-selcuklu {
+      --vurgu-rengi: #1B4965;
+      --vurgu-acik: rgba(27, 73, 101, 0.11);
+      --altin: #C59B47;
+      --altin-acik: rgba(197, 155, 71, 0.28);
+    }
+
+    body.donem-osmanli {
+      --vurgu-rengi: #8B1E24;
+      --vurgu-acik: rgba(139, 30, 36, 0.11);
+      --altin: #B88B4A;
+      --altin-acik: rgba(184, 139, 74, 0.26);
+    }
+
+    body.donem-cumhuriyet {
+      --vurgu-rengi: #2B3A67;
+      --vurgu-acik: rgba(43, 58, 103, 0.10);
+      --altin: #B58938;
+      --altin-acik: rgba(181, 137, 56, 0.25);
+    }
+
+    .okuma-suresi-rozet {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background-color: var(--arka-plan);
+      color: var(--metin-ikincil);
+      border: 1px solid var(--kenarlik);
+    }
+
+    .divan-altbilgi {
+      margin-top: 48px;
+      padding: 24px 28px;
+      background-color: var(--kart-rengi);
+      border: 1.5px solid var(--altin-acik);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.03);
+    }
+
+    .divan-altbilgi-sol {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .divan-altbilgi-baslik {
+      font-family: 'Cinzel', serif;
+      font-size: 0.96rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--vurgu-rengi);
+    }
+
+    .divan-altbilgi-not {
+      font-size: 0.82rem;
+      color: var(--metin-ikincil);
+      font-style: italic;
+    }
+
+    .divan-altbilgi-sag {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    @media print {
+      .divan-altbilgi,
+      .okuma-suresi-rozet {
+        display: none !important;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -1966,6 +2059,7 @@
             <div class="ust-etiketler">
               <span class="donem-etiketi" id="kisiDonem"></span>
               <span class="unvan-etiketi" id="kisiUnvan"></span>
+              <span class="okuma-suresi-rozet" id="okumaSuresiRozet"></span>
               <button type="button" class="defter-ekle-btn" id="defterEkleBtn" title="Bu şahsiyeti kişisel araştırma defterine ekle/çıkar">&#9734; Deftere Ekle</button>
               <button type="button" class="defter-ekle-btn" id="yazdirBtn" title="Bu şahsiyet fişini yazdır veya PDF olarak kaydet">&#128424; Fişi Yazdır / PDF</button>
             </div>
@@ -2049,6 +2143,17 @@
           </button>
         </nav>
       </div>
+
+      <footer class="divan-altbilgi" id="divanAltbilgi">
+        <div class="divan-altbilgi-sol">
+          <div class="divan-altbilgi-baslik">ULULAR DİVANI • TÜRK TARİHİ VE MEDENİYET ARŞİVİ</div>
+          <div class="divan-altbilgi-not">Akademik başvuru, İSNAD 2 / APA 7 / Chicago atıf ve çok katmanlı tarih coğrafyası rehberi</div>
+        </div>
+        <div class="divan-altbilgi-sag">
+          <button type="button" class="kopyala-btn" id="altbilgiAnaSayfaBtn">Divan Ana Sayfası</button>
+          <button type="button" class="kopyala-btn" id="altbilgiRehberBtn">Araştırma Rehberi</button>
+        </div>
+      </footer>
     </main>
   </div>
 
@@ -3146,10 +3251,35 @@
       document.getElementById("sonrakiKisiBtn").onclick = () => kisiyiSec(sonraki);
     }
 
+    function donemPaletSinifiUygula(donemMetni) {
+      document.body.classList.remove("donem-bozkir", "donem-selcuklu", "donem-osmanli", "donem-cumhuriyet");
+      const d = (donemMetni || "").toLocaleUpperCase("tr-TR");
+      if (d.includes("İSKİT") || d.includes("SAKA") || d.includes("HUN") || d.includes("GÖKTÜRK") || d.includes("UYGUR") || d.includes("İSLAMİYET ÖNCESİ")) {
+        document.body.classList.add("donem-bozkir");
+      } else if (d.includes("CUMHURİYET") || d.includes("MİLLÎ MÜCADELE") || d.includes("YAKIN ÇAĞ") || d.includes("UYANIŞ")) {
+        document.body.classList.add("donem-cumhuriyet");
+      } else if (d.includes("OSMANLI")) {
+        document.body.classList.add("donem-osmanli");
+      } else {
+        document.body.classList.add("donem-selcuklu");
+      }
+    }
+
+    function okumaSuresiHesapla(kisi) {
+      const metinler = [
+        ...(kisi.biyografi || []),
+        ...(kisi.dusunceleri || []),
+        ...(kisi.eserleri || []).map(e => `${e.baslik} ${e.aciklama}`)
+      ];
+      const kelimeSayisi = metinler.join(" ").trim().split(/\s+/).filter(Boolean).length;
+      const dakika = Math.max(2, Math.round(kelimeSayisi / 190));
+      return `~${dakika} dk okuma (${kelimeSayisi} kelime)`;
+    }
     function kisiyiSec(kisi, kaydir = true, urlGuncelle = true) {
       if (!kisi) return;
       seciliKisi = kisi;
       temayiUygula(kisi.tema);
+      donemPaletSinifiUygula(kisi.donem);
 
       const aktifGrup = donemGrubuBul(kisi);
       if (aktifGrup && kapaliGruplar.has(aktifGrup.id)) kapaliGruplar.delete(aktifGrup.id);
@@ -3161,6 +3291,7 @@
       document.getElementById("donemFiligrani").innerHTML = donemFiligraniUret(kisi.donem);
       document.getElementById("kisiDonem").textContent = kisi.donem || "";
       document.getElementById("kisiUnvan").textContent = kisi.unvan || "";
+      document.getElementById("okumaSuresiRozet").textContent = okumaSuresiHesapla(kisi);
       document.getElementById("kisiAd").textContent = kisi.ad || "";
       document.getElementById("kisiAltBaslik").textContent = kisi.altBaslik || "";
       document.getElementById("kisiAnaSoz").textContent = kisi.anaSoz ? `“${kisi.anaSoz}”` : "";
@@ -3670,6 +3801,15 @@
       if (hashKisi) { gorunumDegistir("detay"); kisiyiSec(hashKisi, false, false); }
       else { seciliKisi = SAHSIYETLER[0]; listeyiCiz(); gorunumDegistir("ana-sayfa"); }
     }
+
+    document.getElementById("altbilgiAnaSayfaBtn").onclick = () => {
+      window.location.hash = "ana-sayfa";
+      gorunumDegistir("ana-sayfa");
+    };
+
+    document.getElementById("altbilgiRehberBtn").onclick = () => {
+      gorunumDegistir("rehber");
+    };
   </script>
 </body>
 </html>
