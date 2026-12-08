@@ -1498,6 +1498,191 @@
       .gezinme-kart.sonraki { text-align: left; }
       .zaman-karti { flex-direction: column; align-items: flex-start; }
     }
+
+    /* ============================================================
+       MÜZE KÜNYE KARTI, TEZHİP ÇERÇEVELERİ & DÖNEM DAĞILIMI
+       ============================================================ */
+    .muze-kunye-kutusu {
+      margin-top: 16px;
+      background-color: var(--arka-plan);
+      border: 1px solid var(--altin-acik);
+      border-radius: 12px;
+      padding: 14px 16px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px 16px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .muze-kunye-satir {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding: 4px 0;
+      border-bottom: 1px dashed var(--kenarlik);
+    }
+
+    .muze-kunye-etiket {
+      font-family: 'Cinzel', serif;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--altin);
+      text-transform: uppercase;
+    }
+
+    .muze-kunye-deger {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--metin-ana);
+      line-height: 1.45;
+    }
+
+    .tezhip-kose-sus {
+      position: relative;
+      background-color: var(--kart-rengi);
+      border: 1.5px solid var(--altin-acik);
+      border-radius: 16px;
+      padding: 24px 26px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.045);
+    }
+
+    .tezhip-kose-sus::before {
+      content: "❖";
+      position: absolute;
+      top: -11px;
+      left: 22px;
+      background-color: var(--kart-rengi);
+      color: var(--altin);
+      padding: 0 8px;
+      font-size: 0.9rem;
+    }
+
+    .tezhip-kose-sus::after {
+      content: "❖";
+      position: absolute;
+      bottom: -11px;
+      right: 22px;
+      background-color: var(--kart-rengi);
+      color: var(--altin);
+      padding: 0 8px;
+      font-size: 0.9rem;
+    }
+
+    .eser-meta-satir {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 10px;
+      align-items: center;
+    }
+
+    .eser-onem-rozet {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background-color: var(--vurgu-acik);
+      color: var(--vurgu-rengi);
+      border: 1px solid var(--altin-acik);
+    }
+
+    .soz-baglam-notu {
+      font-style: normal;
+      font-size: 0.84rem;
+      color: var(--metin-ikincil);
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--kenarlik);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .soz-baglam-notu::before {
+      content: "✦";
+      color: var(--altin);
+      font-size: 0.8rem;
+      flex-shrink: 0;
+    }
+
+    .donem-dagilim-karti {
+      background-color: var(--kart-rengi);
+      border: 1.5px solid var(--altin-acik);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 32px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+    }
+
+    .donem-cubuk-liste {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .donem-cubuk-satir {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+    }
+
+    .donem-cubuk-ust {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--metin-ana);
+    }
+
+    .donem-cubuk-ad {
+      font-family: 'Cinzel', serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .donem-cubuk-sayilar {
+      font-size: 0.78rem;
+      color: var(--vurgu-rengi);
+      font-weight: 700;
+    }
+
+    .donem-cubuk-ray {
+      width: 100%;
+      height: 8px;
+      background-color: var(--arka-plan);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--kenarlik);
+    }
+
+    .donem-cubuk-dolgu {
+      height: 100%;
+      background: linear-gradient(90deg, var(--altin), var(--vurgu-rengi));
+      border-radius: 999px;
+      transition: width 0.4s ease;
+    }
+
+    @media (max-width: 860px) {
+      .muze-kunye-kutusu {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media print {
+      .muze-kunye-kutusu,
+      .tezhip-kose-sus,
+      .donem-dagilim-karti {
+        box-shadow: none !important;
+      }
+      .soz-baglam-notu::before {
+        display: none !important;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -1566,6 +1751,11 @@
 
         <h2 class="vitrin-bolum-baslik">&#10022; Divan Vitrini: Seçkin Şahsiyetler</h2>
         <div class="secme-sahsiyetler-izgara" id="secmeSahsiyetlerIzgara"></div>
+
+        <h2 class="vitrin-bolum-baslik">&#10022; Dönemlere Göre Divan Dağılımı</h2>
+        <div class="donem-dagilim-karti" id="donemDagilimKarti">
+          <div class="donem-cubuk-liste" id="donemCubukListe"></div>
+        </div>
 
         <h2 class="vitrin-bolum-baslik">&#10022; Keşif ve Araştırma Kapıları</h2>
         <div class="modul-kapilari-izgara">
@@ -1782,6 +1972,24 @@
             <h1 class="kisi-baslik" id="kisiAd"></h1>
             <p class="kisi-alt-baslik" id="kisiAltBaslik"></p>
             <blockquote class="ana-soz-kutusu" id="kisiAnaSoz"></blockquote>
+            <div class="muze-kunye-kutusu" id="muzeKunyeKutusu">
+              <div class="muze-kunye-satir">
+                <span class="muze-kunye-etiket">Tarihî Dönem &amp; Kronoloji</span>
+                <span class="muze-kunye-deger" id="kunyeKronoloji"></span>
+              </div>
+              <div class="muze-kunye-satir">
+                <span class="muze-kunye-etiket">Sınıflandırma</span>
+                <span class="muze-kunye-deger" id="kunyeKategori"></span>
+              </div>
+              <div class="muze-kunye-satir">
+                <span class="muze-kunye-etiket">Öne Çıkan Eser / Miras</span>
+                <span class="muze-kunye-deger" id="kunyeBasEser"></span>
+              </div>
+              <div class="muze-kunye-satir">
+                <span class="muze-kunye-etiket">Kaynakça Hacmi</span>
+                <span class="muze-kunye-deger" id="kunyeKaynakSayisi"></span>
+              </div>
+            </div>
             <div class="dijital-arsiv-seridi" id="dijitalArsivSeridi"></div>
           </div>
 
@@ -1797,7 +2005,7 @@
           <button class="sekme-btn" data-sekme="sozleri">Sözleri</button>
         </nav>
 
-        <section class="sekme-icerik" id="sekmeIcerik"></section>
+        <section class="sekme-icerik tezhip-kose-sus" id="sekmeIcerik"></section>
 
         <section class="kaynakca-bolumu" id="kaynakcaBolumu">
           <div class="kaynakca-ust">
@@ -1909,6 +2117,40 @@
         <div class="istatistik-kutu"><span class="istatistik-sayi">14</span><span class="istatistik-etiket">Medeniyet Merkezi</span></div>
         <div class="istatistik-kutu"><span class="istatistik-sayi">${toplamKaynak}</span><span class="istatistik-etiket">Akademik Kaynakça</span></div>
       `;
+
+      const cubukListeEl = document.getElementById("donemCubukListe");
+      if (cubukListeEl) {
+        cubukListeEl.innerHTML = "";
+        const gruplar = DONEM_GRUPLARI.map(g => {
+          const uyeler = SAHSIYETLER.filter(k => donemGrubuBul(k).id === g.id);
+          return { ...g, uyeler };
+        }).filter(g => g.uyeler.length > 0);
+
+        const maxSayi = Math.max(...gruplar.map(g => g.uyeler.length), 1);
+
+        gruplar.forEach(g => {
+          const yuzde = Math.round((g.uyeler.length / maxSayi) * 100);
+          const satir = document.createElement("div");
+          satir.className = "donem-cubuk-satir";
+          satir.title = `${g.baslik} şahsiyetlerini görüntülemek için tıkla`;
+          satir.innerHTML = `
+            <div class="donem-cubuk-ust">
+              <span class="donem-cubuk-ad">${g.baslik}</span>
+              <span class="donem-cubuk-sayilar">${g.uyeler.length} Şahsiyet</span>
+            </div>
+            <div class="donem-cubuk-ray">
+              <div class="donem-cubuk-dolgu" style="width: ${yuzde}%;"></div>
+            </div>
+          `;
+          satir.onclick = () => {
+            kapaliGruplar.delete(g.id);
+            donemGruplamasiAcik = true;
+            gorunumDegistir("detay");
+            kisiyiSec(g.uyeler[0], true, true);
+          };
+          cubukListeEl.appendChild(satir);
+        });
+      }
 
       vitrinEl.innerHTML = "";
       VITRIN_ISIMLERI.forEach(ad => {
@@ -2923,6 +3165,18 @@
       document.getElementById("kisiAltBaslik").textContent = kisi.altBaslik || "";
       document.getElementById("kisiAnaSoz").textContent = kisi.anaSoz ? `“${kisi.anaSoz}”` : "";
 
+      const kronoBilgi = kronolojiBilgisiCikar(kisi);
+      document.getElementById("kunyeKronoloji").textContent = `${kisi.donem || "—"} (${kronoBilgi.etiket})`;
+      document.getElementById("kunyeKategori").textContent = Array.isArray(kisi.kategoriler) && kisi.kategoriler.length > 0
+        ? kisi.kategoriler.join(" • ")
+        : (kisi.unvan || "—");
+      const ilkEser = Array.isArray(kisi.eserleri) && kisi.eserleri.length > 0
+        ? `${kisi.eserleri[0].baslik} (${kisi.eserleri[0].tur})`
+        : "Arşiv Kaydı";
+      document.getElementById("kunyeBasEser").textContent = ilkEser;
+      const kaynakAdet = Array.isArray(kisi.kaynakca) ? kisi.kaynakca.length : 0;
+      document.getElementById("kunyeKaynakSayisi").textContent = `${kaynakAdet} Akademik Kaynak`;
+
       const dijitalSeritEl = document.getElementById("dijitalArsivSeridi");
       const linkler = akademikAramaBaglantilariUret(kisi.ad);
       dijitalSeritEl.innerHTML = '<span class="dijital-arsiv-etiket">Birincil Arşivler:</span>' +
@@ -3123,10 +3377,18 @@
           sekmeIcerikEl.appendChild(p);
         });
       } else if (sekmeAdi === "eserleri") {
-        (seciliKisi.eserleri || []).forEach(eser => {
+        (seciliKisi.eserleri || []).forEach((eser, idx) => {
           const kart = document.createElement("div");
           kart.className = "eser-karti";
-          kart.innerHTML = `<div class="eser-tur">${eser.tur || ""}</div><h3 class="eser-baslik">${eser.baslik || ""}</h3><p>${eser.aciklama || ""}</p>`;
+          kart.innerHTML = `
+            <div class="eser-meta-satir">
+              <span class="eser-tur" style="margin-bottom:0;">${eser.tur || "Eser"}</span>
+              <span class="eser-onem-rozet">Külliyat #${idx + 1}</span>
+              <span class="eser-onem-rozet">${seciliKisi.donem || ""}</span>
+            </div>
+            <h3 class="eser-baslik">${eser.baslik || ""}</h3>
+            <p>${eser.aciklama || ""}</p>
+          `;
           sekmeIcerikEl.appendChild(kart);
         });
       } else if (sekmeAdi === "sozleri") {
@@ -3134,9 +3396,12 @@
           const kart = document.createElement("div");
           kart.className = "soz-karti";
 
-          const metinSpan = document.createElement("span");
+          const metinSpan = document.createElement("div");
           metinSpan.className = "soz-metin";
-          metinSpan.textContent = `“${soz}”`;
+          metinSpan.innerHTML = `
+            <div>“${soz}”</div>
+            <div class="soz-baglam-notu">${seciliKisi.ad} — ${seciliKisi.unvan || seciliKisi.donem}</div>
+          `;
 
           const butonGrubu = document.createElement("div");
           butonGrubu.className = "soz-butonlar";
