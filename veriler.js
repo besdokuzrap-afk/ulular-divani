@@ -4278,5 +4278,413 @@ const SAHSIYETLER = [
       "Nesin, Ali (2008), Cahit Arf ve Matematik Üzerine Yazılar, Nesin Yayınevi, İstanbul.",
       "TÜBİTAK (1998), Bilim ve Teknik Arşivi: Cahit Arf Özel Sayısı, Ankara."
     ]
+  },
+  {
+    "ad": "Hezarfen Ahmed Çelebi",
+    "donem": "OSMANLI 17. YÜZYIL",
+    "unvan": "HAVACILIK ÖNCÜSÜ & BİLGİN",
+    "kategoriler": [
+      "Bilgeler"
+    ],
+    "altBaslik": "Galata Kulesi'nden Üsküdar Doğancılar Meydanı'na kuş kanatlarıyla uçuş denemesini gerçekleştiren 17. yüzyıl mucidi",
+    "gorsel": "hezarfen-ahmed-celebi.png",
+    "varsayilanSiluet": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%23235C6E' d='M245 68 C295 68 325 112 315 168 L340 390 L190 390 L215 168 C205 115 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    "sahneGorsel": "hezarfen-ahmed-celebi-sahne.jpg",
+    "sahneAciklama": "17. yüzyıl İstanbul'unda Galata Kulesi'nden Boğaz üzerinden Üsküdar'a uzanan uçuş denemesi ve aerodinamik gözlemler",
+    "varsayilanSahne": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E4ECEE'/><path d='M0 190 Q240 145 480 185 T720 165 L720 260 L0 260 Z' fill='%23235C6E' opacity='0.24'/></svg>",
+    "tema": {
+      "arkaPlan": "#F2F5F6",
+      "solPanel": "#E5ECEE",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#235C6E",
+      "vurguAcik": "rgba(35, 92, 110, 0.11)",
+      "baslikFontu": "'EB Garamond', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "anaSoz": "Rüzgârın yönünü ve kanadın dengesini ölçen akıl, insanı gökyüzünün ufkuna taşır.",
+    "biyografi": [
+      "17. yüzyılın ilk yarısında İstanbul'da yaşayan Hezarfen Ahmed Çelebi, geniş bilgisi ve çok yönlü merakı nedeniyle 'bin fenli' anlamına gelen Hezarfen unvanıyla anıldı; doğa bilimleri, mekanik ve kuşların uçuş hareketleri üzerine uzun süreli gözlemler yaptı (Evliya Çelebi, 2011).",
+      "Kuşların kanat çırpma ve süzülme mekanizmalarını inceleyerek geliştirdiği takma kanatlarla önce Okmeydanı civarında çeşitli denemeler yaptı; rüzgâr hızını, hava akımlarını ve ağırlık merkezini hesaplayarak uzun mesafeli bir planör uçuşuna hazırlandı (Unat, 2001).",
+      "Evliya Çelebi Seyahatnâmesi'nin aktardığı rivayete göre, lodos rüzgârının elverişli olduğu bir günde Galata Kulesi'nden kendisini boşluğa bırakarak İstanbul Boğazı'nı aştı ve Üsküdar'da Doğancılar Meydanı'na sağ salim indi (Evliya Çelebi, 2011; Kaçar, 1998).",
+      "Bu olağanüstü deneme Sultan IV. Murad'ın dikkatini çekti; ancak dönemin siyasi ve toplumsal dengeleri içinde Cezayir'e gönderilen Hezarfen Ahmed Çelebi, erken dönem havacılık ve uçuş denemelerinin Osmanlı bilim-teknoloji tarihindeki en çarpıcı simgelerinden biri olarak hafızalarda yer etti (Unat, 2001)."
+    ],
+    "dusunceleri": [
+      "Hezarfen Ahmed Çelebi, insanın doğadaki hareket kanunlarını sabırlı gözlem ve deneme yoluyla anlayıp teknik tasarıma dönüştürebileceğine inanmıştır (Unat, 2001).",
+      "Uçuş denemesinde yalnızca cesarete değil; rüzgâr rejimi, kaldırma yüzeyi ve denge noktası gibi pratik fizik ve aerodinamik şartların gözetilmesine önem vermiştir (Kaçar, 1998).",
+      "Farklı fen dallarında derinleşmenin (hezarfenliğin), yeni ve alışılmadık mühendislik fikirlerinin önünü açan bir zihin açıklığı sağladığını göstermiştir (Evliya Çelebi, 2011)."
+    ],
+    "eserleri": [
+      {
+        "tur": "Havacılık & Mekanik Denemesi • 17. Yüzyıl",
+        "baslik": "Galata–Üsküdar Kanatlı Uçuş Denemesi",
+        "aciklama": "Kuşların uçuş prensiplerinden esinlenerek hazırlanan kanatlarla İstanbul Boğazı üzerinde gerçekleştirilen erken dönem hava süzülüş denemesi (Evliya Çelebi, 2011)."
+      },
+      {
+        "tur": "Gözlem & Tasarım • 17. Yüzyıl",
+        "baslik": "Okmeydanı Rüzgâr ve Kanat Deneyleri",
+        "aciklama": "Hava akımları ve kanat taşıma yüzeyleri üzerine yapılan ön denemeler ve mekanik denge çalışmaları (Unat, 2001)."
+      }
+    ],
+    "sozleri": [
+      "Rüzgârın yönünü ve kanadın dengesini ölçen akıl, insanı gökyüzünün ufkuna taşır.",
+      "Tabiatın hareketini dikkatle izleyen, imkânsız görünen yollarda dahi ölçü bulur.",
+      "Kanat yalnızca tüy ve tahtadan değil, sabır ve hesaptan güç alır.",
+      "Gökyüzünü anlamak, yeryüzünün sınırlarını aşan bir merakla başlar."
+    ],
+    "kaynakca": [
+      "Evliya Çelebi (2011), Evliya Çelebi Seyahatnâmesi, Cilt 1 (Haz. Robert Dankoff, Seyit Ali Kahraman, Yücel Dağlı), Yapı Kredi Yayınları, İstanbul.",
+      "Kaçar, Mustafa (1998), 'Hezarfen Ahmed Çelebi', TDV İslâm Ansiklopedisi, Cilt 17, İstanbul.",
+      "Unat, Yavuz (2001), İlkçağlardan Günümüze Astronomi Tarihi, Nobel Yayın Dağıtım, Ankara."
+    ]
+  },
+  {
+    "ad": "İbrahim Müteferrika",
+    "donem": "OSMANLI 17. YÜZYIL",
+    "unvan": "MATBAACI, BİLGİN & DİPLOMAT",
+    "kategoriler": [
+      "Bilgeler",
+      "Devlet Adamları"
+    ],
+    "altBaslik": "Osmanlı topraklarında ilk Türkçe matbaayı kuran, coğrafya ve tarih eserleri basan öncü yayıncı",
+    "gorsel": "ibrahim-muteferrika.png",
+    "varsayilanSiluet": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%235B4636' d='M245 68 C295 68 325 112 315 168 L340 390 L190 390 L215 168 C205 115 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    "sahneGorsel": "ibrahim-muteferrika-sahne.jpg",
+    "sahneAciklama": "İstanbul'da ilk Osmanlı matbaasında kurşun kalıplar, baskı tezgâhı ve bilim-tarih kitaplarının basımı",
+    "varsayilanSahne": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23ECE7E1'/><path d='M0 190 Q240 145 480 185 T720 165 L720 260 L0 260 Z' fill='%235B4636' opacity='0.24'/></svg>",
+    "tema": {
+      "arkaPlan": "#F6F2EC",
+      "solPanel": "#ECE6DD",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#5B4636",
+      "vurguAcik": "rgba(91, 70, 54, 0.11)",
+      "baslikFontu": "'EB Garamond', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "anaSoz": "Kitabı çoğaltan matbaa, ilmi, tarihi ve devlet bilgisini geniş kitlelere ulaştıran en güçlü araçtır.",
+    "biyografi": [
+      "1674 yılı civarında Macaristan'ın Kolozsvár (Kaloşvar) şehrinde dünyaya gelen İbrahim Müteferrika, Protestan Koleji'nde teoloji, felsefe, mantık, astronomi, tarih ve diller eğitimi aldı; Osmanlı siyasi çevreleriyle temas kurarak İstanbul'a yerleşti ve Müslüman olduktan sonra 'İbrahim' adını aldı (Beydilli, 2000).",
+      "Bâb-ı Âlî hizmetinde diplomatik görevler ve çeviriler yürüten İbrahim Müteferrika, Avrupa'daki basım tekniklerini ve devlet yönetimini yakından tanıdı; Veziriazam Nevşehirli Damad İbrahim Paşa ve Şeyhülislam Yenişehirli Abdullah Efendi'nin desteğiyle basımevi kurmak için ferman ve fetva aldı (Berkes, 2002).",
+      "1727 yılında Said Efendi ile birlikte İstanbul'da ilk Türkçe matbaayı kurarak 1729'da Vankulu Lügati'ni bastı; ardından Kâtip Çelebi'nin Cihannümâ'sını haritalarla zenginleştirerek, tarih, coğrafya, askerlik ve dil alanlarında toplam on yedi eser yayımladı (Kut, 1995).",
+      "Aynı zamanda kâğıt imalatı, haritacılık ve devlet ıslahatı üzerine kaleme aldığı risalelerle Osmanlı aydınlanmasının erken öncülerinden biri olan İbrahim Müteferrika, 1747 yılında İstanbul'da vefat etti (Beydilli, 2000)."
+    ],
+    "dusunceleri": [
+      "İbrahim Müteferrika, 'Vesîletü't-Tıbâa' adlı risalesinde basım sanatının bilginin korunmasını, çoğaltılmasını ve kuşaktan kuşağa eksiksiz aktarılmasını sağladığını savunmuştur (Berkes, 2002).",
+      "Devletlerin ve orduların ayakta kalabilmesi için modern coğrafya, tarih ve askerî teşkilat bilgisinin öğrenilmesi gerektiğini vurgulamış; 'Usûlü'l-Hikem fî Nizâmi'l-Ümem' ile kurum reformlarına dair düşüncelerini dile getirmiştir (Beydilli, 2000).",
+      "Yayımladığı eserlere önsözler, notlar ve haritalar ekleyerek matbaayı yalnızca bir çoğaltma aracı değil, eleştirel ve öğretici bir yayın platformu olarak kullanmıştır (Kut, 1995)."
+    ],
+    "eserleri": [
+      {
+        "tur": "Basımevi & Yayıncılık • 1727–1743",
+        "baslik": "İlk Osmanlı Matbaası ve 17 Matbu Eser Külliyatı",
+        "aciklama": "Vankulu Lügati, Cihannümâ, Tuhfetü'l-Kibâr, Tarih-i Naima ve Fezleke gibi temel eserlerin basıldığı ilk Türkçe matbaa girişimi (Kut, 1995)."
+      },
+      {
+        "tur": "Siyaset & Devlet Islahatı • 1732",
+        "baslik": "Usûlü'l-Hikem fî Nizâmi'l-Ümem",
+        "aciklama": "Devlet teşkilatı, ordu düzeni ve yönetim ilkelerini karşılaştırmalı perspektifle ele alan risale (Beydilli, 2000)."
+      },
+      {
+        "tur": "Yayıncılık & Bilgi Felsefesi • 1726",
+        "baslik": "Vesîletü't-Tıbâa",
+        "aciklama": "Matbaanın ilim, tarih, coğrafya ve toplumsal gelişim açısından sağladığı faydaları açıklayan kurucu tanıtım metni (Berkes, 2002)."
+      }
+    ],
+    "sozleri": [
+      "Kitabı çoğaltan matbaa, ilmi, tarihi ve devlet bilgisini geniş kitlelere ulaştıran en güçlü araçtır.",
+      "Coğrafya ve tarih bilmeyen, dünyanın değişen dengelerini doğru okuyamaz.",
+      "Kalemle yazılanı matbaa çoğaltır; çoğalan bilgi, aklın ortak mirası olur.",
+      "Devletin düzeni, zamanın gerektirdiği ilim ve tedbirlerle korunur."
+    ],
+    "kaynakca": [
+      "Beydilli, Kemal (2000), 'İbrahim Müteferrika', TDV İslâm Ansiklopedisi, Cilt 21, İstanbul.",
+      "Kut, Turgut (1995), 'İbrahim Müteferrika Baskısı', TDV İslâm Ansiklopedisi, Cilt 21, İstanbul.",
+      "Berkes, Niyazi (2002), Türkiye'de Çağdaşlaşma, Yapı Kredi Yayınları, İstanbul."
+    ]
+  },
+  {
+    "ad": "Osman Hamdi Bey",
+    "donem": "YAKIN ÇAĞ & CUMHURİYET",
+    "unvan": "RESSAM, ARKEOLOG & MÜZECİ",
+    "kategoriler": [
+      "Bilgeler"
+    ],
+    "altBaslik": "Modern Türk müzeciliğini ve güzel sanatlar eğitimini kuran, arkeoloji ve resim sanatında öncü bilgin",
+    "gorsel": "osman-hamdi-bey.png",
+    "varsayilanSiluet": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%237D2631' d='M245 68 C295 68 325 112 315 168 L340 390 L190 390 L215 168 C205 115 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    "sahneGorsel": "osman-hamdi-bey-sahne.jpg",
+    "sahneAciklama": "İstanbul'da sanat atölyesi, arkeolojik eserler ve Sanayi-i Nefise ile müzecilik mirası",
+    "varsayilanSahne": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23EFE8E9'/><path d='M0 190 Q240 145 480 185 T720 165 L720 260 L0 260 Z' fill='%237D2631' opacity='0.24'/></svg>",
+    "tema": {
+      "arkaPlan": "#F8F4F4",
+      "solPanel": "#EFE7E7",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#7D2631",
+      "vurguAcik": "rgba(125, 38, 49, 0.10)",
+      "baslikFontu": "'Cinzel', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "anaSoz": "Tarihî mirasımızı kendi topraklarımızda korumak ve sanat eğitimini kurumsallaştırmak, kültürel bağımsızlığın gereğidir.",
+    "biyografi": [
+      "30 Aralık 1842 tarihinde İstanbul'da Sadrazam İbrahim Edhem Paşa'nın oğlu olarak dünyaya gelen Osman Hamdi Bey, hukuk eğitiminin ardından Paris'te resim ve arkeoloji tahsili gördü; Jean-Léon Gérôme ve Gustave Boulanger'nin atölyelerinde akademik resim tekniğini benimsedi (Cezar, 1995).",
+      "Bağdat ve İstanbul'daki idari ve kültürel görevlerinin ardından 1881 yılında Müze-i Hümâyûn müdürlüğüne getirildi; eski eserlerin yurt dışına çıkarılmasını sınırlayan Âsâr-ı Atîka Nizamnameleri'nin hazırlanmasında öncü rol oynadı (Eldem, 2004).",
+      "1882 yılında bugünkü Mimar Sinan Güzel Sanatlar Üniversitesi'nin temelini oluşturan Sanayi-i Nefise Mekteb-i Âlîsi'ni kurarak resim, heykel ve mimarlık eğitimini modern bir kurum haline getirdi; 1887–1888 Sayda (İskender Lahdi) kazılarıyla Osmanlı arkeolojisini dünya literatürüne taşıdı (Cezar, 1995).",
+      "Kaplumbağa Terbiyecisi, Silah Taciri ve Mimozalı Kadın gibi başyapıtlara imza atan Osman Hamdi Bey, 24 Şubat 1910 tarihinde İstanbul Kuruçeşme'deki yalısında vefat etti (Eldem, 2004)."
+    ],
+    "dusunceleri": [
+      "Osman Hamdi Bey, arkeolojik eserlerin bulunduğu coğrafyanın müzelerinde sergilenmesi ve kendi uzmanlarınca korunması gerektiğini savunarak kültür varlıklarının evrensel ve millî değerini birleştirmiştir (Eldem, 2004).",
+      "Resim sanatında oryantalist kalıpların dışına çıkarak Osmanlı mekânlarını, mimarisini, kıyafetlerini ve düşünsel derinliğini güçlü kompozisyonlarla kendi bakış açısından işlemiştir (Cezar, 1995).",
+      "Sanat eğitiminin usta-çırak sınırını aşıp sistematik akademik eğitimle desteklenmesinin, çağdaş kültür hayatının temel şartı olduğuna inanmıştır (Cezar, 1995)."
+    ],
+    "eserleri": [
+      {
+        "tur": "Yağlı Boya Tablo • 1906",
+        "baslik": "Kaplumbağa Terbiyecisi",
+        "aciklama": "Sabır, zaman ve toplumsal dönüşüm üzerine çok katmanlı okumalar sunan, Türk resim sanatının en bilinen başyapıtlarından biri (Eldem, 2004)."
+      },
+      {
+        "tur": "Eğitim & Müze Kurumu • 1882 & 1891",
+        "baslik": "Sanayi-i Nefise Mektebi ve İstanbul Arkeoloji Müzeleri",
+        "aciklama": "Güzel sanatlar yükseköğretimini başlatan okul ile İskender Lahdi başta olmak üzere seçkin antik eserlere ev sahipliği yapan müze yapısı (Cezar, 1995)."
+      },
+      {
+        "tur": "Kültür Mirası Hukuku • 1884",
+        "baslik": "Âsâr-ı Atîka Nizamnamesi Düzenlemeleri",
+        "aciklama": "Arkeolojik kazıları ve eski eserlerin korunmasını devlet denetimine alan hukuki çerçeve (Eldem, 2004)."
+      }
+    ],
+    "sozleri": [
+      "Tarihî mirasımızı kendi topraklarımızda korumak ve sanat eğitimini kurumsallaştırmak, kültürel bağımsızlığın gereğidir.",
+      "Sanat, sabırla işlenen bir emek ve derin bir kültür birikimiyle olgunlaşır.",
+      "Kendi geçmişine sahip çıkan toplum, geleceğini de sağlam temeller üzerine kurar."
+    ],
+    "kaynakca": [
+      "Cezar, Mustafa (1995), Sanatta Batı'ya Açılış ve Osman Hamdi, Erol Kerim Aksoy Kültür, Eğitim, Spor ve Sağlık Vakfı Yayınları, İstanbul.",
+      "Eldem, Edhem (2004), Osman Hamdi Bey Sözlüğü, Kültür ve Turizm Bakanlığı Yayınları, Ankara."
+    ]
+  },
+  {
+    "ad": "Nuri Demirağ",
+    "donem": "MİLLÎ MÜCADELE & CUMHURİYET",
+    "unvan": "SANAYİCİ, MÜHENDİS & HAVACILIK ÖNCÜSÜ",
+    "kategoriler": [
+      "Devlet Adamları"
+    ],
+    "altBaslik": "Cumhuriyet'in ilk sanayicilerinden; demiryolu inşaatı, uçak fabrikası ve Gök Okulu ile kalkınmaya öncülük eden girişimci",
+    "gorsel": "nuri-demirag.png",
+    "varsayilanSiluet": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%232B3A67' d='M245 68 C295 68 325 112 315 168 L340 390 L190 390 L215 168 C205 115 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    "sahneGorsel": "nuri-demirag-sahne.jpg",
+    "sahneAciklama": "Yerli uçak üretim atölyesi, teknik planlar ve Cumhuriyet dönemi sanayi-havacılık hamlesi",
+    "varsayilanSahne": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E4E8F0'/><path d='M0 190 Q240 145 480 185 T720 165 L720 260 L0 260 Z' fill='%232B3A67' opacity='0.24'/></svg>",
+    "tema": {
+      "arkaPlan": "#F1F3F7",
+      "solPanel": "#E4E8F0",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#2B3A67",
+      "vurguAcik": "rgba(43, 58, 103, 0.10)",
+      "baslikFontu": "'Cinzel', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "anaSoz": "Bir millet havacılık ve sanayide kendi kanatlarını kurmadan tam kalkınmaya erişemez.",
+    "biyografi": [
+      "1886 yılında Sivas'ın Divriği ilçesinde dünyaya gelen Mehmet Nuri (Demirağ), maliye memurluğunun ardından ticarete atılarak çalışma disiplini ve girişimcilik tecrübesi kazandı; Cumhuriyet'in ilanından sonra altyapı ve sanayi hamlelerinde aktif rol aldı (Demirağ, 2004).",
+      "1920'li ve 1930'lu yıllarda binlerce kilometrelik demiryolu hattının yapımında üstlendiği müteahhitlik ve mühendislik işleriyle Anadolu'nun ulaşım ağının örülmesine katkıda bulundu; 'Demirağ' soyadını da demiryolu yapımındaki hizmetlerinden dolayı aldı (Kılıç, 2001).",
+      "1936 yılında İstanbul Beşiktaş ve Yeşilköy sahalarında uçak fabrikası ve Gök Okulu'nu kurarak yerli uçak üretimi ve pilot yetiştirme faaliyetlerine girişti; Nu.D-36 ve Nu.D-38 tipi uçak tasarımlarıyla Türk sivil havacılık sanayisinin gelişmesine öncülük etti (Kılıç, 2001).",
+      "İstanbul'da Boğaziçi ve Haliç için büyük köprü projeleri ve sanayi yatırımları üzerinde de çalışan Nuri Demirağ, 13 Kasım 1957 tarihinde İstanbul'da vefat etti (Demirağ, 2004)."
+    ],
+    "dusunceleri": [
+      "Nuri Demirağ, siyasal bağımsızlığın ekonomik üretim, sanayileşme, ulaşım altyapısı ve yerli teknolojiyle desteklenmesi gerektiğini savunmuştur (Demirağ, 2004).",
+      "Havacılığın geleceğin stratejik alanı olduğunu öngörerek yalnızca uçak üretmekle kalmamış, genç pilot ve teknisyen yetiştiren Gök Okulu ile insan kaynağını da merkeze almıştır (Kılıç, 2001).",
+      "Azim, planlı çalışma ve büyük ölçekli altyapı projelerine duyduğu inançla girişimcilik kültürünü toplumsal kalkınma aracı olarak görmüştür (Demirağ, 2004)."
+    ],
+    "eserleri": [
+      {
+        "tur": "Havacılık & Sanayi • 1936",
+        "baslik": "Beşiktaş Tayyare Etüd Atölyesi, Yeşilköy Uçak Fabrikası ve Gök Okulu",
+        "aciklama": "Yerli uçak üretimi ve pilot eğitimi amacıyla kurulan, Nu.D-36 ve Nu.D-38 uçaklarının geliştirildiği sanayi ve eğitim girişimi (Kılıç, 2001)."
+      },
+      {
+        "tur": "Altyapı & Ulaşım • 1926–1938",
+        "baslik": "Cumhuriyet Dönemi Demiryolu Hatları İnşaatları",
+        "aciklama": "Sivas–Erzurum ve Fevzipaşa–Diyarbakır gibi stratejik hatların yapımında üstlenilen büyük ölçekli demiryolu mühendisliği çalışmaları (Demirağ, 2004)."
+      }
+    ],
+    "sozleri": [
+      "Bir millet havacılık ve sanayide kendi kanatlarını kurmadan tam kalkınmaya erişemez.",
+      "Büyük işler, imkânsızlıkları bahane etmek yerine çare üreten iradeyle doğar.",
+      "Yurdun dört bir yanına uzanan raylar ve gökyüzüne yükselen kanatlar, kalkınmanın yoludur."
+    ],
+    "kaynakca": [
+      "Demirağ, Turan (2004), Nuri Demirağ: Türkiye'nin İlk Uçak Fabrikasının ve İlk Boğaz Köprüsünün Öyküsü, Ötüken Neşriyat, İstanbul.",
+      "Kılıç, Mustafa (2001), 'Nuri Demirağ ve Türk Havacılığı', Atatürk Araştırma Merkezi Dergisi, Cilt 17, Sayı 51."
+    ]
+  },
+  {
+    "ad": "Vecihi Hürkuş",
+    "donem": "MİLLÎ MÜCADELE & CUMHURİYET",
+    "unvan": "PİLOT, TAYYARECİ & MÜHENDİS",
+    "kategoriler": [
+      "Komutanlar"
+    ],
+    "altBaslik": "İstiklal Savaşı'nın ilk tayyare harekâtlarına katılan, ilk Türk uçağını tasarlayıp uçuran öncü havacı",
+    "gorsel": "vecihi-hurkus.png",
+    "varsayilanSiluet": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%232B3A67' d='M245 68 C295 68 325 112 315 168 L340 390 L190 390 L215 168 C205 115 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    "sahneGorsel": "vecihi-hurkus-sahne.jpg",
+    "sahneAciklama": "Eskişehir ve İzmir meydanlarında ilk yerli uçak tasarımları, motor-pervane bakımı ve uçuş hazırlıkları",
+    "varsayilanSahne": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E4E8F0'/><path d='M0 190 Q240 145 480 185 T720 165 L720 260 L0 260 Z' fill='%232B3A67' opacity='0.24'/></svg>",
+    "tema": {
+      "arkaPlan": "#F1F3F7",
+      "solPanel": "#E4E8F0",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#2B3A67",
+      "vurguAcik": "rgba(43, 58, 103, 0.10)",
+      "baslikFontu": "'Cinzel', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "anaSoz": "Havacılık, yılmayan bir azim, teknik bilgi ve gökyüzüne duyulan tutkudur.",
+    "biyografi": [
+      "6 Ocak 1896 tarihinde İstanbul'da dünyaya gelen Vecihi Hürkuş, genç yaşta tayyare makinistliği ve pilotluk eğitimi alarak I. Dünya Savaşı'nda Kafkas Cephesi'nde görev yaptı; hava muharebelerindeki başarılarıyla savaş madalyası kazandı (Hürkuş, 2000).",
+      "Millî Mücadele başlayınca Anadolu'ya geçerek İnönü ve Sakarya muharebeleri ile Büyük Taarruz'da keşif ve taarruz uçuşları gerçekleştirdi; Kurtuluş Savaşı'nın son uçuşunu ve ilk hava zaferlerinden birini kayda geçirmesiyle TBMM Takdirname'si ile ödüllendirildi (Görgülü, 1992).",
+      "Savaş sonrasında elde kalan malzeme ve parçaları değerlendirerek 1924–1925 yıllarında ilk Türk uçağı sayılan 'Vecihi K-VI'yı inşa etti ve uçurdu; 1930'larda ise kendi tasarımı olan 'Vecihi K-XIV' ile sivil uçuşlar yaptı (Hürkuş, 2000).",
+      "1932 yılında Türkiye'nin ilk sivil havacılık okulu olan Vecihi Sivil Tayyare Mektebi'ni açan ve daha sonra ilk sivil havayolu girişimlerinden Hürkuş Hava Yolları'nı kuran Vecihi Hürkuş, 16 Temmuz 1969 tarihinde Ankara'da vefat etti (Kılıç, 2001)."
+    ],
+    "dusunceleri": [
+      "Vecihi Hürkuş, havacılığın yalnızca askerî bir güç değil, sivil ulaşım ve teknik bağımsızlık alanı olarak da halkın ve gençlerin erişimine açılması gerektiğini savunmuştur (Hürkuş, 2000).",
+      "Sınırlı imkânlara karşın eldeki parçaları yeniden tasarlayıp birleştirerek üretkenliği sürdürmenin, mühendislik ve havacılıkta belirleyici bir tutum olduğunu göstermiştir (Görgülü, 1992).",
+      "Sivil pilot ve uçak teknisyeni yetiştirmeyi, Türkiye'de sürdürülebilir bir havacılık kültürünün temel şartı saymıştır (Kılıç, 2001)."
+    ],
+    "eserleri": [
+      {
+        "tur": "Uçak Tasarımı & Mühendislik • 1924 & 1930",
+        "baslik": "Vecihi K-VI ve Vecihi K-XIV Uçakları",
+        "aciklama": "İlk Türk uçağı olarak anılan Vecihi K-VI ile sivil havacılık alanında geliştirilen Vecihi K-XIV uçak tasarımları ve deneme uçuşları (Hürkuş, 2000)."
+      },
+      {
+        "tur": "Eğitim & Sivil Havacılık • 1932 & 1954",
+        "baslik": "Vecihi Sivil Tayyare Mektebi ve Hürkuş Hava Yolları",
+        "aciklama": "Sivil pilot ve teknisyen yetiştiren ilk okul girişimi ile sivil hava taşımacılığına yönelik kurumsal adımlar (Kılıç, 2001)."
+      }
+    ],
+    "sozleri": [
+      "Havacılık, yılmayan bir azim, teknik bilgi ve gökyüzüne duyulan tutkudur.",
+      "İmkânsızlıklar, gökyüzüne yükselmek isteyenin azmini ölçen bir sınavdır.",
+      "Sivil kanatlar çoğaldıkça, gökyüzü milletin ortak ufkuna dönüşür."
+    ],
+    "kaynakca": [
+      "Hürkuş, Vecihi (2000), Bir Tayyarecinin Anıları, Yapı Kredi Yayınları, İstanbul.",
+      "Görgülü, İsmet (1992), On Yıllık Harbin Kadrosu ve Cumhuriyet Havacılığı, Türk Tarih Kurumu Yayınları, Ankara.",
+      "Kılıç, Mustafa (2001), 'Vecihi Hürkuş ve Sivil Havacılık', Atatürk Araştırma Merkezi Dergisi, Cilt 17, Sayı 51."
+    ]
+  },
+  {
+    "ad": "Fuat Sezgin",
+    "donem": "YAKIN ÇAĞ & CUMHURİYET",
+    "unvan": "BİLİM TARİHÇİSİ & ORDİNARYÜS PROFESÖR",
+    "kategoriler": [
+      "Bilgeler"
+    ],
+    "altBaslik": "İslam bilim ve teknoloji tarihini kapsamlı araştırmaları ve koleksiyonlarıyla dünya literatürüne kazandıran bilgin",
+    "gorsel": "fuat-sezgin.png",
+    "varsayilanSiluet": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%2323577A' d='M245 68 C295 68 325 112 315 168 L340 390 L190 390 L215 168 C205 115 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    "sahneGorsel": "fuat-sezgin-sahne.jpg",
+    "sahneAciklama": "Tarihî yazmalar, astronomi ve coğrafya kaynakları ile İslam bilim ve teknoloji tarihi araştırmaları",
+    "varsayilanSahne": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E4ECF1'/><path d='M0 190 Q240 145 480 185 T720 165 L720 260 L0 260 Z' fill='%2323577A' opacity='0.24'/></svg>",
+    "tema": {
+      "arkaPlan": "#F0F4F7",
+      "solPanel": "#E3EAF0",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#23577A",
+      "vurguAcik": "rgba(35, 87, 122, 0.11)",
+      "baslikFontu": "'Cinzel', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "anaSoz": "Bilim tarihini doğru okumak, insanlığın ortak bilgi zincirindeki her halkayı yerli yerine koymaktır.",
+    "biyografi": [
+      "24 Ekim 1924 tarihinde Bitlis'te dünyaya gelen Fuat Sezgin, İstanbul Üniversitesi Edebiyat Fakültesi Şarkiyat Enstitüsü'nde Hellmut Ritter'in öğrencisi olarak yetişti; Arapça, Farsça ve İslam bilim kaynakları üzerine derin bir metin inceleme disiplini kazandı (İhsanoğlu, 2019).",
+      "1954 yılında doktorasını tamamlayan ve 1960'tan sonra akademik çalışmalarına Almanya'da devam eden Fuat Sezgin, Frankfurt Johann Wolfgang Goethe Üniversitesi'nde profesörlük unvanı aldı; 1982'de Arap-İslam Bilimleri Tarihi Enstitüsü'nü ve müzesini kurdu (Sezgin, 2008).",
+      "Yüzlerce kütüphanedeki yazma eserleri tarayarak hazırladığı 'Geschichte des Arabischen Schrifttums' (GAS) ve Türkçe olarak da yayımlanan 'İslâm'da Bilim ve Teknik' külliyatıyla astronomi, coğrafya, tıp, kimya, optik ve mekanik alanlarındaki katkıları ayrıntılı biçimde belgeledi (İhsanoğlu, 2019).",
+      "Türkiye'de de İstanbul İslam, Bilim ve Teknoloji Tarihi Müzesi'nin kurulmasına öncülük eden ve çok sayıda uluslararası ödül alan Fuat Sezgin, 30 Haziran 2018 tarihinde İstanbul'da vefat etti (Sezgin, 2008)."
+    ],
+    "dusunceleri": [
+      "Fuat Sezgin, bilim tarihinin kesintisiz ve karşılıklı etkileşimlere dayanan bir süreç olduğunu savunmuş; İslam dünyasında üretilen bilimsel bilginin sonraki dönemlere ve Avrupa bilim tarihine aktarımını kaynaklarıyla ortaya koymuştur (Sezgin, 2008).",
+      "Yazma eserlerin kataloglanmasının ve tarihsel aletlerin aslına uygun rekonstrüksiyonlarının, soyut anlatıların ötesinde somut kanıt sunduğunu vurgulamıştır (İhsanoğlu, 2019).",
+      "Disiplinlerarası çalışmayı ve sabırlı arşiv araştırmasını bilimsel güvenilirliğin temel koşulu saymıştır (Sezgin, 2008)."
+    ],
+    "eserleri": [
+      {
+        "tur": "Bilim Tarihi Külliyatı • 1967–2015",
+        "baslik": "Geschichte des Arabischen Schrifttums (GAS)",
+        "aciklama": "Kuran bilimleri, hadis, tarih, fıkıh, tasavvuf, şiir, tıp, simya-kimya, botanik, ziraat, astronomi, astroloji, meteoroloji ve ilgili alanlardaki yazma kaynakları inceleyen çok ciltli başyapıt (İhsanoğlu, 2019)."
+      },
+      {
+        "tur": "Bilim & Teknik Tarihi • 2008",
+        "baslik": "İslâm'da Bilim ve Teknik (5 Cilt)",
+        "aciklama": "Astronomi, coğrafya, denizcilik, saatler, optik, tıp, kimya ve savaş teknolojilerindeki tarihî alet ve buluşları görseller ve açıklamalarla sunan eser (Sezgin, 2008)."
+      }
+    ],
+    "sozleri": [
+      "Bilim tarihini doğru okumak, insanlığın ortak bilgi zincirindeki her halkayı yerli yerine koymaktır.",
+      "Kaynaklara inmeden ve sabırla araştırmadan gerçek bir tarih hükmü kurulamaz.",
+      "Tarihî aletleri ve metinleri anladığımızda, bilimin ortak insanlık mirası olduğu daha açık görülür."
+    ],
+    "kaynakca": [
+      "Sezgin, Fuat (2008), İslâm'da Bilim ve Teknik, Cilt 1–5, İstanbul Büyükşehir Belediyesi Kültür A.Ş. Yayınları, İstanbul.",
+      "İhsanoğlu, Ekmeleddin (2019), 'Sezgin, Fuat', TDV İslâm Ansiklopedisi, Ek-2, İstanbul."
+    ]
+  },
+  {
+    "ad": "Aziz Sancar",
+    "donem": "YAKIN ÇAĞ & CUMHURİYET",
+    "unvan": "BİYOKİMYAGER, MOLEKÜLER BİYOLOG & NOBEL ÖDÜLLÜ BİLİNCİ",
+    "kategoriler": [
+      "Bilgeler"
+    ],
+    "altBaslik": "DNA onarımı ve nükleotid eksizyon onarımı mekanizmalarını aydınlatan çalışmalarıyla 2015 Nobel Kimya Ödülü sahibi bilim insanı",
+    "gorsel": "aziz-sancar.png",
+    "varsayilanSiluet": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%231F4E78' d='M245 68 C295 68 325 112 315 168 L340 390 L190 390 L215 168 C205 115 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    "sahneGorsel": "aziz-sancar-sahne.jpg",
+    "sahneAciklama": "Moleküler biyoloji ve biyokimya laboratuvarında DNA onarım mekanizmaları üzerine araştırmalar",
+    "varsayilanSahne": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E4ECF2'/><path d='M0 190 Q240 145 480 185 T720 165 L720 260 L0 260 Z' fill='%231F4E78' opacity='0.24'/></svg>",
+    "tema": {
+      "arkaPlan": "#F1F5F8",
+      "solPanel": "#E4EBF2",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#1F4E78",
+      "vurguAcik": "rgba(31, 78, 120, 0.10)",
+      "baslikFontu": "'Cinzel', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "anaSoz": "Bilimde başarı, çok çalışmaya, merakı canlı tutmaya ve vazgeçmeyen bir sabra dayanır.",
+    "biyografi": [
+      "8 Eylül 1946 tarihinde Mardin'in Savur ilçesinde kalabalık bir ailenin çocuğu olarak dünyaya gelen Aziz Sancar, ilk ve ortaöğrenimini memleketinde tamamladıktan sonra İstanbul Üniversitesi Tıp Fakültesi'nden birincilikle mezun oldu (Sancar, 2018).",
+      "Savur'da bir süre hekimlik yaptıktan sonra biyokimya ve moleküler biyoloji alanına yönelerek ABD'de Dallas'taki Texas Üniversitesi'nde doktora çalışmalarını tamamladı; burada fotoliyaz enzimi ve DNA onarım mekanizmaları üzerine temel bulgular elde etti (TÜBA, 2016).",
+      "North Carolina Üniversitesi Chapel Hill Tıp Fakültesi Biyokimya ve Biyofizik Bölümü öğretim üyesi olarak yürüttüğü araştırmalarda, hücrelerin ultraviyole ışınları ve kimyasal hasarlar sonucu bozulan DNA'yı nasıl onardığını gösteren nükleotid eksizyon onarımı mekanizmasını ayrıntılarıyla ortaya koydu (Sancar, 2018).",
+      "DNA onarımı alanındaki bu öncü çalışmaları nedeniyle 2015 yılında Nobel Kimya Ödülü'ne layık görülen Aziz Sancar, aynı zamanda Türk öğrencilerin eğitim ve akademik uyumunu desteklemek amacıyla vakıf ve burs faaliyetleri yürütmektedir (TÜBA, 2016)."
+    ],
+    "dusunceleri": [
+      "Aziz Sancar, temel bilimin ve merak odaklı araştırmaların sabır, titizlik ve uzun soluklu deneysel emekle ilerlediğini vurgulamıştır (Sancar, 2018).",
+      "Genç araştırmacıların yurt içinde ve yurt dışında kaliteli eğitim imkânlarına erişmesinin, bilimsel üretkenliği ve kültürel köprüleri güçlendirdiğine inanmıştır (TÜBA, 2016).",
+      "Eğitimde fırsat eşitliğini ve çalışkanlığı, bireysel ve toplumsal ilerlemenin en sağlam dayanağı olarak görmüştür (Sancar, 2018)."
+    ],
+    "eserleri": [
+      {
+        "tur": "Moleküler Biyoloji & Biyokimya • 1976–2015",
+        "baslik": "Nükleotid Eksizyon Onarımı ve Fotoliyaz Mekanizması Araştırmaları",
+        "aciklama": "Hücrelerin hasarlı DNA zincirlerini onarma süreçlerini moleküler düzeyde aydınlatan, 2015 Nobel Kimya Ödülü'ne gerekçe olan bilimsel çalışmalar (TÜBA, 2016)."
+      },
+      {
+        "tur": "Eğitim & Vakıf Mirası • 2015–Günümüz",
+        "baslik": "Aziz ve Gwen Sancar Vakfı ve Öğrenci Destekleri",
+        "aciklama": "Türk öğrencilerin eğitimine ve kültürel bağların güçlendirilmesine yönelik burs ve misafirhane çalışmaları (Sancar, 2018)."
+      }
+    ],
+    "sozleri": [
+      "Bilimde başarı, çok çalışmaya, merakı canlı tutmaya ve vazgeçmeyen bir sabra dayanır.",
+      "Önce vatanımıza, sonra insanlığa faydalı olacak bilgiyi üretmek en büyük sorumluluğumuzdur.",
+      "Gençlerimize inandığımız ve onları iyi yetiştirdiğimiz sürece başaramayacağımız iş yoktur."
+    ],
+    "kaynakca": [
+      "Sancar, Aziz (2018), Aziz Sancar ve Nobel'in Öyküsü (Haz. Haluk Oral), Doğan Kitap, İstanbul.",
+      "TÜBA (2016), Türkiye Bilimler Akademisi: Bilim ve Değerler Dizisi — Aziz Sancar, Ankara."
+    ]
   }
 ];
