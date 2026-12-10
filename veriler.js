@@ -4686,5 +4686,422 @@ const SAHSIYETLER = [
       "Sancar, Aziz (2018), Aziz Sancar ve Nobel'in Öyküsü (Haz. Haluk Oral), Doğan Kitap, İstanbul.",
       "TÜBA (2016), Türkiye Bilimler Akademisi: Bilim ve Değerler Dizisi — Aziz Sancar, Ankara."
     ]
+  },
+  {
+    "ad": "Süleyman Şah",
+    "donem": "ANADOLU SELÇUKLU DÖNEMİ",
+    "unvan": "KURUCU SULTAN & KOMUTAN",
+    "kategoriler": [
+      "Devlet Adamları",
+      "Komutanlar"
+    ],
+    "altBaslik": "İznik'i fethederek Türkiye Selçuklu Devleti'ni kuran ve Anadolu'nun kalıcı Türk yurdu olmasını sağlayan hükümdar",
+    "gorsel": "suleyman-sah.png",
+    "varsayilanSiluet": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%231E6375' d='M245 68 C295 68 325 112 315 168 L340 390 L190 390 L215 168 C205 115 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    "sahneGorsel": "suleyman-sah-sahne.jpg",
+    "sahneAciklama": "1075 yılında İznik'in fethi ve Anadolu Selçuklu Devleti'nin Marmara kıyılarına ulaşan kuruluş yürüyüşü",
+    "varsayilanSahne": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E3ECEF'/><path d='M0 190 Q240 145 480 185 T720 165 L720 260 L0 260 Z' fill='%231E6375' opacity='0.24'/></svg>",
+    "tema": {
+      "arkaPlan": "#EEF3F5",
+      "solPanel": "#E2EBEF",
+      "kartRengi": "#F9FCFD",
+      "vurguRengi": "#1E6375",
+      "vurguAcik": "rgba(30, 99, 117, 0.11)",
+      "baslikFontu": "'Cormorant Garamond', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "anaSoz": "Anadolu'nun kapıları bir kez açıldı; artık bu topraklarda adaletle kökleşip kalıcı bir devlet kurma vaktidir.",
+    "biyografi": [
+      "Selçuk Bey'in torunu Kutalmış'ın oğlu olan Süleyman Şah, Malazgirt Zaferi'nin ardından Büyük Selçuklu Sultanı Melikşah tarafından Anadolu'nun fethi ve Türkmen boylarının iskânıyla görevlendirildi (Turan, 2002).",
+      "Kısa sürede Orta Anadolu'yu aşarak Marmara kıyılarına ulaştı ve 1075 yılında Bizans'ın en önemli kalelerinden İznik'i fethederek burayı başkent yaptı; böylece Türkiye Selçuklu Devleti'nin temellerini attı (Sevim, 1990).",
+      "Boğaziçi kıyılarına ve Üsküdar'a kadar hâkimiyetini genişleterek Bizans İmparatorluğu ile Dragos Çayı Antlaşması'nı imzaladı; ardından güneye yönelerek 1084 yılında Antakya'yı fethetti (Sevim, 2010).",
+      "Suriye Selçuklu Meliki Tutuş ile Halep yakınlarında giriştiği mücadele sırasında 1086 yılında hayatını kaybeden Süleyman Şah, Anadolu'da bağımsız bir Türk devlet geleneğinin ilk kurucu hükümdarı olarak tarihe geçti (Turan, 2002)."
+    ],
+    "dusunceleri": [
+      "Süleyman Şah, Anadolu'ya yönelen Türkmen kitlelerinin geçici akınlarla dağılmasını önleyerek İznik merkezli düzenli bir devlet teşkilatı altında toplanmasını sağlamıştır (Sevim, 1990).",
+      "Fethedilen bölgelerde yerli halkın can ve mal güvenliğini koruyan adil yönetim anlayışıyla Anadolu'da kalıcı iskânın toplumsal zeminini hazırlamıştır (Turan, 2002).",
+      "Marmara ve Akdeniz kıyılarına eş zamanlı açılarak Anadolu yarımadasını stratejik bir bütünlük içinde ele almıştır (Sevim, 2010)."
+    ],
+    "eserleri": [
+      {
+        "tur": "Devlet Kuruluşu • 1075",
+        "baslik": "Türkiye Selçuklu Devleti ve İznik Başkent Düzeni",
+        "aciklama": "Anadolu'da kurulan ilk büyük Türk devletinin siyasi ve idari merkezi olarak İznik'in teşkilatlandırılması (Sevim, 1990)."
+      },
+      {
+        "tur": "Diplomasi & Fetih • 1081–1084",
+        "baslik": "Dragos Çayı Antlaşması ve Antakya Fethi",
+        "aciklama": "Bizans ile Boğaz sınırını belirleyen antlaşma ile Çukurova ve Antakya'yı Anadolu birliğine katan güney harekâtı (Sevim, 2010)."
+      }
+    ],
+    "sozleri": [
+      "Anadolu'nun kapıları bir kez açıldı; artık bu topraklarda adaletle kökleşip kalıcı bir devlet kurma vaktidir.",
+      "Dağınık boylar bir bayrak altında birleştiğinde yeni bir vatan doğar.",
+      "Fetih kılıçla başlar, adalet ve iskân ile ebedîleşir."
+    ],
+    "kaynakca": [
+      "Turan, Osman (2002), Selçuklular Zamanında Türkiye, Ötüken Neşriyat, İstanbul.",
+      "Sevim, Ali (1990), Anadolu'nun Fethi: Selçuklular Dönemi, Türk Tarih Kurumu Yayınları, Ankara.",
+      "Sevim, Ali (2010), 'Süleyman Şah I', TDV İslâm Ansiklopedisi, Cilt 38, İstanbul."
+    ]
+  },
+  {
+    "ad": "Kutluk İlteriş Kağan",
+    "donem": "GÖKTÜRK DÖNEMİ",
+    "unvan": "İLTERİŞ KAĞAN & KURUCU HÜKÜMDAR",
+    "kategoriler": [
+      "Devlet Adamları",
+      "Komutanlar"
+    ],
+    "altBaslik": "Yarım asırlık esaretin ardından dağınık Türk boylarını yeniden toplayarak İkinci Göktürk Kağanlığı'nı kuran kağan",
+    "gorsel": "kutluk-ilteris-kagan.png",
+    "varsayilanSiluet": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%231E636B' d='M245 68 C295 68 325 112 315 168 L340 390 L190 390 L215 168 C205 115 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    "sahneGorsel": "kutluk-ilteris-kagan-sahne.jpg",
+    "sahneAciklama": "682 yılında Çogay Kuzı ve Kara Kum'dan Ötüken'e uzanan bağımsızlık dirilişi",
+    "varsayilanSahne": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E3E9E8'/><path d='M0 190 Q240 145 480 185 T720 165 L720 260 L0 260 Z' fill='%231E636B' opacity='0.24'/></svg>",
+    "tema": {
+      "arkaPlan": "#EFF2F1",
+      "solPanel": "#E3E8E7",
+      "kartRengi": "#F9FBFA",
+      "vurguRengi": "#1E636B",
+      "vurguAcik": "rgba(30, 99, 107, 0.11)",
+      "baslikFontu": "'Cinzel', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "anaSoz": "Dağılmış olan milleti yeniden derleyip topladım; töreyi ayağa kaldırıp yurdumuzu Ötüken'de yeniden kurdum.",
+    "biyografi": [
+      "Birinci Göktürk Kağanlığı'nın 630 yılında yıkılmasının ardından başlayan elli yıllık esaret ve fetret döneminde Aşina soyundan gelen Kutluk, milletinin yeniden bağımsızlığına kavuşması için 680'li yılların başında Çogay Kuzı ve Kara Kum çevresinde isyan bayrağını açtı (Taşağıl, 2004).",
+      "Başlangıçta yalnızca on yedi er ile başlattığı bağımsızlık mücadelesi kısa sürede yetmişe ve ardından yüzlerce savaşçıya ulaştı; Bilge Tonyukuk'un da kendisine katılmasıyla dağınık Türk boylarını tek merkezde birleştirerek 682 yılında İkinci Göktürk (Kutluk) Kağanlığı'nı kurdu ve 'devleti derleyip toplayan' anlamında 'İlteriş' unvanını aldı (Ergin, 2003).",
+      "Ötüken merkezli devlet düzenini yeniden tesis ettikten sonra kırk yedi kez sefere çıkıp yirmi kez büyük meydan savaşı kazanarak Çin, Kıtay ve Dokuz Oğuz baskılarını kırdı (Taşağıl, 2002).",
+      "Bilge Kağan ve Kül Tigin'in babası olan Kutluk İlteriş Kağan, 692 yılında vefat ettiğinde Türk milletinin siyasi varlığını ve töresini yeniden tarih sahnesine çıkarmıştı (Gömeç, 2006)."
+    ],
+    "dusunceleri": [
+      "Kutluk İlteriş Kağan, umutsuzluğun hâkim olduğu bir çağda az sayıdaki kararlı insanın sarsılmaz irade ve töre bilinciyle koca bir milleti yeniden ayağa kaldırabileceğini göstermiştir (Ergin, 2003).",
+      "Bilge Tonyukuk ile kurduğu devlet aklı ortaklığı sayesinde askerî cesareti akılcı strateji ve istihbaratla birleştirmiştir (Taşağıl, 2004).",
+      "Bağımsızlığın ancak kutsal yurt Ötüken'e sahip çıkmak ve boylar arası iç bölünmeleri sona erdirmekle korunabileceğine inanmıştır (Taşağıl, 2002)."
+    ],
+    "eserleri": [
+      {
+        "tur": "Devlet Kuruluşu • MS 682",
+        "baslik": "İkinci Doğu Göktürk (Kutluk) Kağanlığı",
+        "aciklama": "Yarım asırlık Çin hâkimiyetine son vererek Türk milletini Ötüken merkezli bağımsız devlet çatısı altında yeniden birleştiren diriliş hareketi (Taşağıl, 2004)."
+      },
+      {
+        "tur": "Siyasi & Askerî Miras • 682–692",
+        "baslik": "Töre Düzeninin İhyası ve 47 Sefer Harekâtı",
+        "aciklama": "Bozkır boylarını birleştiren ve Orhun Yazıtları döneminin siyasi zeminini hazırlayan kuruluş seferleri (Ergin, 2003)."
+      }
+    ],
+    "sozleri": [
+      "Dağılmış olan milleti yeniden derleyip topladım; töreyi ayağa kaldırıp yurdumuzu Ötüken'de yeniden kurdum.",
+      "On yedi er ile yola çıktık; istiklal inancı büyüdükçe binlere ulaştık.",
+      "Töresi olmayan millet dağılır; birliğini koruyan millet ise yeniden devlet kurar."
+    ],
+    "kaynakca": [
+      "Ergin, Muharrem (2003), Orhun Abideleri, Boğaziçi Yayınları, İstanbul.",
+      "Taşağıl, Ahmet (2004), Gök-Türkler II, Türk Tarih Kurumu Yayınları, Ankara.",
+      "Taşağıl, Ahmet (2002), 'İlteriş Kağan', TDV İslâm Ansiklopedisi, Cilt 22, İstanbul.",
+      "Gömeç, Saadettin (2006), Kök Türk Tarihi, Berikan Yayınevi, Ankara."
+    ]
+  },
+  {
+    "ad": "Hacı Bayram-ı Velî",
+    "donem": "OSMANLI KURULUŞ DÖNEMİ",
+    "unvan": "MUTASAVVIF, MÜDERRİS & İRFAN ÖNDERİ",
+    "kategoriler": [
+      "Bilgeler"
+    ],
+    "altBaslik": "Ankara'da ilim, el emeği ve toplumsal dayanışmayı birleştiren Bayramiyye yolunun kurucusu ve Akşemseddin'in hocası",
+    "gorsel": "haci-bayram-i-veli.png",
+    "varsayilanSiluet": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%232E5A44' d='M245 68 C295 68 325 112 315 168 L340 390 L190 390 L215 168 C205 115 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    "sahneGorsel": "haci-bayram-i-veli-sahne.jpg",
+    "sahneAciklama": "15. yüzyıl Ankara'sında Hacı Bayram Külliyesi, imece geleneği ve irfan meclisi",
+    "varsayilanSahne": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E6ECE6'/><path d='M0 190 Q240 145 480 185 T720 165 L720 260 L0 260 Z' fill='%232E5A44' opacity='0.24'/></svg>",
+    "tema": {
+      "arkaPlan": "#F3F5F0",
+      "solPanel": "#E6EAE2",
+      "kartRengi": "#FAFBF8",
+      "vurguRengi": "#2E5A44",
+      "vurguAcik": "rgba(46, 90, 68, 0.11)",
+      "baslikFontu": "'EB Garamond', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "anaSoz": "Noldu bu gönlüm noldu bu gönlüm / Derd ü gam ile doldu bu gönlüm.",
+    "biyografi": [
+      "1352 yılı civarında Ankara'nın Solfasol köyünde dünyaya gelen ve asıl adı Numan bin Ahmed olan Hacı Bayram-ı Velî, Ankara ve Bursa medreselerinde tefsir, hadis, fıkıh ve edebiyat tahsili görerek Kara Medrese'de müderrislik yaptı (Azamat, 1996).",
+      "Kayseri'de Somuncu Baba (Şeyh Hamid-i Velî) ile tanışmasının ardından ilmi birikimini tasavvufi terbiye ile bütünleştirdi; Ankara'ya dönerek Anadolu'da doğan ilk büyük tasavvuf ekolü olan Bayramiyye yolunu kurdu (Bayramoğlu, 1983).",
+      "Fetret Devri'nin toplumsal sarsıntıları içinde Ankara'da esnaf, çiftçi ve öğrencileri el emeği, imece ve kardeşlik etrafında örgütleyerek toplumsal huzuru pekiştirdi; Sultan II. Murad'ın özel hürmetini kazandı ve Akşemseddin ile Eşrefoğlu Rûmî gibi büyük şahsiyetleri yetiştirdi (Azamat, 1996).",
+      "1429 yılında Ankara'da vefat eden Hacı Bayram-ı Velî'nin dergâhı, yüzyıllar boyunca Anadolu'nun en önemli ilim ve dayanışma merkezlerinden biri olarak yaşadı (Bayramoğlu, 1983)."
+    ],
+    "dusunceleri": [
+      "Hacı Bayram-ı Velî, medrese ilmi ile gönül terbiyesini birleştirmiş; insanın ancak kendi alın teriyle çalışıp üreterek ve kazancını yoksullarla paylaşarak olgunlaşabileceğini savunmuştur (Azamat, 1996).",
+      "Toplumsal dayanışmayı kurumsallaştırmak için imece usulü tarım ve zanaat üretimini teşvik etmiş, ihtiyaç sahipleri için ortak yardımlaşma sandıkları oluşturmuştur (Bayramoğlu, 1983).",
+      "Yunus Emre çizgisini sürdürerek sade Türkçe ilahilerle halkın kalbine hitap etmiştir (Azamat, 1996)."
+    ],
+    "eserleri": [
+      {
+        "tur": "Tasavvuf & Sosyal Düzen • 15. Yüzyıl",
+        "baslik": "Bayramiyye Ekolü ve Ankara İmece Dayanışma Sistemi",
+        "aciklama": "İlim, zanaat, helal kazanç ve toplumsal yardımlaşmayı birleştiren Anadolu merkezli irfan ve sosyal dayanışma geleneği (Bayramoğlu, 1983)."
+      },
+      {
+        "tur": "Türkçe Tasavvuf Şiiri",
+        "baslik": "Hacı Bayram-ı Velî İlahileri",
+        "aciklama": "Yunus Emre üslubunda sade Türkçeyle kaleme alınan ve Anadolu irfan edebiyatının temel metinleri arasında yer alan manzumeler (Azamat, 1996)."
+      }
+    ],
+    "sozleri": [
+      "Noldu bu gönlüm noldu bu gönlüm / Derd ü gam ile doldu bu gönlüm.",
+      "Çalabım bir şâr yaratmış iki cihân âresinde / Bakıcak dîdâr görünür ol şârın kenâresinde.",
+      "İlim ve alın teri birleştiğinde hem gönül mamur olur hem memleket kalkınır.",
+      "Kibir kalesini yıkmayan, hikmet şehrine giremez."
+    ],
+    "kaynakca": [
+      "Azamat, Nihat (1996), 'Hacı Bayrâm-ı Velî', TDV İslâm Ansiklopedisi, Cilt 14, İstanbul.",
+      "Bayramoğlu, Fuat (1983), Hacı Bayram-ı Veli: Yaşamı, Soyu, Vakfı, Türk Tarih Kurumu Yayınları, Ankara."
+    ]
+  },
+  {
+    "ad": "Nef'î",
+    "donem": "OSMANLI 17. YÜZYIL",
+    "unvan": "KASİDE VE HİCİV ÜSTADI DİVAN ŞAİRİ",
+    "kategoriler": [
+      "Bilgeler"
+    ],
+    "altBaslik": "Görkemli kasideleri, gür sesi ve keskin hicivleriyle 17. yüzyıl klasik Türk şiirine damga vuran şair",
+    "gorsel": "nefi.png",
+    "varsayilanSiluet": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%237A232E' d='M245 68 C295 68 325 112 315 168 L340 390 L190 390 L215 168 C205 115 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    "sahneGorsel": "nefi-sahne.jpg",
+    "sahneAciklama": "17. yüzyıl İstanbul'unda divan edebiyatı meclisleri ve Nef'î'nin kaside sanatı",
+    "varsayilanSahne": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23EFE7E8'/><path d='M0 190 Q240 145 480 185 T720 165 L720 260 L0 260 Z' fill='%237A232E' opacity='0.24'/></svg>",
+    "tema": {
+      "arkaPlan": "#F8F3F4",
+      "solPanel": "#EFE6E8",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#7A232E",
+      "vurguAcik": "rgba(122, 35, 46, 0.11)",
+      "baslikFontu": "'EB Garamond', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "anaSoz": "Sözüm bir bahr-i bî-pâyândır ammâ gevheri çoktur.",
+    "biyografi": [
+      "1572 yılı civarında Erzurum'un Hasankale (Pasinler) ilçesinde dünyaya gelen ve asıl adı Ömer olan Nef'î, genç yaşta klasik edebiyat, Arapça ve Farsça tahsilini tamamlayarak yazdığı şiirlerle dikkat çekti; Gelibolulu Mustafa Âlî'nin teşvikiyle 'faydalı' anlamına gelen Nef'î mahlasını aldı (Akkuş, 2006).",
+      "I. Ahmed döneminde İstanbul'a gelerek devlet bürokrasisinde çeşitli görevler üstlendi; II. Osman ve özellikle Sultan IV. Murad'ın yakın takdirini kazanarak 17. yüzyılın en güçlü kaside şairi konumuna yükseldi (Karahan, 1972).",
+      "Ses ve ritim gücü yüksek kasidelerinin yanında, döneminin rüşvetçi, liyakatsiz ve kibirli yöneticilerini hedef alan keskin hicivlerini 'Sihâm-ı Kazâ' (Kaza Okları) adlı eserinde topladı (Akkuş, 1993).",
+      "Keskin eleştirileri sebebiyle dönemin yüksek devlet erkânının tepkisini çeken Nef'î, 1635 yılında İstanbul'da hayatını kaybetti ve Türk edebiyatında kaside ile hiciv türünün tartışmasız zirvelerinden biri olarak kaldı (Akkuş, 2006)."
+    ],
+    "dusunceleri": [
+      "Nef'î, şiirde sıradanlığı ve taklitçiliği reddederek yüksek bir özgüven, gür bir ses ahengi ve özgün hayal gücüyle klasik kaside formunu yenilemiştir (Karahan, 1972).",
+      "Toplumsal ve bürokratik yozlaşmaya karşı kalemini keskin bir eleştiri silahı olarak kullanmış, sözünü sakınmayan tavrıyla edebiyatta cesaretin simgesi olmuştur (Akkuş, 2006).",
+      "Türkçenin aruz vezni içindeki musiki ve hitabet kudretini en yüksek seviyeye çıkaran şairlerden biridir (Akkuş, 1993)."
+    ],
+    "eserleri": [
+      {
+        "tur": "Klasik Türk Şiiri • 17. Yüzyıl",
+        "baslik": "Türkçe ve Farsça Divanlar",
+        "aciklama": "Sultan IV. Murad ve devlet büyükleri için yazılmış görkemli kasideler ile incelikli gazellerden oluşan şiir külliyatı (Akkuş, 1993)."
+      },
+      {
+        "tur": "Edebî Hiciv • 17. Yüzyıl",
+        "baslik": "Sihâm-ı Kazâ (Kaza Okları)",
+        "aciklama": "Dönemin toplumsal ve idari aksaklıklarını sert ve nüktedan bir dille eleştiren hiciv şiirleri derlemesi (Akkuş, 2006)."
+      }
+    ],
+    "sozleri": [
+      "Sözüm bir bahr-i bî-pâyândır ammâ gevheri çoktur.",
+      "Tûti-i mu'cize-gûyem ne desem lâf değil / Çerh ile söyleşemem âyînesi sâf değil.",
+      "Bize kâfir demiş müftî efendi / Tutalım ben ana diyem müselmân.",
+      "Kalem eğilmedikçe sözün kudreti eksilmez."
+    ],
+    "kaynakca": [
+      "Akkuş, Metin (1993), Nef'î Divanı, Akçağ Yayınları, Ankara.",
+      "Akkuş, Metin (2006), 'Nef'î', TDV İslâm Ansiklopedisi, Cilt 32, İstanbul.",
+      "Karahan, Abdülkadir (1972), Nef'î: Hayatı, Sanatı, Şiirleri, Varlık Yayınları, İstanbul."
+    ]
+  },
+  {
+    "ad": "Nâbî",
+    "donem": "OSMANLI 17. YÜZYIL",
+    "unvan": "HİKEMÎ ŞİİR ÜSTADI & MÜTEFEKKİR",
+    "kategoriler": [
+      "Bilgeler"
+    ],
+    "altBaslik": "Hayriyye ve Tuhfetü'l-Haremeyn ile Türk şiirine hikmet, ahlak ve toplumsal eleştiri derinliği kazandıran şair",
+    "gorsel": "nabi.png",
+    "varsayilanSiluet": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%23255E6E' d='M245 68 C295 68 325 112 315 168 L340 390 L190 390 L215 168 C205 115 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    "sahneGorsel": "nabi-sahne.jpg",
+    "sahneAciklama": "Halep ve İstanbul ilim meclislerinde Nâbî'nin hikemî şiir geleneği ve Hayriyye'nin yazılışı",
+    "varsayilanSahne": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E4ECEE'/><path d='M0 190 Q240 145 480 185 T720 165 L720 260 L0 260 Z' fill='%23255E6E' opacity='0.24'/></svg>",
+    "tema": {
+      "arkaPlan": "#F1F5F6",
+      "solPanel": "#E4ECEE",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#255E6E",
+      "vurguAcik": "rgba(37, 94, 110, 0.11)",
+      "baslikFontu": "'EB Garamond', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "anaSoz": "Bende yok sabr u sükûn sende vefâdan zerre / İki yoktan ne çıkar fikredelim bir kerre.",
+    "biyografi": [
+      "1642 yılında Şanlıurfa'da (Ruhâ) dünyaya gelen ve asıl adı Yusuf olan Nâbî, genç yaşta iyi bir medrese ve edebiyat eğitimi aldıktan sonra yirmi dört yaşındayken İstanbul'a giderek Sultan IV. Mehmed'in musahibi Mustafa Paşa'nın himayesine girdi ve divan kâtipliği görevinde bulundu (Bilkan, 2006).",
+      "1678 yılında çıktığı hac yolculuğunun izlenimlerini akıcı ve sanatkârane bir nesirle 'Tuhfetü'l-Haremeyn' adlı eserinde topladı; hamisi Mustafa Paşa'nın vefatının ardından yaklaşık yirmi beş yıl yaşadığı Halep'te en olgun eserlerini kaleme aldı (Kaplan, 2008).",
+      "Oğlu Ebülhayr Mehmed Çelebi'ye öğütler vermek amacıyla 1701 yılında Halep'te yazdığı 'Hayriyye', 17. yüzyıl Osmanlı toplumunun ahlak, eğitim ve yönetim meselelerini aydınlatan bir başyapıt oldu (Bilkan, 1997).",
+      "Baltacı Mehmed Paşa'nın sadrazamlığı sırasında İstanbul'a dönerek darphane eminliği ve başmuhasebecilik görevlerinde bulunan Nâbî, 10 Nisan 1712 tarihinde İstanbul'da vefat etti (Bilkan, 2006)."
+    ],
+    "dusunceleri": [
+      "Nâbî, klasik Türk şiirinde soyut aşk mazmunlarının yanına hayat tecrübesini, aklı, hikmeti ve toplumsal ahlak eleştirisini yerleştirerek 'Nâbî Ekolü' olarak bilinen hikemî şiir çığırını açmıştır (Bilkan, 2006).",
+      "Hayriyye'de gençlere rüşvetten ve gösterişten uzak durmayı, pozitif ilimleri ve yabancı dilleri öğrenmeyi, el emeğiyle geçinmeyi ve toplum yararına çalışmayı öğütlemiştir (Kaplan, 2008).",
+      "Kuru söz kalabalığı yerine az kelimeyle derin anlam ifade eden atasözü niteliğinde beyitler söylemeyi sanat anlayışının esası yapmıştır (Bilkan, 1997)."
+    ],
+    "eserleri": [
+      {
+        "tur": "Ahlak & Eğitim Mesnevisi • 1701",
+        "baslik": "Hayriyye (Hayrî-nâme)",
+        "aciklama": "Oğluna hitaben yazılmış; dönemin toplumsal hayatını, meslek ahlakını, ilim anlayışını ve insan ilişkilerini hikmetli bir dille anlatan klasik mesnevi (Kaplan, 2008)."
+      },
+      {
+        "tur": "Gezi & Nesir • 1682",
+        "baslik": "Tuhfetü'l-Haremeyn",
+        "aciklama": "İstanbul'dan Hicaz'a uzanan hac yolculuğunu şehir tasvirleri ve edebî gözlemlerle aktaran klasik Osmanlı seyahatnamesi (Bilkan, 2006)."
+      },
+      {
+        "tur": "Şiir & Münşeat Külliyatı",
+        "baslik": "Türkçe Divan ve Münşeât",
+        "aciklama": "Hikemî gazelleri ve dönemin devlet adamlarıyla yaptığı edebî-resmî yazışmalardan oluşan külliyat (Bilkan, 1997)."
+      }
+    ],
+    "sozleri": [
+      "Bende yok sabr u sükûn sende vefâdan zerre / İki yoktan ne çıkar fikredelim bir kerre.",
+      "Bağ-ı dehrin hem hazânın hem bahârın görmüşüz / Biz neşâtın da gamın da rûzgârın görmüşüz.",
+      "Sakın terk-i edebden kûy-ı mahbûb-ı Hudâ'dır bu / Nazargâh-ı İlâhî'dir Makâm-ı Mustafâ'dır bu.",
+      "İlim bir lücce-i bî-sâhildir; anda âlim geçinen câhildir."
+    ],
+    "kaynakca": [
+      "Bilkan, Ali Fuat (1997), Nâbî Dîvânı I-II, Millî Eğitim Bakanlığı Yayınları, İstanbul.",
+      "Bilkan, Ali Fuat (2006), 'Nâbî', TDV İslâm Ansiklopedisi, Cilt 32, İstanbul.",
+      "Kaplan, Mahmut (2008), Hayriyye-i Nâbî, Atatürk Kültür Merkezi Yayınları, Ankara."
+    ]
+  },
+  {
+    "ad": "Ahmet Cevdet Paşa",
+    "donem": "YAKIN ÇAĞ & CUMHURİYET",
+    "unvan": "HUKUKÇU, TARİHÇİ & DEVLET ADAMI",
+    "kategoriler": [
+      "Bilgeler",
+      "Devlet Adamları"
+    ],
+    "altBaslik": "Mecelle-i Ahkâm-ı Adliyye ile modern Türk medeni hukukunun temelini atan ve Târih-i Cevdet'i yazan bilgin",
+    "gorsel": "ahmet-cevdet-pasa.png",
+    "varsayilanSiluet": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%237D2631' d='M245 68 C295 68 325 112 315 168 L340 390 L190 390 L215 168 C205 115 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    "sahneGorsel": "ahmet-cevdet-pasa-sahne.jpg",
+    "sahneAciklama": "Mecelle Cemiyeti çalışmaları, Târih-i Cevdet ve 19. yüzyıl Osmanlı hukuk-eğitim reformları",
+    "varsayilanSahne": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23EFE8E9'/><path d='M0 190 Q240 145 480 185 T720 165 L720 260 L0 260 Z' fill='%237D2631' opacity='0.24'/></svg>",
+    "tema": {
+      "arkaPlan": "#F8F4F4",
+      "solPanel": "#EFE7E7",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#7D2631",
+      "vurguAcik": "rgba(125, 38, 49, 0.10)",
+      "baslikFontu": "'Cinzel', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "anaSoz": "Ezmanın tagayyürü ile ahkâmın tagayyürü inkâr olunamaz.",
+    "biyografi": [
+      "26 Mart 1822 tarihinde Lofça'da dünyaya gelen Ahmed Cevdet, İstanbul'da klasik medrese ilimlerinin yanında matematik, astronomi, tarih ve Fransızca öğrenerek Doğu ve Batı kültürünü birleştiren seçkin bir ilim insanı olarak yetişti (Halaçoğlu ve Aydın, 1989).",
+      "Encümen-i Dâniş üyeliği ve Vak'anüvislik (resmî devlet tarihçiliği) görevlerinde bulunarak 1774–1826 yılları arasındaki Osmanlı tarihini arşiv belgelerine dayanarak incelediği on iki ciltlik 'Târih-i Cevdet'i kaleme aldı (Ahmet Cevdet Paşa, 1991).",
+      "1868–1876 yılları arasında başkanlığını yürüttüğü Mecelle Cemiyeti ile İslam borçlar, eşya ve yargılama hukukunu modern kanun maddeleri biçiminde sistemleştiren 'Mecelle-i Ahkâm-ı Adliyye'yi hazırladı; ayrıca Adliye, Maarif, Evkaf ve Dahiliye nazırlıkları yaptı (Aydın, 2003).",
+      "Fuad Paşa ile birlikte Türkçenin ilk modern dil bilgisi kitaplarından 'Kavâid-i Osmâniyye'yi yazan ve kızı Fatma Aliye Hanım'ın yetişmesine öncülük eden Ahmet Cevdet Paşa, 26 Mayıs 1895 tarihinde İstanbul'da vefat etti (Halaçoğlu ve Aydın, 1989)."
+    ],
+    "dusunceleri": [
+      "Ahmet Cevdet Paşa, hukuk reformunda ne yabancı kanunların körü körüne tercüme edilmesini ne de çağın ihtiyaçlarına kapalı kalınmasını doğru bulmuş; kendi hukuk birikimini modern kanun tekniğiyle birleştiren Mecelle sentezini savunmuştur (Aydın, 2003).",
+      "Tarih yazıcılığında olayları yalnızca kronolojik aktarmak yerine sebep-sonuç ilişkileri, kurumların işleyişi ve arşiv belgeleri üzerinden eleştirel biçimde tahlil etmiştir (Halaçoğlu ve Aydın, 1989).",
+      "Türkçenin sadeleşmesi, standart gramer kurallarına kavuşması ve kadınların iyi eğitim alması gerektiğini savunmuştur (Ahmet Cevdet Paşa, 1991)."
+    ],
+    "eserleri": [
+      {
+        "tur": "Hukuk & Kanunname • 1869–1876",
+        "baslik": "Mecelle-i Ahkâm-ı Adliyye",
+        "aciklama": "1851 maddeden oluşan, genel hukuk ilkelerini ve medeni hukuk hükümlerini modern kanun maddeleri halinde düzenleyen anıtsal hukuk eseri (Aydın, 2003)."
+      },
+      {
+        "tur": "Tarih Külliyatı • 12 Cilt",
+        "baslik": "Târih-i Cevdet",
+        "aciklama": "Küçük Kaynarca Antlaşması'ndan Yeniçeri Ocağı'nın kaldırılışına kadar uzanan dönemi resmî belgelere dayanarak inceleyen başyapıt (Halaçoğlu ve Aydın, 1989)."
+      },
+      {
+        "tur": "Hatırat & Dil Bilimi",
+        "baslik": "Tezâkir, Ma'rûzât ve Kavâid-i Osmâniyye",
+        "aciklama": "Tanzimat dönemi siyasetine birinci elden ışık tutan Tezâkir ve Ma'rûzât ile Türkçenin modern gramer kitabı Kavâid-i Osmâniyye (Ahmet Cevdet Paşa, 1991)."
+      }
+    ],
+    "sozleri": [
+      "Ezmanın tagayyürü ile ahkâmın tagayyürü inkâr olunamaz.",
+      "Hukuk ve adalet bir devletin ruhudur; o ruh zayıfladığında kurumlar ayakta kalamaz.",
+      "Tarih, geçmişin hikâyesi değil, geleceğin siyasetine ışık tutan tecrübe hazinesidir.",
+      "Bir milletin kendi hukukunu kendi diliyle ve çağın usulüyle yazması en büyük medeniyet eseridir."
+    ],
+    "kaynakca": [
+      "Halaçoğlu, Yusuf ve Aydın, M. Âkif (1989), 'Cevdet Paşa', TDV İslâm Ansiklopedisi, Cilt 7, İstanbul.",
+      "Aydın, M. Âkif (2003), 'Mecelle-i Ahkâm-ı Adliyye', TDV İslâm Ansiklopedisi, Cilt 28, İstanbul.",
+      "Ahmet Cevdet Paşa (1991), Tezâkir 1–40 (Haz. Cavid Baysun), Türk Tarih Kurumu Yayınları, Ankara."
+    ]
+  },
+  {
+    "ad": "Ali Fuat Cebesoy",
+    "donem": "MİLLÎ MÜCADELE & CUMHURİYET",
+    "unvan": "KOMUTAN, DİPLOMAT & DEVLET ADAMI",
+    "kategoriler": [
+      "Komutanlar",
+      "Devlet Adamları"
+    ],
+    "altBaslik": "Amasya Genelgesi'ni imzalayan, Kuvâ-yi Milliye'yi teşkilatlandıran ve Moskova Antlaşması'nı imzalayan komutan",
+    "gorsel": "ali-fuat-cebesoy.png",
+    "varsayilanSiluet": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 450'><path fill='%233E5245' d='M245 68 C295 68 325 112 315 168 L340 390 L190 390 L215 168 C205 115 220 68 245 68 Z'/><path fill='%2322201E' d='M0 385 Q180 350 400 385 L400 450 L0 450 Z'/></svg>",
+    "sahneGorsel": "ali-fuat-cebesoy-sahne.jpg",
+    "sahneAciklama": "Amasya kararları, Batı Anadolu Kuvâ-yi Milliye komutanlığı ve 1921 Moskova diplomasisi",
+    "varsayilanSahne": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 260'><rect width='720' height='260' fill='%23E7ECE8'/><path d='M0 190 Q240 145 480 185 T720 165 L720 260 L0 260 Z' fill='%233E5245' opacity='0.24'/></svg>",
+    "tema": {
+      "arkaPlan": "#F5F7F5",
+      "solPanel": "#E8EDE9",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#3E5245",
+      "vurguAcik": "rgba(62, 82, 69, 0.11)",
+      "baslikFontu": "'Cinzel', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "anaSoz": "Vatanın bütünlüğü ve milletin istiklali tehlikededir; kurtuluş ancak milletin azim ve kararıyla gerçekleşecektir.",
+    "biyografi": [
+      "23 Eylül 1882 tarihinde İstanbul'da dünyaya gelen Ali Fuat, Harp Okulu ve Harp Akademisi'nde Mustafa Kemal Atatürk ile sınıf arkadaşı olarak yetişti; Trablusgarp, Balkan ve I. Dünya Savaşı cephelerinde Sina-Filistin ve Kafkas cephelerinde kolordu komutanlığı yaptı (Turan, 1993).",
+      "Mondros Mütarekesi sonrasında Ankara'daki 20. Kolordu Komutanı olarak Anadolu'nun ortasında düzenli bir birlik muhafaza etti; Haziran 1919'da Mustafa Kemal Paşa, Rauf Orbay ve Refet Bele ile birlikte Amasya Genelgesi'ni hazırlayıp imzaladı (Cebesoy, 2000).",
+      "Sivas Kongresi kararıyla 'Umum Kuvâ-yi Milliye Komutanı' tayin edilerek Batı Anadolu'daki direniş birliklerini koordine etti; 1920 sonunda TBMM Hükûmeti'nin ilk Moskova Büyükelçisi olarak görevlendirilerek 16 Mart 1921 Moskova Antlaşması'nın imzalanmasını sağladı (Turan, 1993).",
+      "Cumhuriyet döneminde TBMM Başkanlığı, Bayındırlık ve Ulaştırma Bakanlıkları görevlerinde bulunan Ali Fuat Cebesoy, 10 Ocak 1968 tarihinde İstanbul'da vefat etti (Cebesoy, 2002)."
+    ],
+    "dusunceleri": [
+      "Ali Fuat Cebesoy, Millî Mücadele'nin ilk günlerinden itibaren Anadolu'nun iç bölgelerinde düzenli ordu çekirdeğini korumanın ve halk direnişini tek merkezde birleştirmenin kurtuluşun anahtarı olduğunu savunmuştur (Cebesoy, 2000).",
+      "Askerî mücadelenin diplomatik kazanımlarla desteklenmesi gerektiğine inanarak genç TBMM Hükûmeti'nin dış politikada tanınması ve lojistik destek sağlaması için başarılı bir diplomasi yürütmüştür (Turan, 1993).",
+      "Hatırat eserleriyle Millî Mücadele'nin karar alma süreçlerini ve arkadaşlık dayanışmasını gelecek nesillere belge olarak aktarmıştır (Cebesoy, 2002)."
+    ],
+    "eserleri": [
+      {
+        "tur": "Tarih & Hatırat • 1953–1960",
+        "baslik": "Millî Mücadele Hatıraları, Moskova Hatıraları ve Sınıf Arkadaşım Atatürk",
+        "aciklama": "Amasya Genelgesi'nden Kuvâ-yi Milliye teşkilatına, Moskova Antlaşması'ndan Cumhuriyet'in kuruluş yıllarına uzanan birinci elden tarihî hatırat serisi (Cebesoy, 2000)."
+      },
+      {
+        "tur": "Diplomasi • 16 Mart 1921",
+        "baslik": "Moskova Antlaşması Müzakereleri",
+        "aciklama": "TBMM Hükûmeti'nin doğu sınırlarını ve uluslararası konumunu güçlendiren diplomatik antlaşma süreci (Turan, 1993)."
+      }
+    ],
+    "sozleri": [
+      "Vatanın bütünlüğü ve milletin istiklali tehlikededir; kurtuluş ancak milletin azim ve kararıyla gerçekleşecektir.",
+      "Anadolu'nun bağrında korunan her düzenli birlik, istiklal yürüyüşünün dayanağıdır.",
+      "Cephede kazanılan direniş, masada basiretli diplomasi ile tamamlanır."
+    ],
+    "kaynakca": [
+      "Cebesoy, Ali Fuat (2000), Millî Mücadele Hatıraları, Temel Yayınları, İstanbul.",
+      "Cebesoy, Ali Fuat (2002), Moskova Hatıraları, Temel Yayınları, İstanbul.",
+      "Turan, Şerafettin (1993), 'Cebesoy, Ali Fuat', TDV İslâm Ansiklopedisi, Cilt 7, İstanbul."
+    ]
   }
 ];
