@@ -5307,7 +5307,10 @@ const SAHSIYETLER = [
       "9. yüzyılın ilk yarısında, cebir biliminin kurucu çağında yaşamış olan Ebû Fazl Abdülhamid bin Vâsi bin Türk (İbn Türk), Türkistan ve İslam bilim çevrelerinde yetişmiş erken dönem matematikçilerinden biridir (Sayılı, 1991).",
       "İkinci dereceden denklemlerin (özellikle katışık denklemlerin) çözümünde hem cebirsel işlemleri hem de geometrik alan ve şekil ispatlarını bir arada kullanarak matematiksel ispat geleneğinin gelişmesine katkıda bulundu (Dosay Gökdoğan, 1997).",
       "Hârizmî ile aynı bilimsel iklim içinde şekillenen çalışmaları, cebir literatürünün erken metinleri arasında özel bir yer tutar (Sayılı, 1991).",
-      "İbn Türk'ün Türk-İslam Medeniyeti çerçevesindeki faaliyetleri ve matematikçi & cebir bilgini kimliği, cebir tarihinin kurucu aşamasında sayısal yöntemlerle geometrik mantığın buluşmasını gösterir (Dosay Gökdoğan, 1997)."
+      "İbn Türk'ün Türk-İslam Medeniyeti çerçevesindeki faaliyetleri ve matematikçi & cebir bilgini kimliği, cebir tarihinin kurucu aşamasında sayısal yöntemlerle geometrik mantığın buluşmasını gösterir (Dosay Gökdoğan, 1997).",
+      "İbn Türk'ün çalışmalarında öne çıkan temel özellik, soyut cebirsel işlemleri yalnızca sembolik veya sayısal bir kural olmaktan çıkarıp geometrik şekiller ve alan ispatlarıyla somutlaştırmasıdır. Bu yöntem, ikinci dereceden denklemlerin çözümünde görsel akıl yürütme ile cebirsel düzeni bir araya getirerek matematiksel ispat geleneğini güçlendirmiştir.",
+      "Abbasi ilim muhitinin şekillendiği 9. yüzyılda geliştirilen bu yaklaşım, İslam dünyasında cebir literatürünün ilk halkalarından biri olarak değerlendirilir. Denklemlerin sınıflandırılması ve mantıksal gerekçelendirilmesi, kendisinden sonra gelen matematikçilerin sistematik cebir metinlerine zemin hazırlamıştır.",
+      "Bunun yanı sıra ölçüm, oran ve hesaplama tekniklerinin günlük hayat ve mühendislik uygulamalarıyla kurduğu bağ, teorik matematiğin pratik karşılığını gösterir. İbn Türk'ün bıraktığı miras, erken dönem bilim tarihinde kuramsal akıl yürütme ile uygulamalı hesabın kesiştiği önemli bir dönüm noktası olarak öne çıkar."
     ],
     "dusunceleri": [
       "İbn Türk, cebirsel çözümlerin yalnızca hesap kuralı olarak kalmaması, geometrik ispatlarla mantıksal olarak temellendirilmesi gerektiğini savunmuştur (Sayılı, 1991).",
@@ -5357,7 +5360,10 @@ const SAHSIYETLER = [
       "14. yüzyılın sonlarında Kâşân'da dünyaya gelen Gıyâseddin Cemşîd el-Kâşî, aritmetik, cebir, geometri ve astronomi alanlarında derin bir eğitim aldıktan sonra Uluğ Bey'in davetiyle Semerkant'a giderek rasathane ve medrese çalışmalarında yer aldı (Sayılı, 1994).",
       "Aritmetik ve ondalık kesirlerin kullanımını sistematik hale getirdiği 'Miftâhü'l-Hüsâb' adlı eseriyle hesap tekniğinde büyük ilerleme sağladı; Pi (π) sayısının değerini ondalık sistemde yüksek bir hassasiyetle hesapladı (Unat, 2012).",
       "Semerkant'taki bilimsel hayatı, rasathane gözlemleri ve medrese ortamını babasına yazdığı mektuplarla ayrıntılı biçimde aktararak bilim tarihi açısından çok değerli bir belge bıraktı (Sayılı, 1994).",
-      "1429 yılında Semerkant'ta vefat eden Kâşî, Zîc-i Hâkânî ve Zîc-i Uluğ Bey geleneğine büyük katkı sundu (Unat, 2012)."
+      "1429 yılında Semerkant'ta vefat eden Kâşî, Zîc-i Hâkânî ve Zîc-i Uluğ Bey geleneğine büyük katkı sundu (Unat, 2012).",
+      "Gıyâseddin Cemşîd el-Kâşî'nin bilim tarihindeki en kalıcı katkılarından biri, kesirli hesaplamalarda ondalık sistemin kullanımını kapsamlı biçimde işlemesi ve karmaşık aritmetik işlemleri sadeleştirmesidir. Miftâhü'l-Hüsâb'da kök alma, oran-orantı ve sayısal yaklaşımlara getirdiği yöntemler, hesap tekniğinde büyük bir pratiklik sağlamıştır (Sayılı, 1994; Unat, 2012).",
+      "Semerkant'taki bilimsel çevre içinde Uluğ Bey ve dönemin diğer astronomlarıyla yürüttüğü ortak çalışmalar, gözlem hassasiyeti ile matematiksel hesabı birleştiren güçlü bir araştırma kültürü yaratmıştır. Gezegen hareketleri, tutulmalar ve trigonometrik tablolar üzerine üretilen birikim, Zîc geleneğinin olgunlaşmasına doğrudan katkı sunmuştur (Sayılı, 1994).",
+      "Kâşî'nin babasına gönderdiği mektuplar ise yalnızca teknik bir astronomi anlatısı değil, 15. yüzyıl Semerkant'ında bilim insanlarının gündelik çalışmalarını, rasathane faaliyetlerini ve entelektüel ortamını yansıtan nadir bir birincil kaynak niteliğindedir. Bu sayede Semerkant ilim havzasının kurumsal dokusu bugün de ayrıntılı biçimde izlenebilmektedir (Sayılı, 1994)."
     ],
     "dusunceleri": [
       "Gıyâseddin Cemşîd el-Kâşî, ondalık kesirlerin astronomik ve mühendislik hesaplamalarda sağladığı pratikliği ve kesinliği vurgulamıştır (Sayılı, 1994).",
@@ -5412,7 +5418,10 @@ const SAHSIYETLER = [
       "14. yüzyılın ortalarında Bursa'da doğan Süleyman Çelebi, Yıldırım Bayezid döneminde Bursa Ulu Camii imamlığına ('İmâm-ı Sultânî') getirildi ve Emir Sultan çevresindeki irfan ortamında yetişti (Ateş, 2009).",
       "1409 yılında Bursa'da kaleme aldığı 'Vesîletü'n-Necât' (Kurtuluş Vesilesi) adlı mesnevisiyle Peygamber sevgisini ve sîret anlatısını sade, içten ve akıcı bir Anadolu Türkçesiyle dile getirdi (Timurtaş, 1980).",
       "Eser, kısa sürede Bursa'dan başlayarak tüm Anadolu ve Rumeli'de okunan, törenlerde ve toplumsal anmalarda yaşatılan ortak bir kültür metnine dönüştü (Ateş, 2009).",
-      "1422 yılında Bursa'da vefat eden Süleyman Çelebi, Türkçenin dini ve edebi anlatıdaki gücünü asırlar boyu diri tutan nadir şairlerden biri olarak anıldı (Timurtaş, 1980)."
+      "1422 yılında Bursa'da vefat eden Süleyman Çelebi, Türkçenin dini ve edebi anlatıdaki gücünü asırlar boyu diri tutan nadir şairlerden biri olarak anıldı (Timurtaş, 1980).",
+      "Süleyman Çelebi, Vesîletü'n-Necât'ta (Mevlid) derin bir manevi ve tasavvufi özü halkın günlük konuşma diline yakın, açık ve ritmik bir Türkçeyle buluşturarak metnin geniş kitlelerce benimsenmesini sağlamıştır. Ağır ve anlaşılması güç bir dil yerine samimi bir hitap seçmesi, eserin nesilden nesile aktarılmasında belirleyici rol oynamıştır.",
+      "Bursa'da başlayan bu okuma ve anma geleneği, zamanla yalnızca bir edebi metnin okunmasıyla sınırlı kalmayıp toplumsal hayatın sevinç, hüzün ve dayanışma anlarında bir araya gelinen ortak bir kültürel törene dönüşmüştür. Böylece edebiyat ile gündelik yaşam arasında güçlü ve süreklilik taşıyan bir bağ kurulmuştur.",
+      "Vezin, kafiye ve anlatım bütünlüğü açısından erken dönem Anadolu Türkçesinin olgun örneklerinden sayılan eser, klasik Türk şiirinin manzum hikâye ve mesnevi geleneği içinde özel bir konuma sahiptir. Süleyman Çelebi'nin bıraktığı miras, dilin estetik gücüyle manevi hafızanın nasıl bütünleştiğini gösteren seçkin bir örnektir."
     ],
     "dusunceleri": [
       "Süleyman Çelebi, yüksek manevi ve edebi konuların halkın anladığı duru Türkçe ile ifade edilmesinin gönüllerde daha derin yankı bulacağına inanmıştır (Timurtaş, 1980).",
@@ -5463,7 +5472,10 @@ const SAHSIYETLER = [
       "16. yüzyılda İstanbul Galata'da tersane çevrelerinde yetişen Seydi Ali Reis, Akdeniz denizciliğinde Barbaros ve Sinan Paşa donanmalarında görev aldı; astronomi, deniz coğrafyası ve haritacılıkta derinleşti (Kütükoğlu, 2009).",
       "1554 yılında Hint Kaptanlığına getirilerek Basra'dan Mısır'a donanmayı ulaştırmak üzere yola çıktı; Hint Okyanusu'ndaki fırtınalar ve Portekiz kuvvetleriyle karşılaşmaların ardından Hindistan, Orta Asya ve İran üzerinden karadan İstanbul'a döndü (Şeşen, 1995).",
       "Bu zorlu yolculuğu ve gördüğü coğrafyaları 'Mir'atü'l-Memâlik' (Memleketlerin Aynası) adlı seyahatnamesinde kaleme aldı; Hint Okyanusu denizciliği ve astronomi bilgisini ise 'Kitâbü'l-Muhît'te topladı (Kütükoğlu, 2009).",
-      "1562 yılında İstanbul'da vefat eden Seydi Ali Reis, Osmanlı deniz coğrafyası ve seyahat edebiyatının en özgün isimlerinden biri oldu (Şeşen, 1995)."
+      "1562 yılında İstanbul'da vefat eden Seydi Ali Reis, Osmanlı deniz coğrafyası ve seyahat edebiyatının en özgün isimlerinden biri oldu (Şeşen, 1995).",
+      "Seydi Ali Reis'in denizcilik ve coğrafya alanındaki değeri, açık denizlerde yaşadığı fiilî tecrübeyi yazılı kaynaklar ve gözlem notlarıyla birleştirmesinden gelir. Hint Okyanusu seferleri sırasında karşılaştığı muson rüzgârları, fırtınalar ve rota değişiklikleri, deniz bilgisinin masa başında değil saha pratiğiyle sınandığını gösterir.",
+      "Kitâbü'l-Muhît'te derlediği astronomi, yön bulma, enlem, rüzgâr ve liman bilgileri, Osmanlı denizcilerinin Hint Okyanusu ve çevresindeki seyir koşullarını daha sistemli kavramasına hizmet etmiştir. Denizcilik ile coğrafyayı aynı rehberde buluşturan bu yaklaşım, Osmanlı coğrafya yazınının ufkunu genişletmiştir.",
+      "Mir'âtü'l-Memâlik ise bir deniz komutanının diplomatik temaslarını, farklı coğrafyalardaki gözlemlerini ve dönüş yolculuğunun zorluklarını akıcı bir dille aktaran kıymetli bir seyahatnamedir. Eser, 16. yüzyıl Osmanlı dünyasının dış coğrafyalarla kurduğu temasları ve gözlem kültürünü belgeleyen özgün bir kaynak olarak öne çıkar."
     ],
     "dusunceleri": [
       "Seydi Ali Reis, denizciliği yıldız gözlemleri, rüzgâr/muson rejimleri ve kıyı coğrafyası bilgisiyle desteklenen bilimsel bir uzmanlık alanı olarak görmüştür (Kütükoğlu, 2009).",
@@ -5519,7 +5531,10 @@ const SAHSIYETLER = [
       "17. yüzyılın ilk yarısında Enderun'da yetişen ve saray/divan teşkilatında görevler alan Koçi Bey (Gömürgenli Mustafa Bey), Sultan IV. Murad'ın yakın güvenini kazandı (Emecen, 2002).",
       "1631 yılında Sultan IV. Murad'ın isteğiyle devlet teşkilatındaki aksaklıkları, tımar sistemindeki bozulmaları, rüşvet ve iltimas sorunlarını teşhis eden ünlü risalesini sundu; daha sonra Sultan İbrahim'e de bir layiha takdim etti (Koçi Bey, 2008).",
       "Kurumsal hafıza ve teşkilat tarihi açısından son derece değerli olan bu metinler, klasik dönem düzeninin nasıl işlediğine ve hangi noktalarda sarsıldığına dair temel kaynaklar arasına girdi (Emecen, 2002).",
-      "17. yüzyılın ortalarında vefat eden Koçi Bey, Osmanlı ıslahat literatürünün en bilinen simalarından biri olarak yer aldı (Koçi Bey, 2008)."
+      "17. yüzyılın ortalarında vefat eden Koçi Bey, Osmanlı ıslahat literatürünün en bilinen simalarından biri olarak yer aldı (Koçi Bey, 2008).",
+      "Koçi Bey'in risaleleri, 17. yüzyıl Osmanlı idari ve mali kurumlarında yaşanan dönüşümleri içeriden bakan bir devlet görevlisinin gözlemleriyle aktarması bakımından büyük önem taşır. Tımar düzeni, dirlik tevcihi, kapıkulu ocakları ve yargı-ilmiye işleyişindeki aksaklıkları somut örneklerle ele alarak kurumların işleyişine dair ayrıntılı bir tablo sunar.",
+      "Metinlerinde klasik dönem düzenini bir referans noktası olarak alması, dönemin ıslahat düşüncesinde kurumsal denge ve kanun düzenine duyulan arayışı yansıtır. Bozulmanın yalnızca bireysel kusurlarla değil, usul ve liyakat zayıflamasıyla da ilişkili olduğunu göstermesi bakımından dikkat çekicidir.",
+      "Koçi Bey'in padişahlara sunduğu raporlar, Osmanlı siyasetname ve layiha geleneğinin en bilinen halkalarından biri olarak tarihçilere kurum içi gerilimleri ve reform tartışmalarını anlamada temel bir dayanak sağlar. Bu yönüyle risaleler, 17. yüzyıl Osmanlı bürokrasisinin öz-eleştiri ve raporlama kültürünü yansıtan kalıcı belgelerdir."
     ],
     "dusunceleri": [
       "Koçi Bey, kurumsal bozulmaların ancak liyakat, kanunlara bağlılık ve düzenli denetimle giderilebileceğini savunmuştur (Koçi Bey, 2008).",
@@ -5569,7 +5584,10 @@ const SAHSIYETLER = [
       "1703 yılında Erzurum'un Hasankale ilçesinde dünyaya gelen İbrahim Hakkı, babası Derviş Osman'dan ve Erzurum'daki hocalardan tefsir, hadis, fıkıh, astronomi, fizik, anatomi ve edebiyat eğitimi aldı (Hürmen, 2000).",
       "Tillo'da (Aydınlar) Şeyh İsmail Fakirullah'ın yanında manevi terbiye gördü; hocasına duyduğu derin bağlılığın bir ifadesi olarak güneşin yılın belirli bir gününde türbe penceresinden ışığın hocasının kabrine düşmesini sağlayan ünlü ışık düzeneğini kurdu (Hürmen, 2000).",
       "Evrenin yaratılışından gök cisimlerine, insan bedeninden psikolojiye, ahlaktan tasavvufa kadar geniş bir yelpazeyi kuşatan ansiklopedik eseri 'Mârifetnâme'yi (1757) kaleme aldı (Çelebioğlu, 1988).",
-      "1780 yılında Tillo'da vefat eden Erzurumlu İbrahim Hakkı, Doğu Anadolu'da ilim, irfan ve ansiklopedik bilgi geleneğinin en güçlü temsilcilerinden biri olarak yaşadı (Hürmen, 2000)."
+      "1780 yılında Tillo'da vefat eden Erzurumlu İbrahim Hakkı, Doğu Anadolu'da ilim, irfan ve ansiklopedik bilgi geleneğinin en güçlü temsilcilerinden biri olarak yaşadı (Hürmen, 2000).",
+      "Erzurumlu İbrahim Hakkı, hem tasavvufi ahlakı hem de doğa ve evren bilgisini tek bir bütüncül bakışta toplamaya çalışan ansiklopedik bir ilim adamıdır. Marifetnâme'de astronomi, coğrafya, beden bilgisi ve ahlak bahislerini bir araya getirmesi, Osmanlı ilim geleneğinde kâinatı anlama çabasının geniş kapsamını gösterir.",
+      "Tillo'da kurduğu ışık düzeni, astronomi ve optik bilgisinin ince bir hesapla mimariye ve vefa duygusuna dönüştürülmesinin çarpıcı bir örneğidir. Bu uygulama, bilimsel bilginin yalnızca kuramsal bir merak değil, aynı zamanda kadirşinaslık ve manevi anlam taşıyan bir ifade biçimi olabileceğini ortaya koyar.",
+      "Eserlerindeki ahlaki öğütler ve tasavvufi vurgular, insanın evren içindeki yerini idrak ederken nefsini terbiye etmesi ve toplumsal ilişkilerinde ölçülü davranması gerektiğini öne çıkarır. İbrahim Hakkı'nın mirası, ilim ile irfanı birleştiren çok yönlü bir düşünce geleneğini temsil eder."
     ],
     "dusunceleri": [
       "Erzurumlu İbrahim Hakkı, kâinatı ve insanı anlamaya yönelik bilimsel bilgi ile ahlakî ve manevi olgunluğu birbirini tamamlayan bir bütünlük içinde ele almıştır (Çelebioğlu, 1988).",
@@ -5625,7 +5643,10 @@ const SAHSIYETLER = [
       "1881 yılında İstanbul'da dünyaya gelen Mehmed Refet (Bele), Harp Okulu ve Harp Akademisi'nin ardından Balkan Savaşları ve I. Dünya Savaşı'nda Sina-Filistin ve Galiçya cephelerinde görev yaptı (Demirel, 2007).",
       "1919 yılında Samsun'a çıkışın ardından Amasya Genelgesi'ni imzalayan komutanlar arasında yer aldı; Sivas'ta 3. Kolordu Komutanı olarak iç güvenliğin ve Millî Mücadele teşkilatının güçlenmesine katkı sundu (Genelkurmay ATASE, 1999).",
       "TBMM Hükûmeti bünyesinde Dahiliye ve Millî Savunma vekilliklerinde bulundu; Mudanya Mütarekesi sonrasında Doğu Trakya'nın TBMM yönetimine devri sürecinde Türkiye Büyük Millet Meclisi temsilcisi olarak görev yaptı (Demirel, 2007).",
-      "1963 yılında İstanbul'da vefat eden Refet Bele, Millî Mücadele'nin ilk örgütlenme kadrosunda yer alan komutanlardan biri olarak tarihe geçti."
+      "1963 yılında İstanbul'da vefat eden Refet Bele, Millî Mücadele'nin ilk örgütlenme kadrosunda yer alan komutanlardan biri olarak tarihe geçti.",
+      "Refet Bele, Millî Mücadele'nin ilk aşamalarından itibaren Anadolu'daki direnişin teşkilatlanmasında ve harekât süreçlerinde görev almış komutanlar arasında yer alır. Farklı cephe ve bölgelerdeki idari-askerî sorumlulukları, Kurtuluş Savaşı'nın çok boyutlu örgütlenme yapısını yansıtır.",
+      "Savaşın askerî safhasının ardından diplomatik ve idari geçiş döneminde de önemli görevler üstlenen Bele, Mudanya Mütarekesi sonrasında Trakya ve İstanbul'un idaresinin devralınması sürecinde TBMM Hükûmeti'ni temsil etmiştir. Bu görevler, Millî Mücadele'nin sahadaki zaferden idari ve hukuki hakimiyete uzanan aşamasının önemli parçalarıdır.",
+      "Cumhuriyet döneminde milletvekilliği ve çeşitli kamu görevleriyle siyasal hayatta bulunmaya devam eden Refet Bele, Kurtuluş Savaşı kuşağının devlet ve toplum hayatındaki izlerini taşıyan tarihsel şahsiyetlerden biri olarak anılır."
     ],
     "dusunceleri": [
       "Refet Bele, işgallere karşı direnişin yerel heyecanların ötesinde ortak komuta ve teşkilat disipliniyle yürütülmesi gerektiğini savunmuştur (Genelkurmay ATASE, 1999).",
@@ -5674,7 +5695,10 @@ const SAHSIYETLER = [
       "1908 yılında Selanik'te doğan Ayşe Afet İnan, öğretmenlik eğitiminin ardından İsviçre Cenevre Üniversitesi'nde sosyoloji ve tarih alanlarında öğrenim gördü ve doktorasını tamamladı (Kocatürk, 1999).",
       "Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi'nde profesörlüğe yükselerek Türkiye Cumhuriyeti Tarihi kürsüsünün gelişiminde ve Türk Tarih Kurumu çalışmalarında aktif rol aldı (Afet İnan, 1998).",
       "Pîrî Reis'in haritalarından medeni bilgilere ve tarihî belgelere uzanan çok sayıda kitap ve makale yayımlayarak hem kaynak incelemesi hem de akademik yayın üretimi gerçekleştirdi (Afet İnan, 1992).",
-      "1985 yılında Ankara'da vefat eden Afet İnan, Cumhuriyet dönemi tarih yazıcılığı ve akademik kurumsallaşma içinde önemli bir yer edindi."
+      "1985 yılında Ankara'da vefat eden Afet İnan, Cumhuriyet dönemi tarih yazıcılığı ve akademik kurumsallaşma içinde önemli bir yer edindi.",
+      "Afet İnan, Cumhuriyet döneminin ilk yıllarında tarih araştırmalarının kurumsallaşmasında ve Türk Tarih Kurumu'nun çalışmalarında aktif rol üstlenen öncü isimlerdendir. Anadolu'nun eski uygarlıkları ve arkeolojik mirasına yönelik araştırmalar, erken Cumhuriyet tarih yazımının bilimsel zeminini güçlendirmeye dönük çabaların parçasıdır.",
+      "Arşiv belgelerinin incelenmesi, tarih kaynaklarının derlenmesi ve akademik yayın faaliyetleri aracılığıyla Cumhuriyet tarihi ile uygarlık tarihine ilişkin çalışmaların genişlemesine katkı sağlamıştır. Üniversite bünyesindeki akademik çalışmaları da bu birikimin yeni kuşaklara aktarılmasına destek olmuştur.",
+      "Afet İnan'ın üretimi, modern Türkiye'de tarih ve antropoloji alanlarının gelişim sürecini ve Cumhuriyet kültür politikalarının araştırma boyutunu anlamak açısından önemli bir kaynak ve tanıklık niteliği taşır."
     ],
     "dusunceleri": [
       "Afet İnan, tarih çalışmalarının belgelere, haritalara ve sistematik araştırmalara dayanması gerektiğini vurgulamıştır (Afet İnan, 1992).",
@@ -5724,7 +5748,10 @@ const SAHSIYETLER = [
       "1924 yılında İstanbul'da doğan Mübeccel Belik Kıray, Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi Sosyoloji Bölümü'nde eğitim gördü ve ABD'de Northwestern Üniversitesi'nde antropoloji-sosyoloji doktorasını tamamladı (Kıray, 2000).",
       "Ereğli başta olmak üzere sanayileşme ve kentleşme süreçlerini yaşayan yerleşimlerde yürüttüğü saha araştırmalarıyla Türkiye kent sosyolojisinin temel eserlerini kaleme aldı (Kıray, 1998).",
       "İstanbul Üniversitesi ve Orta Doğu Teknik Üniversitesi'nde (ODTÜ) öğretim üyesi olarak pek çok sosyal bilimcinin yetişmesine katkıda bulundu (Kıray, 2000).",
-      "2007 yılında İstanbul'da vefat eden Mübeccel Kıray, ampirik saha araştırmasına dayalı sosyolojik analizleriyle kalıcı bir miras bıraktı."
+      "2007 yılında İstanbul'da vefat eden Mübeccel Kıray, ampirik saha araştırmasına dayalı sosyolojik analizleriyle kalıcı bir miras bıraktı.",
+      "Mübeccel Kıray, Türkiye sosyolojisinde masa başı genellemeler yerine doğrudan sahaya inen, gözlem ve görüşmeye dayalı ampirik araştırmayı merkeze alan yaklaşımıyla öne çıkar. Ereğli başta olmak üzere incelediği yerleşimlerde toplumsal tabakalaşmayı, aile yapısını ve ekonomik dönüşümü bütüncül biçimde ele almıştır.",
+      "Geleneksel kır ve kasaba yapılarının sanayileşme, kentleşme ve piyasa ilişkileri karşısında nasıl değiştiğini açıklayan analizleri, 'tampon kurumlar' gibi kavramlarla Türkiye sosyal bilim literatüründe kalıcı etki bırakmıştır. Değişimin toplumsal dokudaki süreklilik ve kopuş boyutlarını birlikte okuması yöntemini özgün kılar.",
+      "Akademik dersleri ve yetiştirdiği sosyal bilimci kuşaklar aracılığıyla Türkiye'de kent, kır ve toplumsal değişme araştırmalarının gelişmesine yön veren Kıray, çağdaş Türk sosyolojisinin kurucu damarlarından biri olarak kabul edilir."
     ],
     "dusunceleri": [
       "Mübeccel Kıray, 'tampon kurumlar' kavramıyla geleneksel yapıdan modern kentsel ve sanayi hayatına geçişte ortaya çıkan ara uyum mekanizmalarını açıklamıştır (Kıray, 1998).",
@@ -5773,7 +5800,10 @@ const SAHSIYETLER = [
       "1908 yılında Erzurum'un Hasankale ilçesinde doğan Mümtaz Turhan, yükseköğreniminin ardından Almanya'da deneysel psikoloji ve kültür değişmeleri alanında doktorasını tamamladı (Turhan, 1951).",
       "İstanbul Üniversitesi Edebiyat Fakültesi'nde deneysel psikoloji kürsüsünde çalışarak Türkiye'de modern psikoloji ve kültür değişmesi araştırmalarının gelişimine katkı sundu (Turhan, 1964).",
       "'Kültür Değişmeleri' ve 'Maarifimizin Ana Davaları ve Bazı Hal Çareleri' gibi eserleriyle kültür aktarımı, mecburi/ihtiyari değişme ve eğitim meselelerini inceledi (Turhan, 1951).",
-      "1969 yılında İstanbul'da vefat eden Mümtaz Turhan, sosyal psikoloji ve eğitim tartışmalarında önemli bir başvuru ismi oldu."
+      "1969 yılında İstanbul'da vefat eden Mümtaz Turhan, sosyal psikoloji ve eğitim tartışmalarında önemli bir başvuru ismi oldu.",
+      "Mümtaz Turhan, sosyal psikoloji ve kültür değişimi alanındaki araştırmalarında toplumların dış etkilerle karşılaşma ve uyum sağlama mekanizmalarını bilimsel yöntemle incelemiştir. Kültür Değişmeleri adlı eseri, modernleşme ve kültürel aktarım süreçlerinin psikolojik ve toplumsal boyutlarını tartışan temel çalışmalardandır.",
+      "Eğitim, bilimsel zihniyet ve toplumsal değerler arasındaki ilişkiye odaklanan yazılarında, teknik ve kurumsal yeniliklerin sağlıklı biçimde benimsenebilmesi için düşünsel tutarlılık ve sağlam bir eğitim temeli gerektiğini vurgulamıştır. Kültür aktarımının zorla veya yüzeysel taklitle değil, içselleştirme ve eleştirel değerlendirmeyle gerçekleşebileceğini savunmuştur.",
+      "İstanbul Üniversitesi Edebiyat Fakültesi bünyesindeki akademik çalışmaları ve eğitim-kültür meselelerine getirdiği yaklaşımlar, Türkiye'de sosyal psikoloji disiplininin gelişiminde ve kültür değişimi tartışmalarında kalıcı bir yer edinmiştir."
     ],
     "dusunceleri": [
       "Mümtaz Turhan, kültür değişmelerinin yönü ve hızında toplumsal tutumların, değerlerin ve eğitim kurumlarının belirleyici rol oynadığını vurgulamıştır (Turhan, 1951).",
