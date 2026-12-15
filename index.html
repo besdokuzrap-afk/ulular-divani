@@ -1838,6 +1838,89 @@
       body::after { display: none !important; }
     }
 
+
+    /* ============================================================
+       EK ARAŞTIRMACI ÖZELLİKLERİ (ETİKET, .MD RAPOR, DENETİM, ÇOKLU KONKORDANS, DİPNOT)
+       ============================================================ */
+    .defter-etiket-satir {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .defter-etiket-sec {
+      padding: 4px 8px;
+      border-radius: 7px;
+      border: 1px solid var(--altin-acik);
+      background-color: var(--arka-plan);
+      color: var(--metin-ana);
+      font-family: var(--govde-fontu);
+      font-size: 0.76rem;
+      outline: none;
+    }
+
+    .denetim-kutu {
+      margin-top: 22px;
+      background-color: var(--arka-plan);
+      border: 1px solid var(--altin-acik);
+      border-radius: 14px;
+      padding: 16px 20px;
+    }
+
+    .denetim-baslik {
+      font-family: 'Cinzel', serif;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--vurgu-rengi);
+      margin-bottom: 10px;
+    }
+
+    .denetim-ozet-satir {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .denetim-rozet {
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      background-color: var(--kart-rengi);
+      border: 1px solid var(--kenarlik);
+      color: var(--metin-ana);
+    }
+
+    .konkordans-ikinci-input {
+      max-width: 190px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--altin-acik);
+      background-color: var(--arka-plan);
+      color: var(--metin-ana);
+      font-family: var(--govde-fontu);
+      font-size: 0.83rem;
+      outline: none;
+    }
+
+    .dipnot-aksiyon-satir {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 10px;
+    }
+
+    @media print {
+      .denetim-kutu,
+      .defter-etiket-satir,
+      .dipnot-aksiyon-satir {
+        display: none !important;
+      }
+    }
+
   </style>
   <script type="application/ld+json">
   {
@@ -1999,6 +2082,7 @@
           <div class="kaynakca-ust-butonlar">
             <button type="button" class="kopyala-btn png-btn" id="defterRaporKopyalaBtn">Raporu Kopyala</button>
             <button type="button" class="kopyala-btn png-btn" id="defterTxtIndirBtn">&#128229; .TXT</button>
+            <button type="button" class="kopyala-btn png-btn" id="defterMdIndirBtn" title="Akademik taslak ve fiş raporu olarak .MD indir">&#128229; .MD</button>
             <button type="button" class="kopyala-btn" id="defterBibIndirBtn" title="Zotero, Mendeley ve LaTeX için BibTeX (.bib) indir">.BIB</button>
             <button type="button" class="kopyala-btn" id="defterRisIndirBtn" title="Zotero, Mendeley ve Word için RIS (.ris) indir">.RIS</button>
             <button type="button" class="kopyala-btn" id="defterTemizleBtn">Listeyi Temizle</button>
@@ -2039,14 +2123,21 @@
 
           <div class="dizin-sayac-bilgi" id="bibSayacBilgi"></div>
           <div class="bib-liste" id="bibListe"></div>
+
+          <div class="denetim-kutu" id="kaynakDenetimKutu">
+            <div class="denetim-baslik">&#128736; Kaynakça Tekrar &amp; Eksik Künye Denetleyicisi</div>
+            <div class="denetim-ozet-satir" id="denetimOzetSatir"></div>
+            <div class="bib-liste" id="denetimDetayListe"></div>
+          </div>
         </div>
 
         <h2 class="rehber-alt-baslik" style="margin-top:34px;">&#128270; Kavram ve Terim Geçiş Tarayıcısı (Konkordans)</h2>
         <div class="konkordans-kutu" id="konkordansKutu">
           <div class="konkordans-ust">
-            <form class="konkordans-form" id="konkordansForm">
-              <input type="text" id="konkordansGirdisi" placeholder="Kavram veya terim girin (örn: töre, ikta, rasathane)..." autocomplete="off">
-              <button type="submit" class="kopyala-btn png-btn">Metinlerde Tara</button>
+            <form class="konkordans-form" id="konkordansForm" style="max-width:640px;">
+              <input type="text" id="konkordansGirdisi" placeholder="1. terim (örn: töre, ikta)..." autocomplete="off">
+              <input type="text" id="konkordansIkinciGirdisi" class="konkordans-ikinci-input" placeholder="2. terim (opsiyonel, birlikte)..." autocomplete="off">
+              <button type="submit" class="kopyala-btn png-btn">Tara</button>
             </form>
             <span class="liste-sayaci" id="konkordansSayac">Tüm şahsiyetlerin biyografi, düşünce ve eser metinlerinde bağlam arar</span>
           </div>
@@ -2232,7 +2323,11 @@
           </div>
           <div class="atif-onizleme-kutusu">
             <div class="atif-metin-alani" id="atifMetinAlani"></div>
-            <button type="button" class="kopyala-btn png-btn" id="sayfaAtifKopyalaBtn">Atfı Kopyala</button>
+            <div class="kaynakca-ust-butonlar">
+              <button type="button" class="kopyala-btn png-btn" id="sayfaAtifKopyalaBtn">Atfı Kopyala</button>
+              <button type="button" class="kopyala-btn" id="ilkDipnotKopyalaBtn" title="İlk kullanımda tam künye dipnotu">İlk Dipnot</button>
+              <button type="button" class="kopyala-btn" id="sonrakiDipnotKopyalaBtn" title="Sonraki kullanımda kısa / a.g.e. dipnotu">Sonraki Dipnot (a.g.e.)</button>
+            </div>
           </div>
         </section>
 
@@ -4444,6 +4539,216 @@
       e.preventDefault();
       konkordansTara(document.getElementById("konkordansGirdisi").value);
     });
+
+
+    const DEFTER_ETIKET_KEY = "ulular_divani_etiketler_v1";
+    let arastirmaEtiketleri = JSON.parse(localStorage.getItem(DEFTER_ETIKET_KEY) || "{}");
+    const FIS_ETIKETLERI = ["Genel", "Kavram", "Yöntem", "Eleştiri / Tartışma", "Kurum / Uygulama"];
+
+    // Defter kartlarına tema/etiket seçici ekle
+    const _orijinalDefterCiz = arastirmaDefteriniCiz;
+    arastirmaDefteriniCiz = function () {
+      _orijinalDefterCiz();
+      const izgaraEl = document.getElementById("defterIzgara");
+      if (!izgaraEl) return;
+      izgaraEl.querySelectorAll(".defter-karti").forEach(kart => {
+        const ta = kart.querySelector("[data-not-kisi]");
+        if (!ta) return;
+        const ad = ta.dataset.notKisi;
+        const mevcutEtiket = arastirmaEtiketleri[ad] || "Genel";
+        const satir = document.createElement("div");
+        satir.className = "defter-etiket-satir";
+        const opts = FIS_ETIKETLERI.map(et => `<option value="${et}" ${et === mevcutEtiket ? "selected" : ""}>${et}</option>`).join("");
+        satir.innerHTML = `<span class="bib-etiket">Fiş Teması:</span><select class="defter-etiket-sec" data-etiket-kisi="${ad}">${opts}</select>`;
+        ta.insertAdjacentElement("beforebegin", satir);
+        satir.querySelector("select").addEventListener("change", e => {
+          arastirmaEtiketleri[ad] = e.target.value;
+          localStorage.setItem(DEFTER_ETIKET_KEY, JSON.stringify(arastirmaEtiketleri));
+        });
+      });
+    };
+
+    // .MD akademik taslak raporu üretici ve indirici
+    function defterMarkdownRaporUret() {
+      const kayitliKisiler = SAHSIYETLER.filter(k => arastirmaDefteri.has(k.ad));
+      if (kayitliKisiler.length === 0) return "";
+      const gruplar = {};
+      kayitliKisiler.forEach(k => {
+        const et = arastirmaEtiketleri[k.ad] || "Genel";
+        if (!gruplar[et]) gruplar[et] = [];
+        gruplar[et].push(k);
+      });
+
+      let md = `# ULULAR DİVANI — AKADEMİK ARAŞTIRMA TASLAĞI\n\n- **Tarih:** 15 Aralık 2026\n- **Atıf Stili:** ${aktifSayfaAtifStili}\n- **Kayıtlı Şahsiyet Sayısı:** ${kayitliKisiler.length}\n\n`;
+      Object.keys(gruplar).forEach(et => {
+        md += `## Tema: ${et}\n\n`;
+        gruplar[et].forEach(k => {
+          const kaynaklar = (k.kaynakca || []).map(kay => `- ${kunyeDonustur(kay, aktifSayfaAtifStili === "APA" ? "APA" : "ISNAD")}`).join("\n");
+          const notMetin = (arastirmaNotlari[k.ad] || "").trim();
+          md += `### ${k.ad} (*${k.donem}*)\n\n> ${k.altBaslik}\n\n`;
+          if (notMetin) {
+            md += `**Araştırmacı Notları ve Fişler:**\n\n${notMetin}\n\n`;
+          }
+          if (kaynaklar) {
+            md += `**Kaynakça:**\n${kaynaklar}\n\n`;
+          }
+        });
+      });
+      return md;
+    }
+
+    document.getElementById("defterMdIndirBtn").onclick = () => {
+      const md = defterMarkdownRaporUret();
+      if (!md) { bildirimGoster("Defterinizde henüz kayıtlı şahsiyet yok"); return; }
+      dosyaIndir(md, "ulular-divani-arastirma-taslagi.md", "text/markdown;charset=utf-8");
+      bildirimGoster(".MD araştırma taslağı indirildi");
+    };
+
+    // Kaynakça Tekrar & Eksik Künye Denetleyicisi
+    function kaynakDenetiminiCiz() {
+      const ozetEl = document.getElementById("denetimOzetSatir");
+      const listeEl = document.getElementById("denetimDetayListe");
+      if (!ozetEl || !listeEl || !Array.isArray(SAHSIYETLER)) return;
+
+      const tumKunyelar = [];
+      SAHSIYETLER.forEach(k => {
+        (k.kaynakca || []).forEach(kay => tumKunyelar.push({ kisi: k.ad, kunye: kay.trim() }));
+      });
+
+      const birincilSayisi = tumKunyelar.filter(x => kaynakBirincilMi(x.kunye)).length;
+      const ikincilSayisi = tumKunyelar.length - birincilSayisi;
+      const yilEksik = tumKunyelar.filter(x => !/\(\d{4}\)/.test(x.kunye));
+
+      // Benzer başlık / aynı yazar-ilk kelime kontrolü
+      const anahtarHarita = new Map();
+      tumKunyelar.forEach(item => {
+        const norm = item.kunye.toLocaleLowerCase("tr-TR").replace(/[^a-zçğıöşü0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
+        const kisa = norm.split(" ").slice(0, 4).join(" ");
+        if (!anahtarHarita.has(kisa)) anahtarHarita.set(kisa, []);
+        anahtarHarita.get(kisa).push(item);
+      });
+
+      const tekrarGruplari = Array.from(anahtarHarita.values()).filter(g => {
+        const farkliKisi = new Set(g.map(i => i.kisi));
+        const farkliMetin = new Set(g.map(i => i.kunye));
+        return farkliMetin.size > 1 || farkliKisi.size > 1;
+      });
+
+      ozetEl.innerHTML = `
+        <span class="denetim-rozet">Toplam Künye: ${tumKunyelar.length}</span>
+        <span class="denetim-rozet">Birincil: ${birincilSayisi}</span>
+        <span class="denetim-rozet">İkincil: ${ikincilSayisi}</span>
+        <span class="denetim-rozet">Yıl Belirsiz/Eksik: ${yilEksik.length}</span>
+        <span class="denetim-rozet">Kısmi Eşleşme Grubu: ${tekrarGruplari.length}</span>
+      `;
+
+      listeEl.innerHTML = "";
+      const uyarilar = [];
+      yilEksik.slice(0, 6).forEach(u => {
+        uyarilar.push({ tur: "Yıl Bilgisi Kontrolü", metin: `${u.kisi}: ${u.kunye}` });
+      });
+      tekrarGruplari.slice(0, 6).forEach(g => {
+        uyarilar.push({ tur: "Benzer / Tekrar Kayıt", metin: g.map(i => `${i.kisi} — ${i.kunye}`).join(" | ") });
+      });
+
+      if (uyarilar.length === 0) {
+        listeEl.innerHTML = '<div class="bos-uyari">Eksik yıl veya mükerrer künye uyarısı bulunmadı.</div>';
+        return;
+      }
+
+      uyarilar.forEach(u => {
+        const div = document.createElement("div");
+        div.className = "bib-satir";
+        div.innerHTML = `<div class="bib-kunye"><span class="kaynak-tur-rozet kaynak-tur-ikincil">${u.tur}</span>${kacisHtml(u.metin)}</div>`;
+        listeEl.appendChild(div);
+      });
+    }
+
+    const _orijinalMasterBibCiz = masterBibliyografyayiCiz;
+    masterBibliyografyayiCiz = function () {
+      _orijinalMasterBibCiz();
+      kaynakDenetiminiCiz();
+    };
+
+    // Çoklu kavram / terim destekli Konkordans
+    const _orijinalKonkordansTara = konkordansTara;
+    konkordansTara = function (terim) {
+      const ikinciInput = document.getElementById("konkordansIkinciGirdisi");
+      const q2 = (ikinciInput ? ikinciInput.value : "").trim();
+      if (!q2) {
+        _orijinalKonkordansTara(terim);
+        return;
+      }
+      const sonucEl = document.getElementById("konkordansSonuclar");
+      const sayacEl = document.getElementById("konkordansSayac");
+      const q1 = (terim || "").trim();
+      if (!q1 || !Array.isArray(SAHSIYETLER)) return;
+
+      const l1 = q1.toLocaleLowerCase("tr-TR");
+      const l2 = q2.toLocaleLowerCase("tr-TR");
+      const eslesmeler = [];
+
+      SAHSIYETLER.forEach(kisi => {
+        const alanlar = [
+          { sekme: "Biyografi", metinler: kisi.biyografi || [] },
+          { sekme: "Düşünceleri", metinler: kisi.dusunceleri || [] },
+          { sekme: "Eserleri", metinler: (kisi.eserleri || []).map(e => `${e.baslik}: ${e.aciklama}`) }
+        ];
+        alanlar.forEach(al => {
+          (al.metinler || []).forEach(p => {
+            const lp = p.toLocaleLowerCase("tr-TR");
+            if (lp.includes(l1) && lp.includes(l2)) {
+              eslesmeler.push({ kisi, sekme: al.sekme, paragraf: p });
+            }
+          });
+        });
+      });
+
+      sayacEl.textContent = `"${q1}" + "${q2}" birlikte geçen ${eslesmeler.length} paragraf bulundu`;
+      sonucEl.innerHTML = "";
+      if (eslesmeler.length === 0) {
+        sonucEl.innerHTML = '<div class="bos-uyari">Bu iki terimin aynı paragrafta birlikte geçtiği kayıt bulunamadı.</div>';
+        return;
+      }
+
+      const g1 = kacisHtml(q1).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const g2 = kacisHtml(q2).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const r1 = new RegExp(`(${g1})`, "gi");
+      const r2 = new RegExp(`(${g2})`, "gi");
+
+      eslesmeler.slice(0, 40).forEach(({ kisi, sekme, paragraf }) => {
+        const satir = document.createElement("div");
+        satir.className = "konkordans-satir";
+        const vurgulu = kacisHtml(paragraf).replace(r1, `<mark class="metin-vurgu">$1</mark>`).replace(r2, `<mark class="metin-vurgu">$1</mark>`);
+        satir.innerHTML = `
+          <div class="konkordans-meta">
+            <span>${kisi.ad} (${kisi.donem}) • ${sekme}</span>
+            <button type="button" class="bib-kisi-link" data-k-ad="${kisi.ad}">Kaynağa Git &rarr;</button>
+          </div>
+          <div>${vurgulu}</div>
+        `;
+        satir.querySelector("[data-k-ad]").onclick = () => {
+          gorunumDegistir("detay");
+          kisiyiSec(kisi, true, true);
+        };
+        sonucEl.appendChild(satir);
+      });
+    };
+
+    // İlk Dipnot ve Sonraki Dipnot (a.g.e. / a.g.m.) kopyalama
+    document.getElementById("ilkDipnotKopyalaBtn").onclick = () => {
+      if (!seciliKisi) return;
+      const metin = sayfaAtifMetniUret(seciliKisi, aktifSayfaAtifStili);
+      panoyaKopyala(metin, "İlk kullanım dipnotu kopyalandı");
+    };
+
+    document.getElementById("sonrakiDipnotKopyalaBtn").onclick = () => {
+      if (!seciliKisi) return;
+      const kisaltma = aktifSayfaAtifStili === "APA"
+        ? `Ulular Divanı, 2026, "${seciliKisi.ad}".`
+        : `Ulular Divanı, a.g.m., "${seciliKisi.ad}".`;
+      panoyaKopyala(kisaltma, "Sonraki dipnot (a.g.m.) kopyalandı");
+    };
 
   </script>
 </body>
