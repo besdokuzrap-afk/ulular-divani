@@ -5997,5 +5997,626 @@ const SAHSIYETLER = [
       "Turhan, Mümtaz (1951), Kültür Değişmeleri: Sosyal Psikoloji Bakımından Bir Tetkik, İstanbul Üniversitesi Yayınları.",
       "Turhan, Mümtaz (1964), Maarifimizin Ana Davaları ve Bazı Hal Çareleri, Bedir Yayınevi, İstanbul."
     ]
+  },
+  {
+    "ad": "Karamanoğlu Mehmed Bey",
+    "donem": "ANADOLU BEYLİKLERİ DÖNEMİ",
+    "unvan": "Karamanoğulları Beyliğinin Öne Çıkan Hükümdarı",
+    "kategoriler": [
+      "Devlet Adamları",
+      "Komutanlar"
+    ],
+    "altBaslik": "Türkçenin divan ve kamusal alanda kullanılmasına dair fermanıyla Türk dili ve kültür tarihinde simgeleşen Anadolu beylik lideri.",
+    "anaSoz": "Bugünden sonra divanda, dergâhta, bargâhta, mecliste ve meydanda Türkçeden başka dil kullanılmayacaktır.",
+    "gorsel": "",
+    "sahneGorsel": "",
+    "sahneAciklama": "Karamanoğlu Mehmed Bey — ANADOLU BEYLİKLERİ DÖNEMİ arşiv kaydı.",
+    "varsayilanSiluet": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 150'%3E%3Crect width='120' height='150' fill='%231D1B18'/%3E%3Ccircle cx='60' cy='52' r='22' fill='%23B88B4A' opacity='0.35'/%3E%3Cpath d='M25,135 C25,102 42,88 60,88 C78,88 95,102 95,135 Z' fill='%23B88B4A' opacity='0.28'/%3E%3C/svg%3E",
+    "varsayilanSahne": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 180'%3E%3Crect width='400' height='180' fill='%23EFE9DD'/%3E%3Crect x='14' y='14' width='372' height='152' rx='8' fill='none' stroke='%23B88B4A' stroke-width='1.5'/%3E%3Ctext x='200' y='95' text-anchor='middle' font-family='Georgia,serif' font-size='16' fill='%238B1E24'%3EULULAR DİVANI ARŞİVİ%3C/text%3E%3C/svg%3E",
+    "tema": {
+      "arkaPlan": "#FAF6EE",
+      "solPanel": "#EFE9DD",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#8B1E24",
+      "vurguAcik": "rgba(139, 30, 36, 0.11)",
+      "baslikFontu": "'Cinzel', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "biyografi": [
+      "Karamanoğlu Mehmed Bey, 13. yüzyılın ikinci yarısında Anadolu Selçuklu Devleti'nin Moğol İlhanlı baskısı altında sarsıldığı dönemde Karamanoğulları Beyliği'nin siyasî ve askerî ağırlığını güçlendiren lider olarak öne çıktı. Karamanoğulları, Toroslar ve Orta Anadolu'nun güney hattında Selçuklu sonrası beyliklerin en iddialı ve uzun ömürlü yapılarından biri olarak şekillendi.",
+      "1277 yılında Konya'ya yönelik hareketi, Anadolu'daki güç dengelerinin kırılganlığını ve yerel beyliklerin İlhanlı vesayetine karşı arayışlarını görünür kılan dönüm noktalarından biri oldu. Bu süreçte Selçuklu saray çevresi ve bölge ileri gelenleriyle kurulan siyasî ilişkiler, beyliğin meşruiyet ve hâkimiyet iddiasını destekledi.",
+      "Mehmed Bey'in adı tarih yazımında en çok 15 Mayıs 1277 tarihli ünlü fermanla özdeşleşti. Söz konusu buyruk, resmî yazışma, divan ve kamusal yaşamda Farsça ile Arapçanın baskınlığına karşı Türkçenin kurucu ve birleştirici dil olarak öne çıkarılmasını hedefleyen sembolik bir irade beyanı olarak değerlendirildi.",
+      "Anadolu Selçuklu yönetim geleneğinde Farsçanın divan ve bürokraside, Arapçanın ise ilim ve dinî metinlerde yaygın olduğu bir çağda bu çıkış, halkın konuştuğu dil ile yönetimin dili arasındaki gerilime işaret etti. Türkçenin devlet ve kamusal alanda görünür kılınması, sonraki yüzyıllarda Anadolu sahası Türkçesinin gelişiminde hatırlanan güçlü bir referans noktası oluşturdu.",
+      "Askerî ve siyasî mücadelesi kısa ömürlü bir iktidar denemesiyle sınırlı kalsa da Mehmed Bey'in temsil ettiği dil ve kimlik bilinci kalıcı bir tarihî hafıza üretti. Karamanoğulları, sonraki kuşaklarda da Anadolu Türkçesinin edebî ve kültürel bir merkez olarak güçlendiği coğrafyalardan biri olmayı sürdürdü.",
+      "Tarihçiler, bu fermana yüklenen modern milliyetçilik anlamlarıyla 13. yüzyıl Anadolu'sunun siyasî ve kültürel koşulları arasındaki ayrımı dikkatle vurgular. Yine de metnin özündeki dil bilinci ve kamusal alan talebi, Türk kültür tarihinde haklı bir yer edindi.",
+      "Karamanoğlu Mehmed Bey, beylikler döneminin dinamik siyasî atmosferi içinde dili yalnızca bir iletişim aracı değil, toplumsal aidiyet ve kamusal düzenin taşıyıcısı olarak gören tarihsel bir simge olarak anılır."
+    ],
+    "dusunceleri": [
+      "Dil, toplumun ortak hafızasını ve kamusal birliğini taşıyan temel unsurlardan biridir; yönetim ve divan dili halkın dilinden kopmamalıdır.",
+      "Siyasî iddialar, ancak toplumsal zeminde karşılık bulan kültürel ve sembolik dayanaklarla kalıcı bir tarihî etki bırakabilir.",
+      "Selçuklu sonrası parçalanmış Anadolu coğrafyasında yerel güç odakları, merkezî otorite boşluğunda yeni siyasî ve kültürel dengeler kurmaya çalışmıştır."
+    ],
+    "eserleri": [
+      {
+        "tur": "Tarihî Buyruk / Belge",
+        "baslik": "1277 Türkçe Fermanı (Konya Buyruğu)",
+        "aciklama": "Divan, dergâh, bargâh, meclis ve meydanda Türkçenin kullanılmasını öngören ve Türk dil tarihinde simgeleşen buyruk."
+      }
+    ],
+    "sozleri": [
+      "Bugünden sonra divanda, dergâhta, bargâhta, mecliste ve meydanda Türkçeden başka dil kullanılmayacaktır."
+    ],
+    "kaynakca": [
+      "Sümer, Faruk (1990). \"Karamanoğulları\", TDV İslâm Ansiklopedisi, Cilt 24, s. 454-460.",
+      "Uzunçarşılı, İsmail Hakkı (1988). Anadolu Beylikleri ve Akkoyunlu, Karakoyunlu Devletleri. Ankara: Türk Tarih Kurumu Yayınları."
+    ]
+  },
+  {
+    "ad": "Kadı Burhaneddin",
+    "donem": "ANADOLU BEYLİKLERİ DÖNEMİ",
+    "unvan": "Devlet Kurucusu, Kadı, Fakih ve Divan Şairi",
+    "kategoriler": [
+      "Devlet Adamları",
+      "Bilgeler"
+    ],
+    "altBaslik": "Sivas merkezli devletinin yanı sıra hukuk bilgisi, devlet aklı ve Azerî-Anadolu sahası divan şiiriyle öne çıkan çok yönlü şahsiyet.",
+    "anaSoz": "Adaletle hükmeden ve ilmi devlet nizamıyla birleştiren irade, fırtınalı çağlarda bile kalıcı bir iz bırakır.",
+    "gorsel": "",
+    "sahneGorsel": "",
+    "sahneAciklama": "Kadı Burhaneddin — ANADOLU BEYLİKLERİ DÖNEMİ arşiv kaydı.",
+    "varsayilanSiluet": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 150'%3E%3Crect width='120' height='150' fill='%231D1B18'/%3E%3Ccircle cx='60' cy='52' r='22' fill='%23B88B4A' opacity='0.35'/%3E%3Cpath d='M25,135 C25,102 42,88 60,88 C78,88 95,102 95,135 Z' fill='%23B88B4A' opacity='0.28'/%3E%3C/svg%3E",
+    "varsayilanSahne": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 180'%3E%3Crect width='400' height='180' fill='%23EFE9DD'/%3E%3Crect x='14' y='14' width='372' height='152' rx='8' fill='none' stroke='%23B88B4A' stroke-width='1.5'/%3E%3Ctext x='200' y='95' text-anchor='middle' font-family='Georgia,serif' font-size='16' fill='%238B1E24'%3EULULAR DİVANI ARŞİVİ%3C/text%3E%3C/svg%3E",
+    "tema": {
+      "arkaPlan": "#FAF6EE",
+      "solPanel": "#EFE9DD",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#8B1E24",
+      "vurguAcik": "rgba(139, 30, 36, 0.11)",
+      "baslikFontu": "'Cinzel', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "biyografi": [
+      "Kadı Burhaneddin, 1345 yılında Kayseri'de kadılık ve ilmiye geleneğine mensup bir ailede dünyaya geldi; babası kadı Hüsamettin'den ve dönemin önde gelen âlimlerinden fıkıh, usul, mantık ve edebiyat tahsili gördü. Mısır ve Halep'teki ilim çevreleriyle temasları, onun hem hukukî hem de siyasî ufkunu genişletti.",
+      "Genç yaşta Kayseri kadılığına tayin edilen Burhaneddin, hukukî bilgisi ve keskin zekâsıyla Eretnaoğulları Beyliği içinde hızla nüfuz kazandı. Beyliğin zayıfladığı ve bölge güçlerinin nüfuz mücadelesine girdiği dönemde siyasî inisiyatifi eline alarak Sivas merkezli kendi devletini kurdu.",
+      "1381 yılında sultanlığını ilan eden Kadı Burhaneddin, Orta Anadolu'nun doğusunda İlhanlı artıkları, Memlükler, Osmanlılar ve çevre beylikler arasında zorlu bir diplomasi ve savaş siyaseti yürüttü. Kadılıktan hükümdarlığa uzanan bu çizgi, onu İslam ve Türk siyaset tarihinde nadir görülen figürlerden biri kıldı.",
+      "Devlet yönetiminde hukuk ve şer'î/örfî düzeni titizlikle gözetmeye çalışan Burhaneddin, aynı zamanda cesur ve mücadeleci bir komutan profili çizdi. Bölgedeki çekişmeler sırasında Akkoyunlu Kara Yülük Osman Bey ile giriştiği mücadeleler, dönemin sert siyasî gerçekliğini yansıttı.",
+      "Edebî kişiliği ise devlet adamlığının ve hukukçuluğunun önünde ya da yanında güçlü bir damar olarak öne çıktı. Türkçe ve Farsça şiirleri, özellikle tuyuğları ve aşk-yiğitlik-irfan temalarını birleştiren üslubuyla klasik Türk şiirinin erken ve özgün halkalarından birini oluşturdu.",
+      "İlmî eserlerinde fıkıh usulü ve hukukî meselelere derinlemesine eğilen Kadı Burhaneddin, saray çevresinde âlimleri ve şairleri bir araya getirerek Sivas'ı önemli bir kültür odağına dönüştürdü. 1398 yılında siyasî bir çatışma sonucunda hayatını kaybetmesi, beyliğin kısa sürede değişen dengelere eklemlenmesine yol açtı.",
+      "Kadı Burhaneddin, kalem ile kılıcı, hukuk ile şiiri, beylik siyaseti ile edebî derinliği aynı şahsiyette buluşturmasıyla Anadolu beylikler döneminin en dikkat çekici şahsiyetlerinden biri olarak değerlendirilir."
+    ],
+    "dusunceleri": [
+      "Hukuk ve adalet bilgisi, devlet idaresinde keyfiliği sınırlayan ve otoriteye meşruiyet kazandıran temel dayanak olmalıdır.",
+      "İlim ve edebiyat, yalnızca boş vakit uğraşı değil; devlet adamının ruhunu ve ifade gücünü olgunlaştıran kurucu unsurlardır.",
+      "Bölgesel güç mücadelelerinde ayakta kalmak, hem askerî kararlılığı hem de ince bir siyasî denge ve diplomasiyi gerektirir."
+    ],
+    "eserleri": [
+      {
+        "tur": "Edebî Külliyat",
+        "baslik": "Kadı Burhaneddin Divanı",
+        "aciklama": "Gazeller, rubailer ve özellikle tuyuğ nazım biçimindeki şiirleriyle erken dönem Türk şiirinin önemli eserlerinden biridir."
+      },
+      {
+        "tur": "Fıkıh / Hukuk Eseri",
+        "baslik": "İksîrü's-Se'âdât fî Esrâri'l-İbâdât",
+        "aciklama": "İbadetlerin hikmeti ve fıkıh usulüne dair Arapça kaleme alınmış ilmi eseridir."
+      }
+    ],
+    "sozleri": [
+      "Adaletle hükmeden ve ilmi devlet nizamıyla birleştiren irade, fırtınalı çağlarda bile kalıcı bir iz bırakır."
+    ],
+    "kaynakca": [
+      "Yücel, Yaşar (1970). Kadı Burhaneddin Ahmed ve Devleti. Ankara: Ankara Üniversitesi DTCF Yayınları.",
+      "Ergin, Muharrem (1980). Kadı Burhaneddin Divanı. İstanbul: İstanbul Üniversitesi Edebiyat Fakültesi Yayınları."
+    ]
+  },
+  {
+    "ad": "Sinan Paşa",
+    "donem": "OSMANLI KURULUŞ VE YÜKSELME DÖNEMİ",
+    "unvan": "Sadrazam, Müderris ve Nesir Ustası",
+    "kategoriler": [
+      "Bilgeler",
+      "Devlet Adamları"
+    ],
+    "altBaslik": "Tazarru'nâme ile Osmanlı sanatlı nesrinin ve tasavvufî ahlak düşüncesinin kurucu ustalarından biri.",
+    "anaSoz": "Hakikate yönelen söz, süsün ötesinde kalbi arındıran ve insanı yaratıcıya yaklaştıran bir ihlâs ile değer kazanır.",
+    "gorsel": "",
+    "sahneGorsel": "",
+    "sahneAciklama": "Sinan Paşa — OSMANLI KURULUŞ VE YÜKSELME DÖNEMİ arşiv kaydı.",
+    "varsayilanSiluet": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 150'%3E%3Crect width='120' height='150' fill='%231D1B18'/%3E%3Ccircle cx='60' cy='52' r='22' fill='%23B88B4A' opacity='0.35'/%3E%3Cpath d='M25,135 C25,102 42,88 60,88 C78,88 95,102 95,135 Z' fill='%23B88B4A' opacity='0.28'/%3E%3C/svg%3E",
+    "varsayilanSahne": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 180'%3E%3Crect width='400' height='180' fill='%23EFE9DD'/%3E%3Crect x='14' y='14' width='372' height='152' rx='8' fill='none' stroke='%23B88B4A' stroke-width='1.5'/%3E%3Ctext x='200' y='95' text-anchor='middle' font-family='Georgia,serif' font-size='16' fill='%238B1E24'%3EULULAR DİVANI ARŞİVİ%3C/text%3E%3C/svg%3E",
+    "tema": {
+      "arkaPlan": "#FAF6EE",
+      "solPanel": "#EFE9DD",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#8B1E24",
+      "vurguAcik": "rgba(139, 30, 36, 0.11)",
+      "baslikFontu": "'Cinzel', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "biyografi": [
+      "Hızır Beyoğlu Sinan Paşa, 15. yüzyılda İstanbul'un fethi sonrasında gelişen Osmanlı ilim ve kültür muhitinin seçkin simalarından biri olarak yetişti. Babası Hızır Bey'in İstanbul'un ilk kadılarından olması, ona erken yaşta güçlü bir medrese ve ilmiye terbiyesi kazandırdı.",
+      "Genç yaşta Edirne ve İstanbul medreselerinde müderrislik yapan Sinan Paşa, Fatih Sultan Mehmed'in hocaları ve yakın ilim çevresi arasında yer aldı. Fethin ardından kurulan yeni idarî ve ilmî kurumların şekillenmesinde hem hoca hem de devlet yöneticisi olarak görev üstlendi.",
+      "1470'li yıllarda sadrazamlığa kadar yükselen Sinan Paşa, siyaset ve bürokrasi hayatında zaman zaman sert kırılmalar ve görev değişiklikleri yaşadı. Devlet kademelerindeki bu hareketlilik, onun dünya idaresi ile tasavvufî içe dönüş arasındaki gerilimi derinlemesine deneyimlemesini sağladı.",
+      "Edebî mirasının zirvesi kabul edilen Tazarru'nâme, secili ve seciye dayalı sanatlı Türk nesrinin en güçlü ve özgün örneklerinden biri olarak kabul edilir. Eserde yakarış, mahviyet, marifet ve ilahî aşk temaları yüksek bir belagat ve ritimle işlenir.",
+      "Sinan Paşa'nın nesri, yalnızca biçimsel bir söz ustalığı değil; aynı zamanda ahlakî ve tasavvufî bir tefekkür alanıdır. Arapça ve Farsça terkiplerin yoğun olduğu dönemin dil ikliminde, Türkçe cümle yapısını ustalıkla örerek nesir sanatına yeni bir ufuk açtı.",
+      "Maârifnâme ve Tezkiretü'l-Evliyâ gibi eserleri de onun ahlak, hikmet ve velayet anlayışını tamamlayan metinler olarak öne çıkar. Hoca-öğrenci ve devlet-irfan ilişkilerinde yaşadığı sınamalar, eserlerindeki samimi ve sorgulayıcı tona yansıdı.",
+      "Sinan Paşa, 15. yüzyıl Osmanlı kültür hayatında medrese ilmi, devlet ricali konumu ve sanatlı nesir geleneğini bir araya getiren kurucu bir edip ve devlet adamı olarak hatırlanır."
+    ],
+    "dusunceleri": [
+      "Gerçek ilim ve makam, insanı kibirden uzaklaştırıp hakikat karşısında alçakgönüllülüğe ulaştırdığı ölçüde anlam taşır.",
+      "Söz sanatı, kuru bir gösteriş için değil; mananın inceliğini ve kalpteki hakikati dile getirmek için işlenmelidir.",
+      "Dünya saltanatı geçicidir; kalıcı olan insanın ahlakî olgunluğu ve ardında bıraktığı hikmetli sözdür."
+    ],
+    "eserleri": [
+      {
+        "tur": "Tasavvuf & Nesir Başyapıtı",
+        "baslik": "Tazarru'nâme",
+        "aciklama": "15. yüzyıl Osmanlı sanatlı nesrinin en tanınmış eseri; yakarış, ahlak ve tasavvuf düşüncesini bir araya getirir."
+      },
+      {
+        "tur": "Ahlak & Hikmet Eseri",
+        "baslik": "Maârifnâme",
+        "aciklama": "Ahlakî öğütler, hikmetli sözler ve insan olgunlaşmasına dair düşüncelerini içeren eseridir."
+      }
+    ],
+    "sozleri": [
+      "Hakikate yönelen söz, süsün ötesinde kalbi arındıran ve insanı yaratıcıya yaklaştıran bir ihlâs ile değer kazanır."
+    ],
+    "kaynakca": [
+      "Mengi, Mine (1985). Hızır Beyoğlu Sinan Paşa. Ankara: Kültür ve Turizm Bakanlığı Yayınları.",
+      "Uzun, Mustafa İsmet (2009). \"Sinan Paşa\", TDV İslâm Ansiklopedisi, Cilt 37, s. 232-235."
+    ]
+  },
+  {
+    "ad": "Satı Bey",
+    "donem": "MİLLÎ MÜCADELE VE CUMHURİYET DÖNEMİ",
+    "unvan": "Eğitimci, Pedagog ve Öğretmen Yetiştirme Reformcusu",
+    "kategoriler": [
+      "Bilgeler",
+      "Devlet Adamları"
+    ],
+    "altBaslik": "Meşrutiyet ve erken dönem eğitim düşüncesinde pedagoji, muallim mektepleri ve çağdaş öğretim yöntemleri üzerine çalışmalarıyla tanınan eğitimci.",
+    "anaSoz": "Eğitimin kalitesi, her şeyden önce onu hayata geçirecek öğretmenin meslekî donanımı ve pedagojik formasyonuyla belirlenir.",
+    "gorsel": "",
+    "sahneGorsel": "",
+    "sahneAciklama": "Satı Bey — MİLLÎ MÜCADELE VE CUMHURİYET DÖNEMİ arşiv kaydı.",
+    "varsayilanSiluet": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 150'%3E%3Crect width='120' height='150' fill='%231D1B18'/%3E%3Ccircle cx='60' cy='52' r='22' fill='%23B88B4A' opacity='0.35'/%3E%3Cpath d='M25,135 C25,102 42,88 60,88 C78,88 95,102 95,135 Z' fill='%23B88B4A' opacity='0.28'/%3E%3C/svg%3E",
+    "varsayilanSahne": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 180'%3E%3Crect width='400' height='180' fill='%23EFE9DD'/%3E%3Crect x='14' y='14' width='372' height='152' rx='8' fill='none' stroke='%23B88B4A' stroke-width='1.5'/%3E%3Ctext x='200' y='95' text-anchor='middle' font-family='Georgia,serif' font-size='16' fill='%238B1E24'%3EULULAR DİVANI ARŞİVİ%3C/text%3E%3C/svg%3E",
+    "tema": {
+      "arkaPlan": "#FAF6EE",
+      "solPanel": "#EFE9DD",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#8B1E24",
+      "vurguAcik": "rgba(139, 30, 36, 0.11)",
+      "baslikFontu": "'Cinzel', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "biyografi": [
+      "Satı Bey (Mustafa Satı el-Husrî), 19. yüzyılın sonlarından itibaren Osmanlı eğitim sisteminde modern pedagoji ve öğretmen yetiştirme alanlarında öne çıkan eğitimcilerden biri olarak dikkat çekti. Eğitim yönetimindeki görevleri ve pedagojik yazılarıyla geleneksel ezberci yaklaşımlara karşı yeni yöntemleri savundu.",
+      "Dârülmuallimîn (öğretmen okulları) ve modern öğretim usullerinin yaygınlaşması sürecinde aktif rol alan Satı Bey, çocuk psikolojisi ve öğretim ilkelerinin eğitimdeki belirleyici yerini vurguladı. Öğretmenlerin yalnızca bilgi aktaran kişiler değil, öğrencinin zihinsel gelişimini yönlendiren eğitimciler olması gerektiğini savundu.",
+      "II. Meşrutiyet döneminde çıkardığı eğitim yayınları ve konferanslarla öğretmenler arasında pedagojik tartışmaların canlanmasına katkı sundu. Görerek, yaparak ve anlayarak öğrenme ilkeleri, dönemin yenilikçi eğitim arayışlarının temel başlıkları arasında yer aldı.",
+      "Eğitim kurumlarının yönetimi, müfredat düzenlemeleri ve okul-aile-toplum ilişkisi üzerine kaleme aldığı metinler, modern eğitim yönetiminin erken örnekleri arasında sayılır. Disiplin anlayışında baskı ve korku yerine rehberlik ve pedagojik anlayışı öne çıkarmayı savundu.",
+      "1920'li yıllarda Cumhuriyet'in ilk eğitim yapılanması sürecinde de eğitim reformları ve kurumsal düzenlemelerle ilgili çalışmalarda yer aldı. Daha sonraki yıllarda Arap dünyasında da eğitim sistemlerinin kurulması ve modern pedagojinin yerleşmesinde etkili oldu.",
+      "Eğitim tarihinde milliyet/kimlik tartışmaları ve eğitim politikaları açısından farklı boyutlarıyla incelenen Satı Bey, pedagojik teknikler ve öğretmen eğitimi alanındaki birikimiyle iz bıraktı.",
+      "Satı Bey, modern pedagojinin Osmanlı'dan Cumhuriyet'e uzanan aktarımında kurumsal ve yöntemsel tartışmaları şekillendiren önemli bir eğitim düşünürü olarak anılır."
+    ],
+    "dusunceleri": [
+      "Öğretim yöntemleri çocuğun gelişim düzeyine ve zihinsel merakına uygun biçimde yapılandırılmalıdır.",
+      "Öğretmen yetiştirme politikaları ihmal edildiğinde, en iyi müfredat bile sınıfta istenen karşılığı bulamaz.",
+      "Eğitimde kalıcı gelişme, bilimsel pedagoji ile kurumsal sürekliliğin birlikte sağlanmasına bağlıdır."
+    ],
+    "eserleri": [
+      {
+        "tur": "Pedagoji & Eğitim Eseri",
+        "baslik": "Fenn-i Terbiye",
+        "aciklama": "Eğitim bilimi, öğretim usulleri ve çocuk gelişimine dair temel pedagoji kitaplarından biridir."
+      },
+      {
+        "tur": "Eğitim Yönetimi & İnceleme",
+        "baslik": "Tedrîsât-ı İbtidâiyye Usûlleri",
+        "aciklama": "İlköğretim yöntemleri ve sınıf içi uygulamalarına yönelik rehber niteliğinde çalışmasıdır."
+      }
+    ],
+    "sozleri": [
+      "Eğitimin kalitesi, her şeyden önce onu hayata geçirecek öğretmenin meslekî donanımı ve pedagojik formasyonuyla belirlenir."
+    ],
+    "kaynakca": [
+      "Akyüz, Yahya (2020). Türk Eğitim Tarihi. Ankara: Pegem Akademi.",
+      "Ergün, Mustafa (1996). II. Meşrutiyet Devrinde Eğitim Hareketleri (1908-1918). Ankara: Ocak Yayınları."
+    ]
+  },
+  {
+    "ad": "Emrullah Efendi",
+    "donem": "MİLLÎ MÜCADELE VE CUMHURİYET DÖNEMİ",
+    "unvan": "Maarif Nazırı ve Eğitim Kuramcısı",
+    "kategoriler": [
+      "Bilgeler",
+      "Devlet Adamları"
+    ],
+    "altBaslik": "Osmanlı son dönem eğitim düşüncesinde 'Tuba Ağacı' nazariyesi ve yükseköğretim-ilköğretim dengesi üzerine tartışmalarıyla bilinen devlet adamı.",
+    "anaSoz": "İlim ve maarif, yukarıdan aşağıya kök salıp toplumu besleyen bir hayat ağacı gibi yüksek ve temel kademeleriyle bir bütündür.",
+    "gorsel": "",
+    "sahneGorsel": "",
+    "sahneAciklama": "Emrullah Efendi — MİLLÎ MÜCADELE VE CUMHURİYET DÖNEMİ arşiv kaydı.",
+    "varsayilanSiluet": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 150'%3E%3Crect width='120' height='150' fill='%231D1B18'/%3E%3Ccircle cx='60' cy='52' r='22' fill='%23B88B4A' opacity='0.35'/%3E%3Cpath d='M25,135 C25,102 42,88 60,88 C78,88 95,102 95,135 Z' fill='%23B88B4A' opacity='0.28'/%3E%3C/svg%3E",
+    "varsayilanSahne": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 180'%3E%3Crect width='400' height='180' fill='%23EFE9DD'/%3E%3Crect x='14' y='14' width='372' height='152' rx='8' fill='none' stroke='%23B88B4A' stroke-width='1.5'/%3E%3Ctext x='200' y='95' text-anchor='middle' font-family='Georgia,serif' font-size='16' fill='%238B1E24'%3EULULAR DİVANI ARŞİVİ%3C/text%3E%3C/svg%3E",
+    "tema": {
+      "arkaPlan": "#FAF6EE",
+      "solPanel": "#EFE9DD",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#8B1E24",
+      "vurguAcik": "rgba(139, 30, 36, 0.11)",
+      "baslikFontu": "'Cinzel', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "biyografi": [
+      "Emrullah Efendi, 19. yüzyılın son çeyreğinden II. Meşrutiyet yıllarına uzanan süreçte Osmanlı maarif idaresinin en çok tartışılan ve etkili isimlerinden biri olarak öne çıktı. Medrese ve modern mektep çevreleriyle kurduğu ilişkiler, onu eğitim reformlarının merkezine taşıdı.",
+      "Maarif nazırlığı dönemlerinde eğitim teşkilatının yeniden düzenlenmesi, öğretmen yetiştirme ve okullaşma politikaları üzerine yoğun girişimlerde bulundu. Osmanlı eğitim sisteminin geleneksel yapısını modernleşme ihtiyaçlarıyla uzlaştırmaya çalışan bir çizgi izledi.",
+      "Eğitim kuramındaki en bilinen katkısı, ilköğretim ile yükseköğretim arasındaki öncelik sırasını ele aldığı 'Tuba Ağacı' nazariyesidir. Bu yaklaşıma göre ilim ve yükseköğretim kurumları güçlü ve köklü biçimde kurulduğunda, bilgi ve kültür aşağıya doğru yayılıp tüm eğitim kademelerini besler.",
+      "Dönemin diğer eğitimcileriyle, özellikle ilköğretimin tabandan güçlendirilmesi gerektiğini savunan görüşlerle yoğun polemik ve tartışmalara girdi. Bu fikir ayrılıkları, Türk eğitim tarihinde program, kademeleşme ve reform stratejisi tartışmalarının temel metinleri arasında yer aldı.",
+      "Ansiklopedi ve sözlük çalışmalarına da ilgi duyan Emrullah Efendi, bilginin sistemli derlenmesi ve kamuoyuna ulaştırılması yönünde çaba gösterdi. Siyasî ve idarî görevleri sırasında karşılaştığı yapısal engeller, reform çabalarının sınırlarını da görünür kıldı.",
+      "Eğitim tarihinde 'Tuba Ağacı' yaklaşımı, yükseköğretimin ve bilimsel öncülüğün toplumsal dönüşümdeki rolünü vurgulayan özgün bir tez olarak hatırlanır.",
+      "Emrullah Efendi, geç Osmanlı maarif düşüncesinin kurumsal ve kuramsal arayışlarını temsil eden dikkat çekici bir devlet adamı ve eğitimci olarak değerlendirilir."
+    ],
+    "dusunceleri": [
+      "Yükseköğretim ve ilim merkezleri güçlendirilmeden, eğitim sisteminin tamamında nitelikli bir yükseliş sağlamak zordur.",
+      "Maarif politikaları, güncel idarî önlemlerden ziyade uzun vadeli bir ilim ve kültür vizyonuna dayanmalıdır.",
+      "Eğitim reformları, kurumlar arasındaki kopukluğu gideren bütüncül bir planlama ile sürdürülebilir hale gelir."
+    ],
+    "eserleri": [
+      {
+        "tur": "Eğitim Kuramı & Yazılar",
+        "baslik": "Muhitü'l-Maarif ve Maarif Risaleleri",
+        "aciklama": "Maarif politikaları, eğitim teşkilatı ve 'Tuba Ağacı' nazariyesine ilişkin görüşlerini içeren çalışmalarıdır."
+      }
+    ],
+    "sozleri": [
+      "İlim ve maarif, yukarıdan aşağıya kök salıp toplumu besleyen bir hayat ağacı gibi yüksek ve temel kademeleriyle bir bütündür."
+    ],
+    "kaynakca": [
+      "Akyüz, Yahya (2020). Türk Eğitim Tarihi. Ankara: Pegem Akademi.",
+      "Ergün, Mustafa (1996). II. Meşrutiyet Devrinde Eğitim Hareketleri (1908-1918). Ankara: Ocak Yayınları."
+    ]
+  },
+  {
+    "ad": "Münif Paşa",
+    "donem": "MİLLÎ MÜCADELE VE CUMHURİYET DÖNEMİ",
+    "unvan": "Maarif Nazırı, Hukukçu ve Fikir Adamı",
+    "kategoriler": [
+      "Bilgeler",
+      "Devlet Adamları"
+    ],
+    "altBaslik": "Cemiyet-i İlmiye-i Osmaniye, Mecmua-i Fünûn ve modern bilim/eğitim kültürünün yaygınlaşmasında öncü Osmanlı aydını.",
+    "anaSoz": "Milletlerin ilerlemesi, aklın ve pozitif bilimlerin toplumsal hayata taşınmasıyla ve okuma-öğrenme kültürünün yaygınlaşmasıyla mümkündür.",
+    "gorsel": "",
+    "sahneGorsel": "",
+    "sahneAciklama": "Münif Paşa — MİLLÎ MÜCADELE VE CUMHURİYET DÖNEMİ arşiv kaydı.",
+    "varsayilanSiluet": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 150'%3E%3Crect width='120' height='150' fill='%231D1B18'/%3E%3Ccircle cx='60' cy='52' r='22' fill='%23B88B4A' opacity='0.35'/%3E%3Cpath d='M25,135 C25,102 42,88 60,88 C78,88 95,102 95,135 Z' fill='%23B88B4A' opacity='0.28'/%3E%3C/svg%3E",
+    "varsayilanSahne": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 180'%3E%3Crect width='400' height='180' fill='%23EFE9DD'/%3E%3Crect x='14' y='14' width='372' height='152' rx='8' fill='none' stroke='%23B88B4A' stroke-width='1.5'/%3E%3Ctext x='200' y='95' text-anchor='middle' font-family='Georgia,serif' font-size='16' fill='%238B1E24'%3EULULAR DİVANI ARŞİVİ%3C/text%3E%3C/svg%3E",
+    "tema": {
+      "arkaPlan": "#FAF6EE",
+      "solPanel": "#EFE9DD",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#8B1E24",
+      "vurguAcik": "rgba(139, 30, 36, 0.11)",
+      "baslikFontu": "'Cinzel', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "biyografi": [
+      "Münif Paşa (Mehmed Tâhir Münif), 19. yüzyıl Osmanlı aydınlanmasının ve modern bilim/eğitim düşüncesinin öncü simalarından biri olarak 1830 civarında Antep'te doğdu. Hukuk, diplomasi ve maarif alanlarında üst düzey görevler üstlenerek Tanzimat döneminin reform çizgisine katkıda bulundu.",
+      "1861 yılında kurulan Cemiyet-i İlmiye-i Osmaniye'nin kurucuları arasında yer aldı ve cemiyetin yayın organı olan Mecmua-i Fünûn'u çıkardı. Bu dergi, fizik, kimya, tarih, iktisat ve felsefe gibi alanlardaki modern bilgileri Türkçe okuyucuya ulaştıran ilk düzenli bilim mecmuası oldu.",
+      "Batı felsefesi ve bilim tarihine dair kaleme aldığı makale ve konferanslarla, Osmanlı düşünce dünyasında akıl, deney ve bilimsel yöntemin önemini vurguladı. Muhaverât-ı Hikemiyye gibi eserleriyle felsefî diyalog ve ahlakî düşünceyi Türkçe metinlerle buluşturdu.",
+      "Maarif nazırlığı görevleri sırasında modern okulların açılması, kızların eğitimi, kütüphanelerin geliştirilmesi ve ders kitaplarının düzenlenmesi gibi alanlarda çalıştı. Eğitimde yalnızca geleneksel aktarımın değil, çağdaş bilim ve meslek eğitiminin de güçlendirilmesi gerektiğini savundu.",
+      "Hukuk eğitimi ve adliye teşkilatının modernleşmesi süreçlerinde de görev alan Münif Paşa, kanun ve hukuk kültürünün yerleşmesine katkı sağladı. Devlet adamlığı ile aydın kimliğini birleştiren yaklaşımı, sonraki kuşak reformculara zemin hazırladı.",
+      "Bilginin halkla ve genç kuşaklarla paylaşılmasını kamusal bir sorumluluk olarak gören Münif Paşa, konferanslar ve süreli yayınlar aracılığıyla okuma kültürünü teşvik etti.",
+      "Münif Paşa, 19. yüzyılda bilim, eğitim ve hukuk modernleşmesinin öncülerinden biri olarak Türk düşünce tarihinde kalıcı bir yer edinmiştir."
+    ],
+    "dusunceleri": [
+      "Modern bilim ve felsefe bilgileri, anlaşılır bir Türkçeyle toplumun geniş kesimlerine ulaştırılmalıdır.",
+      "Eğitim ve hukuk kurumlarının yenilenmesi, devletin ve toplumun çağdaş dünyada ayakta kalmasının temel şartıdır.",
+      "Cemiyetler ve süreli yayınlar, bilgi üretimi ile kamusal eğitimi birbirine bağlayan güçlü araçlardır."
+    ],
+    "eserleri": [
+      {
+        "tur": "Bilim & Kültür Mecmuası",
+        "baslik": "Mecmua-i Fünûn",
+        "aciklama": "19. yüzyılda pozitif bilimler, tarih, iktisat ve felsefeye dair yazılarıyla Osmanlı bilim yayıncılığında öncü dergidir."
+      },
+      {
+        "tur": "Felsefe & Ahlak Eseri",
+        "baslik": "Muhaverât-ı Hikemiyye",
+        "aciklama": "Felsefî ve ahlakî konuları diyalog biçiminde ele alan özgün eseridir."
+      }
+    ],
+    "sozleri": [
+      "Milletlerin ilerlemesi, aklın ve pozitif bilimlerin toplumsal hayata taşınmasıyla ve okuma-öğrenme kültürünün yaygınlaşmasıyla mümkündür."
+    ],
+    "kaynakca": [
+      "Hızlı, Mefail (1999). Münif Paşa'nın Eğitim Fikirleri ve Faaliyetleri. Bursa: Uludağ Üniversitesi Yayınları.",
+      "Akyüz, Yahya (2020). Türk Eğitim Tarihi. Ankara: Pegem Akademi."
+    ]
+  },
+  {
+    "ad": "Halil İnalcık",
+    "donem": "MİLLÎ MÜCADELE VE CUMHURİYET DÖNEMİ",
+    "unvan": "Tarihçi ve Osmanlı Sosyal/İktisat Tarihçisi",
+    "kategoriler": [
+      "Bilgeler"
+    ],
+    "altBaslik": "Arşiv belgelerine dayalı titizliği, Osmanlı sosyal ve iktisat tarihi çalışmaları ve uluslararası akademik etkisiyle tanınan tarihçi.",
+    "anaSoz": "Tarihçi, kendi döneminin önyargılarından sıyrılarak belgenin sesini sabırla dinlemek ve yapıları uzun vadede okumak zorundadır.",
+    "gorsel": "",
+    "sahneGorsel": "",
+    "sahneAciklama": "Halil İnalcık — MİLLÎ MÜCADELE VE CUMHURİYET DÖNEMİ arşiv kaydı.",
+    "varsayilanSiluet": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 150'%3E%3Crect width='120' height='150' fill='%231D1B18'/%3E%3Ccircle cx='60' cy='52' r='22' fill='%23B88B4A' opacity='0.35'/%3E%3Cpath d='M25,135 C25,102 42,88 60,88 C78,88 95,102 95,135 Z' fill='%23B88B4A' opacity='0.28'/%3E%3C/svg%3E",
+    "varsayilanSahne": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 180'%3E%3Crect width='400' height='180' fill='%23EFE9DD'/%3E%3Crect x='14' y='14' width='372' height='152' rx='8' fill='none' stroke='%23B88B4A' stroke-width='1.5'/%3E%3Ctext x='200' y='95' text-anchor='middle' font-family='Georgia,serif' font-size='16' fill='%238B1E24'%3EULULAR DİVANI ARŞİVİ%3C/text%3E%3C/svg%3E",
+    "tema": {
+      "arkaPlan": "#FAF6EE",
+      "solPanel": "#EFE9DD",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#8B1E24",
+      "vurguAcik": "rgba(139, 30, 36, 0.11)",
+      "baslikFontu": "'Cinzel', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "biyografi": [
+      "Halil İnalcık, 1916 yılında İstanbul'da doğdu ve Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi'nde tarih eğitimi alarak akademik kariyerine başladı. Erken dönem çalışmalarından itibaren Osmanlı arşiv belgelerini ve şer'iyye sicillerini merkeze alan titiz bir kaynak metodolojisi benimsedi.",
+      "Osmanlı İmparatorluğu'nun kuruluşu, merkezîleşme süreci, tımar ve vergi düzeni, Akdeniz ticareti ve sosyal tabakalaşma üzerine yaptığı araştırmalarla uluslararası tarihçilikte derin iz bıraktı. Özellikle iktisat ve sosyal tarihi siyasi anlatının ayrılmaz bir parçası olarak işledi.",
+      "The Ottoman Empire: The Classical Age 1300-1600 ve An Economic and Social History of the Ottoman Empire gibi eserleri, dünya tarihçiliğinde temel başvuru kaynakları arasına girdi. Osmanlı devletinin sürekliliğini yalnızca fetihlerle değil, idarî ve mali kurumların işleyişiyle açıkladı.",
+      "Ankara Üniversitesi'nin yanı sıra Chicago Üniversitesi ve Bilkent Üniversitesi gibi kurumlarda dersler vererek çok sayıda tarihçi yetiştirdi. Öğrencilerine arşiv okuma, tenkit ve karşılaştırmalı analiz disiplinini aşıladı.",
+      "Klasik dönem Osmanlı şehirleri, vakıflar, loncalar, kadı sicilleri ve Balkan-Anadolu iktisadî ağları üzerine yazdığı makaleler, mikro tarih ile makro yapı analizini buluşturdu. Tarihî kavramların bağlam dışına çıkarılmadan kullanılması gerektiğini sürekli vurguladı.",
+      "İleri yaşlarına kadar üretkenliğini sürdüren Halil İnalcık, Türk ve dünya tarihçiliğinde arşiv temelli araştırmanın simge isimlerinden biri olarak kabul edildi. 2016 yılında vefat ettiğinde ardında geniş bir külliyat ve akademik ekol bıraktı.",
+      "Halil İnalcık, Osmanlı tarihini belge, kurum ve toplumsal yapı ekseninde ele alan yaklaşımıyla modern tarih yazımının en güçlü temsilcilerinden biri olarak anılır."
+    ],
+    "dusunceleri": [
+      "Sağlam tarih yorumu, arşiv belgelerinin ve çağdaş kaynakların titiz tenkidi üzerine inşa edilmelidir.",
+      "İmparatorlukların yükseliş ve dönüşümünü anlamak için maliye, toprak düzeni, ticaret yolları ve toplumsal yapılar birlikte incelenmelidir.",
+      "Tarihî kavramlar, ait oldukları dönemin hukukî ve toplumsal bağlamından koparılmadan değerlendirilmelidir."
+    ],
+    "eserleri": [
+      {
+        "tur": "Tarih Araştırması",
+        "baslik": "Osmanlı İmparatorluğu: Klasik Çağ (1300-1600)",
+        "aciklama": "Osmanlı devlet teşkilatı, hukuku, ekonomisi ve toplum yapısını bütüncül biçimde inceleyen temel eseridir."
+      },
+      {
+        "tur": "İktisat & Sosyal Tarih",
+        "baslik": "Devlet-i 'Aliyye: Osmanlı İmparatorluğu Üzerine Araştırmalar",
+        "aciklama": "Osmanlı'nın kuruluşundan kurumlaşmasına uzanan süreçte siyasî ve iktisadî dinamikleri ele alan serisidir."
+      }
+    ],
+    "sozleri": [
+      "Tarihçi, kendi döneminin önyargılarından sıyrılarak belgenin sesini sabırla dinlemek ve yapıları uzun vadede okumak zorundadır."
+    ],
+    "kaynakca": [
+      "İnalcık, Halil (2003). Osmanlı İmparatorluğu: Klasik Çağ (1300-1600). İstanbul: Yapı Kredi Yayınları.",
+      "İnalcık, Halil (2009). Devlet-i 'Aliyye, Cilt 1. İstanbul: Türkiye İş Bankası Kültür Yayınları."
+    ]
+  },
+  {
+    "ad": "Fuat Köprülü",
+    "donem": "MİLLÎ MÜCADELE VE CUMHURİYET DÖNEMİ",
+    "unvan": "Edebiyat Tarihçisi, Kültür Tarihçisi ve Devlet Adamı",
+    "kategoriler": [
+      "Bilgeler",
+      "Devlet Adamları"
+    ],
+    "altBaslik": "Türk edebiyatı tarihi, tasavvuf ve kültür tarihi araştırmalarında karşılaştırmalı ve sosyolojik yöntemi yerleştiren öncü bilgin.",
+    "anaSoz": "Edebî ve kültürel metinler, bağlı bulundukları tarihî, coğrafî ve toplumsal zeminle birlikte okunduğunda gerçek anlamını kazanır.",
+    "gorsel": "",
+    "sahneGorsel": "",
+    "sahneAciklama": "Fuat Köprülü — MİLLÎ MÜCADELE VE CUMHURİYET DÖNEMİ arşiv kaydı.",
+    "varsayilanSiluet": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 150'%3E%3Crect width='120' height='150' fill='%231D1B18'/%3E%3Ccircle cx='60' cy='52' r='22' fill='%23B88B4A' opacity='0.35'/%3E%3Cpath d='M25,135 C25,102 42,88 60,88 C78,88 95,102 95,135 Z' fill='%23B88B4A' opacity='0.28'/%3E%3C/svg%3E",
+    "varsayilanSahne": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 180'%3E%3Crect width='400' height='180' fill='%23EFE9DD'/%3E%3Crect x='14' y='14' width='372' height='152' rx='8' fill='none' stroke='%23B88B4A' stroke-width='1.5'/%3E%3Ctext x='200' y='95' text-anchor='middle' font-family='Georgia,serif' font-size='16' fill='%238B1E24'%3EULULAR DİVANI ARŞİVİ%3C/text%3E%3C/svg%3E",
+    "tema": {
+      "arkaPlan": "#FAF6EE",
+      "solPanel": "#EFE9DD",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#8B1E24",
+      "vurguAcik": "rgba(139, 30, 36, 0.11)",
+      "baslikFontu": "'Cinzel', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "biyografi": [
+      "Mehmed Fuad Köprülü, 1890 yılında İstanbul'da doğdu ve erken yaşlardan itibaren edebiyat, tarih ve kültür incelemelerine yöneldi. Genç yaşta edebiyat tarihi kürsüsüne geçerek Türk edebiyatını bütüncül ve bilimsel bir disiplin olarak ele alan ilk kuşak akademisyenlerin öncüsü oldu.",
+      "Türk Edebiyatında İlk Mutasavvıflar ve Türk Edebiyatı Tarihi gibi eserleriyle Ahmet Yesevî, Yunus Emre ve Anadolu irfan geleneğini geniş bir kültürel ağ içinde inceledi. Edebiyatı yalnızca estetik metinlerden ibaret görmeyip halk kültürü, inanç ve tarihle ilişkilendirdi.",
+      "Avrupa'daki şarkiyat ve sosyoloji/tarih metodolojilerini yakından takip eden Köprülü, Türk tarihini ve kültürünü dar kalıplara sıkıştırmadan geniş Avrasya ve İslam bağlamında değerlendirdi. Anadolu Selçukluları ve Osmanlı kurumlarına dair incelemeleriyle tarihçiliğe yeni kapılar açtı.",
+      "Kurduğu ve yönettiği Türkiyat Enstitüsü ile Türkiyat Mecmuası, Türkiye'de Türkoloji ve kültür tarihi araştırmalarının kurumsallaşmasında önemli bir merkez işlevi gördü. Birçok araştırmacı ve akademisyenin yetişmesine öncülük etti.",
+      "Akademik çalışmalarının yanı sıra milletvekilliği ve dışişleri bakanlığı gibi siyasî görevlerde de bulunan Köprülü, bilim ile kamu hayatı arasında köprü kurdu. Cumhuriyet döneminin kültür ve tarih kurumlarının şekillenmesinde etkili oldu.",
+      "Edebî akımların, nazım biçimlerinin ve sözlü-yazılı kültür etkileşimlerinin tarihsel sürekliliğini ortaya koyan yaklaşımı, sonraki edebiyat ve kültür tarihçileri için temel referans noktası haline geldi.",
+      "Fuat Köprülü, Türk edebiyatı ve kültür tarihini modern araştırma yöntemleriyle buluşturarak kalıcı bir bilimsel miras bırakmıştır."
+    ],
+    "dusunceleri": [
+      "Edebiyat tarihi, yalnızca şair ve eser biyografilerinin sıralanması değil; zihniyet, gelenek ve toplumsal dönüşümün tarihidir.",
+      "Türk kültür tarihini anlamak için İslamiyet öncesi miras, İslam medeniyeti ve Anadolu-Rumeli coğrafyasındaki etkileşimler birlikte görülmelidir.",
+      "Bilimsel tarihçilik, kaynak tenkidi ve karşılaştırmalı yöntemle güçlenir."
+    ],
+    "eserleri": [
+      {
+        "tur": "Kültür & Edebiyat Tarihi",
+        "baslik": "Türk Edebiyatında İlk Mutasavvıflar",
+        "aciklama": "Ahmet Yesevî ve Yunus Emre çizgisindeki tasavvufî Türk edebiyatını ve kültür zeminini inceleyen klasik eserdir."
+      },
+      {
+        "tur": "Edebiyat Tarihi",
+        "baslik": "Türk Edebiyatı Tarihi",
+        "aciklama": "Türk edebiyatının tarihsel gelişimini ve dönemlerini sistematik biçimde ele alan temel çalışmadır."
+      }
+    ],
+    "sozleri": [
+      "Edebî ve kültürel metinler, bağlı bulundukları tarihî, coğrafî ve toplumsal zeminle birlikte okunduğunda gerçek anlamını kazanır."
+    ],
+    "kaynakca": [
+      "Köprülü, Mehmed Fuad (1991). Türk Edebiyatında İlk Mutasavvıflar. Ankara: Türk Tarih Kurumu Yayınları.",
+      "Akün, Ömer Faruk (2002). \"Köprülü, Mehmed Fuad\", TDV İslâm Ansiklopedisi, Cilt 26, s. 261-276."
+    ]
+  },
+  {
+    "ad": "Şemsettin Günaltay",
+    "donem": "MİLLÎ MÜCADELE VE CUMHURİYET DÖNEMİ",
+    "unvan": "Tarihçi, İslam Tarihçisi ve Devlet Adamı",
+    "kategoriler": [
+      "Bilgeler",
+      "Devlet Adamları"
+    ],
+    "altBaslik": "İslam ve Türk tarihi çalışmaları, Türk Tarih Kurumu başkanlığı ve siyasî görevleriyle Cumhuriyet döneminin öne çıkan tarihçisi.",
+    "anaSoz": "Tarih bilinci, geçmişi körü körüne tekrarlamak değil; millete yön verecek sağlam bir özgüven ve muhakeme kazandırmaktır.",
+    "gorsel": "",
+    "sahneGorsel": "",
+    "sahneAciklama": "Şemsettin Günaltay — MİLLÎ MÜCADELE VE CUMHURİYET DÖNEMİ arşiv kaydı.",
+    "varsayilanSiluet": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 150'%3E%3Crect width='120' height='150' fill='%231D1B18'/%3E%3Ccircle cx='60' cy='52' r='22' fill='%23B88B4A' opacity='0.35'/%3E%3Cpath d='M25,135 C25,102 42,88 60,88 C78,88 95,102 95,135 Z' fill='%23B88B4A' opacity='0.28'/%3E%3C/svg%3E",
+    "varsayilanSahne": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 180'%3E%3Crect width='400' height='180' fill='%23EFE9DD'/%3E%3Crect x='14' y='14' width='372' height='152' rx='8' fill='none' stroke='%23B88B4A' stroke-width='1.5'/%3E%3Ctext x='200' y='95' text-anchor='middle' font-family='Georgia,serif' font-size='16' fill='%238B1E24'%3EULULAR DİVANI ARŞİVİ%3C/text%3E%3C/svg%3E",
+    "tema": {
+      "arkaPlan": "#FAF6EE",
+      "solPanel": "#EFE9DD",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#8B1E24",
+      "vurguAcik": "rgba(139, 30, 36, 0.11)",
+      "baslikFontu": "'Cinzel', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "biyografi": [
+      "Mehmed Şemsettin Günaltay, 1883 yılında Kemaliye'de doğdu ve hem geleneksel ilim tahsilini hem de modern fen ve felsefe eğitimini bir arada sürdürdü. Bu çift yönlü birikim, onun İslam düşüncesi, tarih felsefesi ve yakın dönem Türk tarihine bakışını biçimlendirdi.",
+      "Meşrutiyet ve Cumhuriyet dönemlerinde felsefe, tarih ve İslam tarihi alanlarında dersler verdi ve çeşitli eserler kaleme aldı. İslam medeniyetinin doğuşu, Türklerin İslam tarihindeki yeri ve tarih metodolojisi üzerine yazılar yazdı.",
+      "Millî Mücadele yıllarında Sivas Kongresi sürecinden itibaren ulusal egemenlik ve bağımsızlık davasını destekledi; TBMM'de milletvekili olarak görev aldı. Cumhuriyet'in kuruluş ve kurumsallaşma adımlarında aktif rol oynadı.",
+      "1941 yılında Türk Tarih Kurumu başkanlığına getirilen Günaltay, kurumun bilimsel yayınlarının, kongrelerinin ve tarih araştırmalarının gelişmesine katkı sundu. Daha sonraki yıllarda başbakanlık görevini de üstlenerek çok partili hayata geçiş sürecinde yer aldı.",
+      "Yakın Doğu ve İslam tarihi üzerine yazdığı eserlerde, coğrafya, toplum yapısı ve fikir hareketleri arasındaki ilişkileri vurgulamaya özen gösterdi. Akademik çalışmalarında akılcılık ve tarihsel bağlam arayışı belirgin bir yer tuttu.",
+      "Siyaset ve ilim dünyasını bir arada yürüten Şemsettin Günaltay, 1961 yılında vefat ettiğinde ardında tarih, felsefe ve devlet hayatına uzanan zengin bir miras bıraktı.",
+      "Şemsettin Günaltay, Cumhuriyet dönemi tarihçiliğinin ve devlet adamlığının kurucu kuşakları arasında saygın bir yere sahiptir."
+    ],
+    "dusunceleri": [
+      "Tarih araştırmaları, sağlam kaynaklara dayandıkça ve toplumsal gerçeklerle bağ kurdukça eğitici bir güç kazanır.",
+      "İslam ve Türk tarihinin doğru anlaşılması, dönemlerin koşulları ve kültürel etkileşimler dikkate alınarak mümkündür.",
+      "Kamu sorumluluğu taşıyan aydın ve devlet adamı, ilim ve ahlak ilkelerinden kopmamalıdır."
+    ],
+    "eserleri": [
+      {
+        "tur": "Tarih Eseri",
+        "baslik": "Yakın Şark (Anadolu ve İran)",
+        "aciklama": "Bölge tarihini ve medeniyet etkileşimlerini ele alan önemli tarih çalışmalarından biridir."
+      },
+      {
+        "tur": "İslam & Düşünce Tarihi",
+        "baslik": "Felsefe-i ûlâ ve İslam Tarihi Araştırmaları",
+        "aciklama": "Felsefe ve İslam tarihi alanındaki ders ve incelemelerini bir araya getiren külliyatıdır."
+      }
+    ],
+    "sozleri": [
+      "Tarih bilinci, geçmişi körü körüne tekrarlamak değil; millete yön verecek sağlam bir özgüven ve muhakeme kazandırmaktır."
+    ],
+    "kaynakca": [
+      "Bozkurt, Nebi (1996). \"Günaltay, Şemsettin\", TDV İslâm Ansiklopedisi, Cilt 14, s. 285-287.",
+      "Türk Tarih Kurumu Arşivi ve Yayınları (1941-1961)."
+    ]
+  },
+  {
+    "ad": "Hilmi Ziya Ülken",
+    "donem": "MİLLÎ MÜCADELE VE CUMHURİYET DÖNEMİ",
+    "unvan": "Sosyolog, Filozof ve Düşünce Tarihçisi",
+    "kategoriler": [
+      "Bilgeler"
+    ],
+    "altBaslik": "Türkiye'de çağdaş felsefe tarihi, sosyoloji, ahlak ve medeniyet düşüncesi üzerine kapsamlı eserler vermiş akademisyen.",
+    "anaSoz": "Düşünce tarihi, insanın kendi varlığını, değerlerini ve dünyasını sorgulama serüveninin kesintisiz aynasıdır.",
+    "gorsel": "",
+    "sahneGorsel": "",
+    "sahneAciklama": "Hilmi Ziya Ülken — MİLLÎ MÜCADELE VE CUMHURİYET DÖNEMİ arşiv kaydı.",
+    "varsayilanSiluet": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 150'%3E%3Crect width='120' height='150' fill='%231D1B18'/%3E%3Ccircle cx='60' cy='52' r='22' fill='%23B88B4A' opacity='0.35'/%3E%3Cpath d='M25,135 C25,102 42,88 60,88 C78,88 95,102 95,135 Z' fill='%23B88B4A' opacity='0.28'/%3E%3C/svg%3E",
+    "varsayilanSahne": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 180'%3E%3Crect width='400' height='180' fill='%23EFE9DD'/%3E%3Crect x='14' y='14' width='372' height='152' rx='8' fill='none' stroke='%23B88B4A' stroke-width='1.5'/%3E%3Ctext x='200' y='95' text-anchor='middle' font-family='Georgia,serif' font-size='16' fill='%238B1E24'%3EULULAR DİVANI ARŞİVİ%3C/text%3E%3C/svg%3E",
+    "tema": {
+      "arkaPlan": "#FAF6EE",
+      "solPanel": "#EFE9DD",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#8B1E24",
+      "vurguAcik": "rgba(139, 30, 36, 0.11)",
+      "baslikFontu": "'Cinzel', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "biyografi": [
+      "Hilmi Ziya Ülken, 1901 yılında İstanbul'da doğdu ve felsefe, sosyoloji ile tarih alanlarında çok yönlü bir eğitim aldı. Genç yaşlardan itibaren düşünce dünyasının temel meseleleri üzerine yazmaya başlayarak Türkiye'de felsefe ve sosyolojinin kurumsallaşmasına önemli katkılar sundu.",
+      "İstanbul Üniversitesi Edebiyat Fakültesi'nde sosyoloji ve felsefe kürsülerinde uzun yıllar ders verdi ve çok sayıda öğrenci yetiştirdi. Türk Düşüncesi Tarihi ve Türkiye'de Çağdaş Düşünce Tarihi gibi eserleriyle Osmanlı'dan Cumhuriyet'e uzanan fikir akımlarını kapsamlı biçimde inceledi.",
+      "Felsefî çalışmalarında insan özgürlüğü, değerler, ahlak, sanat ve tarih felsefesi gibi konuları ele aldı. İslam ve Türk düşünce geleneğindeki filozofları ve mutasavvıfları çağdaş felsefe literatürüyle ilişkilendirerek değerlendirdi.",
+      "Sosyoloji alanında toplumsal değişme, kültür, şehir sosyolojisi ve eğitim sosyolojisine dair araştırmalar yaptı. Anadolu'nun farklı bölgelerine yönelik saha gözlemleri ve incelemeleriyle kuramsal sosyolojiyi somut toplumsal verilerle besledi.",
+      "Üretken kalemi sayesinde felsefe, sosyoloji, mantık, estetik ve tarih alanlarında onlarca kitap ve makale yayımladı. Düşünce akımlarının karşılıklı etkileşimini ve tarihsel sürekliliğini izleyen geniş bir perspektif geliştirdi.",
+      "1974 yılında vefat eden Hilmi Ziya Ülken, Türkiye'de modern felsefe ve sosyoloji literatürünün temel taşlarından biri olarak kabul edilir.",
+      "Hilmi Ziya Ülken, sistematik eserleri ve düşünce tarihine kazandırdığı geniş çerçeveyle Türk fikir hayatının önde gelen akademisyenlerinden biri olarak anılır."
+    ],
+    "dusunceleri": [
+      "Felsefe ve sosyoloji, soyut kavram oyunları değil; insanın, toplumun ve değerlerin derinlemesine anlaşılması çabasıdır.",
+      "Bir toplumun düşünce tarihini okumak, hem köklerini tanımak hem de geleceğe yönelik sağlam bir muhakeme kurmak için gereklidir.",
+      "İnsan özgürlüğü ve ahlakî sorumluluk, toplumsal yapılar içinde bilinçli tercihlerle olgunlaşır."
+    ],
+    "eserleri": [
+      {
+        "tur": "Düşünce Tarihi",
+        "baslik": "Türkiye'de Çağdaş Düşünce Tarihi",
+        "aciklama": "Tanzimat'tan Cumhuriyet'e uzanan modernleşme, felsefe ve sosyoloji akımlarını inceleyen başyapıtıdır."
+      },
+      {
+        "tur": "Sosyoloji & Felsefe Eseri",
+        "baslik": "Ahlak, Sosyoloji ve İslam Felsefesi Külliyatı",
+        "aciklama": "Değerler felsefesi, toplumsal yapı ve düşünce tarihi alanlarındaki temel kitaplarını kapsar."
+      }
+    ],
+    "sozleri": [
+      "Düşünce tarihi, insanın kendi varlığını, değerlerini ve dünyasını sorgulama serüveninin kesintisiz aynasıdır."
+    ],
+    "kaynakca": [
+      "Ülken, Hilmi Ziya (1966). Türkiye'de Çağdaş Düşünce Tarihi. İstanbul: Türkiye İş Bankası Kültür Yayınları.",
+      "Güngör, Erol (2004). \"Ülken, Hilmi Ziya\", TDV İslâm Ansiklopedisi, Cilt 42, s. 274-277."
+    ]
+  },
+  {
+    "ad": "Gazi Osman Paşa",
+    "donem": "MİLLÎ MÜCADELE VE CUMHURİYET DÖNEMİ",
+    "unvan": "Müşir ve Plevne Savunmasının Komutanı",
+    "kategoriler": [
+      "Komutanlar",
+      "Devlet Adamları"
+    ],
+    "altBaslik": "1877-1878 Osmanlı-Rus Savaşı'nda Plevne savunmasındaki direnişi ve askerî metanetiyle tarihe geçen komutan.",
+    "anaSoz": "Askerin sabrı ve komutanın sarsılmaz iradesi, en zor kuşatma şartlarında bile savunma ruhunu ayakta tutar.",
+    "gorsel": "",
+    "sahneGorsel": "",
+    "sahneAciklama": "Gazi Osman Paşa — MİLLÎ MÜCADELE VE CUMHURİYET DÖNEMİ arşiv kaydı.",
+    "varsayilanSiluet": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 150'%3E%3Crect width='120' height='150' fill='%231D1B18'/%3E%3Ccircle cx='60' cy='52' r='22' fill='%23B88B4A' opacity='0.35'/%3E%3Cpath d='M25,135 C25,102 42,88 60,88 C78,88 95,102 95,135 Z' fill='%23B88B4A' opacity='0.28'/%3E%3C/svg%3E",
+    "varsayilanSahne": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 180'%3E%3Crect width='400' height='180' fill='%23EFE9DD'/%3E%3Crect x='14' y='14' width='372' height='152' rx='8' fill='none' stroke='%23B88B4A' stroke-width='1.5'/%3E%3Ctext x='200' y='95' text-anchor='middle' font-family='Georgia,serif' font-size='16' fill='%238B1E24'%3EULULAR DİVANI ARŞİVİ%3C/text%3E%3C/svg%3E",
+    "tema": {
+      "arkaPlan": "#FAF6EE",
+      "solPanel": "#EFE9DD",
+      "kartRengi": "#FFFFFF",
+      "vurguRengi": "#8B1E24",
+      "vurguAcik": "rgba(139, 30, 36, 0.11)",
+      "baslikFontu": "'Cinzel', serif",
+      "govdeFontu": "'Lora', serif"
+    },
+    "biyografi": [
+      "Osman Nuri Paşa, 1832 yılında Tokat'ta doğdu ve Mekteb-i Harbiye'den mezun olarak subaylık kariyerine başladı. Osmanlı ordusunun çeşitli cephelerinde görev alarak saha tecrübesi ve askerî teşkilat bilgisi kazandı.",
+      "1877-1878 Osmanlı-Rus Savaşı sırasında Balkan cephesinde üstlendiği görevlerle askerî tarihte derin bir iz bıraktı. Tuna ve Balkan hattındaki savunma ve harekât planlamalarında arazi şartlarını ve savunma tahkimatını etkin biçimde kullandı.",
+      "Plevne'de kurduğu savunma hatları ve aylarca süren kuşatma karşısındaki direnişi, Osmanlı askerî tarihinde savunma azmi ve fedakârlığın simgesi haline geldi. Sayıca ve malzeme bakımından üstün kuvvetlere karşı sergilenen mukavemet, Avrupa basınında ve askerî çevrelerde de dikkatle izlendi.",
+      "Kuşatma boyunca lojistik, ikmal ve moral dengelerini korumaya çalışan Osman Paşa, birliklerinin dayanıklılığını ayakta tutmak için çaba gösterdi. Plevne'nin düşüşü sonrasında yaralanmasına ve esarete düşmesine rağmen sergilediği vakur duruş, ona 'Gazi' unvanını kazandırdı.",
+      "Esaretin ardından İstanbul'a dönüşünde müşir rütbesiyle askerî şûra ve saray/ordu yönetiminde çeşitli görevlerde bulundu. Askerî disiplin, sadakat ve sade yaşam çizgisiyle tanındı.",
+      "Plevne savunması, Türk halk hafızasında ve marşlarında/türkülerinde derin yankılar uyandırarak uzun yıllar kuşaktan kuşağa aktarıldı. 1900 yılında İstanbul'da vefat etti.",
+      "Gazi Osman Paşa, zorlu koşullarda sergilediği direniş ve askerî metanetiyle Osmanlı geç döneminin öne çıkan komutanlarından biri olarak anılır."
+    ],
+    "dusunceleri": [
+      "Savunma hatları yalnızca toprak ve tahkimattan değil, askerin inancı, disiplini ve komutanın kararlılığından güç alır.",
+      "En çetin kuşatma ve yokluk şartlarında bile soğukkanlılık ve metanet, birliğin dağılmasını önleyen temel unsurdur.",
+      "Vatan savunmasında gösterilen fedakârlık, sonuç ne olursa olsun tarihî bir onur ve hafıza olarak yaşar."
+    ],
+    "eserleri": [
+      {
+        "tur": "Askerî Tarih / Hatırat",
+        "baslik": "Plevne Müdafaası ve Harekât Raporları",
+        "aciklama": "1877 Plevne savunmasının askerî harekât, tahkimat ve kuşatma safhalarını yansıtan resmî rapor ve kayıtlardır."
+      }
+    ],
+    "sozleri": [
+      "Askerin sabrı ve komutanın sarsılmaz iradesi, en zor kuşatma şartlarında bile savunma ruhunu ayakta tutar."
+    ],
+    "kaynakca": [
+      "Uçarol, Rıfat (2008). Siyasî Tarih (1789-2001). İstanbul: DER Yayınları.",
+      "Bayur, Yusuf Hikmet (1983). Türk İnkılâbı Tarihi, Cilt I. Ankara: Türk Tarih Kurumu Yayınları."
+    ]
   }
 ];
