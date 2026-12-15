@@ -1636,6 +1636,177 @@
       .zaman-karti { flex-direction: column; align-items: flex-start; }
       .muze-kunye-kutusu { grid-template-columns: 1fr; }
     }
+
+    /* ============================================================
+       BAĞIMSIZ ARAŞTIRMACI ARAÇLARI (FİŞLEME, ATIFLI ALINTI, .BIB/.RIS, KONKORDANS)
+       ============================================================ */
+    .fis-secim-balonu {
+      position: fixed;
+      z-index: 95;
+      display: none;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background-color: var(--vurgu-rengi);
+      border: 1.5px solid var(--altin);
+      color: #FFFFFF;
+      font-family: var(--govde-fontu);
+      font-size: 0.76rem;
+      font-weight: 700;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+      cursor: pointer;
+      transform: translate(-50%, -100%);
+      transition: transform 0.14s ease, opacity 0.14s ease;
+    }
+
+    .fis-secim-balonu.gorunur {
+      display: inline-flex;
+    }
+
+    .paragraf-satir-kapsayici {
+      position: relative;
+      margin-bottom: 18px;
+    }
+
+    .paragraf-satir-kapsayici p {
+      margin-bottom: 6px !important;
+    }
+
+    .paragraf-alinti-bar {
+      display: flex;
+      justify-content: flex-end;
+      gap: 6px;
+      opacity: 0.45;
+      transition: opacity 0.2s ease;
+    }
+
+    .paragraf-satir-kapsayici:hover .paragraf-alinti-bar {
+      opacity: 1;
+    }
+
+    .minik-alinti-btn {
+      padding: 2px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--altin-acik);
+      background-color: var(--arka-plan);
+      color: var(--metin-ikincil);
+      font-family: var(--govde-fontu);
+      font-size: 0.7rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .minik-alinti-btn:hover {
+      border-color: var(--vurgu-rengi);
+      color: var(--vurgu-rengi);
+      background-color: var(--vurgu-acik);
+    }
+
+    .kaynak-tur-rozet {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-right: 6px;
+      text-transform: uppercase;
+    }
+
+    .kaynak-tur-birincil {
+      background-color: rgba(139, 30, 36, 0.14);
+      color: var(--vurgu-rengi);
+      border: 1px solid var(--altin-acik);
+    }
+
+    .kaynak-tur-ikincil {
+      background-color: var(--kart-rengi);
+      color: var(--metin-ikincil);
+      border: 1px solid var(--kenarlik);
+    }
+
+    .konkordans-kutu {
+      margin-top: 28px;
+      background-color: var(--kart-rengi);
+      border: 1.5px solid var(--altin-acik);
+      border-radius: 16px;
+      padding: 22px 26px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+    }
+
+    .konkordans-ust {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .konkordans-form {
+      display: flex;
+      gap: 8px;
+      flex: 1;
+      min-width: 240px;
+      max-width: 460px;
+    }
+
+    .konkordans-form input {
+      flex: 1;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--altin-acik);
+      background-color: var(--arka-plan);
+      color: var(--metin-ana);
+      font-family: var(--govde-fontu);
+      font-size: 0.85rem;
+      outline: none;
+    }
+
+    .konkordans-form input:focus {
+      border-color: var(--vurgu-rengi);
+    }
+
+    .konkordans-sonuclar {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-height: 420px;
+      overflow-y: auto;
+    }
+
+    .konkordans-satir {
+      background-color: var(--arka-plan);
+      border: 1px solid var(--kenarlik);
+      border-left: 3.5px solid var(--altin);
+      border-radius: 10px;
+      padding: 12px 15px;
+      font-size: 0.88rem;
+      line-height: 1.6;
+    }
+
+    .konkordans-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 5px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--vurgu-rengi);
+      flex-wrap: wrap;
+    }
+
+    @media print {
+      .fis-secim-balonu,
+      .paragraf-alinti-bar,
+      .konkordans-kutu {
+        display: none !important;
+      }
+    }
+
   </style>
   <script type="application/ld+json">
   {
@@ -1796,7 +1967,9 @@
           <span class="liste-sayaci" id="defterDurumBilgi"></span>
           <div class="kaynakca-ust-butonlar">
             <button type="button" class="kopyala-btn png-btn" id="defterRaporKopyalaBtn">Raporu Kopyala</button>
-            <button type="button" class="kopyala-btn png-btn" id="defterTxtIndirBtn">&#128229; .TXT Olarak İndir</button>
+            <button type="button" class="kopyala-btn png-btn" id="defterTxtIndirBtn">&#128229; .TXT</button>
+            <button type="button" class="kopyala-btn" id="defterBibIndirBtn" title="Zotero, Mendeley ve LaTeX için BibTeX (.bib) indir">.BIB</button>
+            <button type="button" class="kopyala-btn" id="defterRisIndirBtn" title="Zotero, Mendeley ve Word için RIS (.ris) indir">.RIS</button>
             <button type="button" class="kopyala-btn" id="defterTemizleBtn">Listeyi Temizle</button>
           </div>
         </div>
@@ -1824,6 +1997,7 @@
               <button type="button" class="filtre-btn" data-bib-tur="TDV">TDV İslâm Ansiklopedisi</button>
               <button type="button" class="filtre-btn" data-bib-tur="TTK">Türk Tarih Kurumu (TTK)</button>
               <button type="button" class="filtre-btn" data-bib-tur="Birincil">Birincil Metin &amp; Tercüme</button>
+              <button type="button" class="filtre-btn" data-bib-tur="Ikincil">İkincil Araştırma</button>
             </div>
 
             <div class="dizin-arama-kutusu">
@@ -1834,6 +2008,18 @@
 
           <div class="dizin-sayac-bilgi" id="bibSayacBilgi"></div>
           <div class="bib-liste" id="bibListe"></div>
+        </div>
+
+        <h2 class="rehber-alt-baslik" style="margin-top:34px;">&#128270; Kavram ve Terim Geçiş Tarayıcısı (Konkordans)</h2>
+        <div class="konkordans-kutu" id="konkordansKutu">
+          <div class="konkordans-ust">
+            <form class="konkordans-form" id="konkordansForm">
+              <input type="text" id="konkordansGirdisi" placeholder="Kavram veya terim girin (örn: töre, ikta, rasathane)..." autocomplete="off">
+              <button type="submit" class="kopyala-btn png-btn">Metinlerde Tara</button>
+            </form>
+            <span class="liste-sayaci" id="konkordansSayac">Tüm şahsiyetlerin biyografi, düşünce ve eser metinlerinde bağlam arar</span>
+          </div>
+          <div class="konkordans-sonuclar" id="konkordansSonuclar"></div>
         </div>
       </section>
 
@@ -1998,7 +2184,9 @@
             <h2 class="kaynakca-baslik">Kaynakça ve İleri Okuma</h2>
             <div class="kaynakca-ust-butonlar">
               <button type="button" class="kopyala-btn" id="kaynakcaKopyalaBtn">Tüm Kaynakçayı Kopyala</button>
-              <button type="button" class="kopyala-btn" id="kaynakcaIsnadBtn">İSNAD 2 Listesi Kopyala</button>
+              <button type="button" class="kopyala-btn" id="kaynakcaIsnadBtn">İSNAD 2 Listesi</button>
+              <button type="button" class="kopyala-btn" id="kaynakcaBibBtn" title="Bu şahsiyetin kaynakçasını .bib olarak indir">.BIB</button>
+              <button type="button" class="kopyala-btn" id="kaynakcaRisBtn" title="Bu şahsiyetin kaynakçasını .ris olarak indir">.RIS</button>
             </div>
           </div>
           <ul class="kaynakca-listesi" id="kaynakcaListesi"></ul>
@@ -2063,6 +2251,7 @@
     </div>
   </div>
 
+  <button type="button" class="fis-secim-balonu" id="fisSecimBalonu" title="Seçili metni aktif şahsiyetin araştırma notuna fişle">&#9997; Deftere Fişle</button>
   <div class="bildirim-kutusu" id="bildirimKutusu">Panoya kopyalandı</div>
 
   <script src="veriler.js?v=95"></script>
@@ -2648,7 +2837,11 @@
 
         const metinDiv = document.createElement("div");
         metinDiv.className = "kaynakca-metin";
-        metinDiv.textContent = kaynak;
+        const birincilMi = kaynakBirincilMi(kaynak);
+        const rozetHtml = birincilMi
+          ? `<span class="kaynak-tur-rozet kaynak-tur-birincil">Birincil / Metin</span>`
+          : `<span class="kaynak-tur-rozet kaynak-tur-ikincil">İkincil Araştırma</span>`;
+        metinDiv.innerHTML = `${rozetHtml}${kacisHtml(kaynak)}`;
 
         const araclarDiv = document.createElement("div");
         araclarDiv.className = "kaynakca-araclar";
@@ -2744,9 +2937,11 @@
       const aranan = bibAramaMetni.trim().toLocaleLowerCase("tr-TR");
       const filtrelenmis = Array.from(kaynakHaritasi.values()).filter(item => {
         const kUst = item.kunye.toLocaleUpperCase("tr-TR");
+        const birincilMi = kaynakBirincilMi(item.kunye);
         if (aktifBibTuru === "TDV" && !kUst.includes("TDV")) return false;
         if (aktifBibTuru === "TTK" && !kUst.includes("TÜRK TARİH KURUMU") && !kUst.includes("TTK")) return false;
-        if (aktifBibTuru === "Birincil" && !kUst.includes("ÇEV.") && !kUst.includes("HAZ.") && !kUst.includes("NUTUK") && !kUst.includes("ABİDELERİ") && !kUst.includes("YAZITLARI")) return false;
+        if (aktifBibTuru === "Birincil" && !birincilMi) return false;
+        if (aktifBibTuru === "Ikincil" && birincilMi) return false;
 
         if (!aranan) return true;
         const kisiAdlari = item.kisiler.map(k => k.ad).join(" ");
@@ -2769,7 +2964,11 @@
 
         const kunyeDiv = document.createElement("div");
         kunyeDiv.className = "bib-kunye";
-        kunyeDiv.textContent = item.kunye;
+        const birincilMi = kaynakBirincilMi(item.kunye);
+        const rozetHtml = birincilMi
+          ? `<span class="kaynak-tur-rozet kaynak-tur-birincil">Birincil / Metin</span>`
+          : `<span class="kaynak-tur-rozet kaynak-tur-ikincil">İkincil Araştırma</span>`;
+        kunyeDiv.innerHTML = `${rozetHtml}${kacisHtml(item.kunye)}`;
 
         const kisilerDiv = document.createElement("div");
         kisilerDiv.className = "bib-ilgili-kisiler";
@@ -3634,8 +3833,8 @@
       sekmeIcerikEl.innerHTML = "";
 
       if (sekmeAdi === "biyografi") {
-        (seciliKisi.biyografi || []).forEach(paragraf => {
-          sekmeIcerikEl.appendChild(zenginParagrafOlustur(paragraf));
+        (seciliKisi.biyografi || []).forEach((paragraf, pIdx) => {
+          sekmeIcerikEl.appendChild(alintiSatiriOlustur(paragraf, `Biyografi, p. ${pIdx + 1}`));
         });
 
         if (seciliKisi.sahneGorsel || seciliKisi.varsayilanSahne) {
@@ -3658,8 +3857,8 @@
           sekmeIcerikEl.appendChild(sahneKarti);
         }
       } else if (sekmeAdi === "dusunceleri") {
-        (seciliKisi.dusunceleri || []).forEach(paragraf => {
-          sekmeIcerikEl.appendChild(zenginParagrafOlustur(paragraf));
+        (seciliKisi.dusunceleri || []).forEach((paragraf, pIdx) => {
+          sekmeIcerikEl.appendChild(alintiSatiriOlustur(paragraf, `Düşünceleri, p. ${pIdx + 1}`));
         });
       } else if (sekmeAdi === "eserleri") {
         (seciliKisi.eserleri || []).forEach((eser, idx) => {
@@ -3976,6 +4175,245 @@
       metinIciArama = e.target.value;
       if (seciliKisi) sekmeyiGoster(aktifSekme);
     });
+
+    function kaynakBirincilMi(kunye) {
+      const u = (kunye || "").toLocaleUpperCase("tr-TR");
+      return ["ÇEV.", "HAZ.", "NUTUK", "ABİDELERİ", "YAZITLARI", "DİVANI", "DIVANI", "MESNEVÎ", "KUTADGU", "SİYÂSETNÂME", "HERODOTOS", "İBN BÎBÎ", "ÂŞIKPAŞAZÂDE", "KÂTİP ÇELEBİ", "PÎRÎ REİS", "CEZERÎ", "BÎRÛNÎ", "FÂRÂBÎ", "GAZZÂLÎ", "NEVÂÎ", "FUZÛLÎ", "BÂKÎ", "YESEVÎ"].some(k => u.includes(k));
+    }
+
+    function dosyaIndir(icerik, dosyaAdi, mime = "text/plain;charset=utf-8") {
+      if (!icerik) return;
+      const blob = new Blob([icerik], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = dosyaAdi;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+    }
+
+    function bibtexUret(kaynaklar, etiketOnEki = "ulular") {
+      return (kaynaklar || []).map((kunye, i) => {
+        const temiz = kunye.trim().replace(/\.$/, "");
+        const eslesme = temiz.match(/^(.+?)\s*\((\d{4})\),\s*(.+)$/);
+        const yazar = eslesme ? eslesme[1].trim() : "Bilinmeyen Yazar";
+        const yil = eslesme ? eslesme[2] : "2026";
+        const kalan = eslesme ? eslesme[3].trim() : temiz;
+        const baslikKismi = kalan.split(",")[0].trim().replace(/[{}]/g, "");
+        const key = `${slugOlustur(etiketOnEki)}_${yil}_${i + 1}`;
+        return `@book{${key},\n  author = {${yazar.replace(/[{}]/g, "")}},\n  title = {${baslikKismi}},\n  year = {${yil}},\n  note = {${kalan.replace(/[{}]/g, "")}}\n}`;
+      }).join("\n\n");
+    }
+
+    function risUret(kaynaklar) {
+      return (kaynaklar || []).map(kunye => {
+        const temiz = kunye.trim().replace(/\.$/, "");
+        const eslesme = temiz.match(/^(.+?)\s*\((\d{4})\),\s*(.+)$/);
+        const yazar = eslesme ? eslesme[1].trim() : "Bilinmeyen Yazar";
+        const yil = eslesme ? eslesme[2] : "2026";
+        const kalan = eslesme ? eslesme[3].trim() : temiz;
+        const baslikKismi = kalan.split(",")[0].trim();
+        return `TY  - BOOK\nAU  - ${yazar}\nTI  - ${baslikKismi}\nPY  - ${yil}\nN1  - ${kalan}\nER  - `;
+      }).join("\n\n");
+    }
+
+    function atifliAlintiKopyala(metin, konumNotu = "") {
+      if (!seciliKisi || !metin) return;
+      const slug = slugOlustur(seciliKisi.ad);
+      const url = `https://besdokuzrap-afk.github.io/ulular-divani/#${slug}`;
+      let atif = "";
+      if (aktifSayfaAtifStili === "APA") {
+        atif = `(Ulular Divanı, 2026, "${seciliKisi.ad}" maddesi${konumNotu ? ", " + konumNotu : ""})`;
+      } else if (aktifSayfaAtifStili === "CHICAGO") {
+        atif = `[Ulular Divanı, "${seciliKisi.ad}"${konumNotu ? ", " + konumNotu : ""}, erişim 15 Aralık 2026, ${url}]`;
+      } else {
+        atif = `(Ulular Divanı, "${seciliKisi.ad}"${konumNotu ? ", " + konumNotu : ""})`;
+      }
+      panoyaKopyala(`“${metin.trim()}” ${atif}`, `${aktifSayfaAtifStili} atıflı alıntı panoya kopyalandı`);
+    }
+
+    function alintiSatiriOlustur(paragrafMetni, konumNotu = "") {
+      const sarici = document.createElement("div");
+      sarici.className = "paragraf-satir-kapsayici";
+      sarici.appendChild(zenginParagrafOlustur(paragrafMetni));
+
+      const bar = document.createElement("div");
+      bar.className = "paragraf-alinti-bar";
+
+      const alintiBtn = document.createElement("button");
+      alintiBtn.type = "button";
+      alintiBtn.className = "minik-alinti-btn";
+      alintiBtn.textContent = `Atıflı Alıntı (${aktifSayfaAtifStili})`;
+      alintiBtn.onclick = () => atifliAlintiKopyala(paragrafMetni, konumNotu);
+
+      const fisleBtn = document.createElement("button");
+      fisleBtn.type = "button";
+      fisleBtn.className = "minik-alinti-btn";
+      fisleBtn.textContent = "Deftere Fişle";
+      fisleBtn.onclick = () => {
+        if (!seciliKisi) return;
+        arastirmaDefteri.add(seciliKisi.ad);
+        const onceki = (arastirmaNotlari[seciliKisi.ad] || "").trim();
+        const yeniFis = `[${konumNotu}] “${paragrafMetni.trim()}”`;
+        arastirmaNotlari[seciliKisi.ad] = onceki ? `${onceki}\n\n${yeniFis}` : yeniFis;
+        localStorage.setItem(DEFTER_NOTLAR_KEY, JSON.stringify(arastirmaNotlari));
+        defterVerisiniKaydet();
+        bildirimGoster(`${seciliKisi.ad} notlarına fişlendi`);
+      };
+
+      bar.appendChild(alintiBtn);
+      bar.appendChild(fisleBtn);
+      sarici.appendChild(bar);
+      return sarici;
+    }
+
+    // Seçili metin için yüzen "Deftere Fişle" balonu
+    const fisBalonEl = document.getElementById("fisSecimBalonu");
+    let sonSecilenMetin = "";
+
+    document.addEventListener("mouseup", () => {
+      setTimeout(() => {
+        const sel = window.getSelection();
+        const metin = sel ? sel.toString().trim() : "";
+        if (!metin || metin.length < 8 || aktifGorunum !== "detay" || !seciliKisi) {
+          fisBalonEl.classList.remove("gorunur");
+          sonSecilenMetin = "";
+          return;
+        }
+        const range = sel.getRangeAt(0);
+        const icerideMi = document.getElementById("sekmeIcerikKapsayici").contains(range.commonAncestorContainer);
+        if (!icerideMi) {
+          fisBalonEl.classList.remove("gorunur");
+          return;
+        }
+        const rect = range.getBoundingClientRect();
+        sonSecilenMetin = metin;
+        fisBalonEl.style.left = `${Math.min(window.innerWidth - 90, Math.max(90, rect.left + rect.width / 2))}px`;
+        fisBalonEl.style.top = `${Math.max(54, rect.top - 8)}px`;
+        fisBalonEl.classList.add("gorunur");
+      }, 10);
+    });
+
+    fisBalonEl.addEventListener("click", () => {
+      if (!sonSecilenMetin || !seciliKisi) return;
+      arastirmaDefteri.add(seciliKisi.ad);
+      const onceki = (arastirmaNotlari[seciliKisi.ad] || "").trim();
+      const yeniFis = `[Seçili Alıntı — ${aktifSekme}] “${sonSecilenMetin}”`;
+      arastirmaNotlari[seciliKisi.ad] = onceki ? `${onceki}\n\n${yeniFis}` : yeniFis;
+      localStorage.setItem(DEFTER_NOTLAR_KEY, JSON.stringify(arastirmaNotlari));
+      defterVerisiniKaydet();
+      fisBalonEl.classList.remove("gorunur");
+      bildirimGoster(`Seçili metin ${seciliKisi.ad} defterine fişlendi`);
+    });
+
+    // Kişi ve Defter bazlı .BIB ve .RIS indirme
+    document.getElementById("kaynakcaBibBtn").onclick = () => {
+      if (!seciliKisi || !Array.isArray(seciliKisi.kaynakca) || seciliKisi.kaynakca.length === 0) {
+        bildirimGoster("Bu şahsiyet için kaynakça bulunamadı");
+        return;
+      }
+      dosyaIndir(bibtexUret(seciliKisi.kaynakca, seciliKisi.ad), `${slugOlustur(seciliKisi.ad)}-kaynakca.bib`, "application/x-bibtex;charset=utf-8");
+      bildirimGoster(".BIB dosyası indirildi");
+    };
+
+    document.getElementById("kaynakcaRisBtn").onclick = () => {
+      if (!seciliKisi || !Array.isArray(seciliKisi.kaynakca) || seciliKisi.kaynakca.length === 0) {
+        bildirimGoster("Bu şahsiyet için kaynakça bulunamadı");
+        return;
+      }
+      dosyaIndir(risUret(seciliKisi.kaynakca), `${slugOlustur(seciliKisi.ad)}-kaynakca.ris`, "application/x-research-info-systems;charset=utf-8");
+      bildirimGoster(".RIS dosyası indirildi");
+    };
+
+    function defterTumKaynaklariGetir() {
+      const kayitli = SAHSIYETLER.filter(k => arastirmaDefteri.has(k.ad));
+      const tum = [];
+      kayitli.forEach(k => (k.kaynakca || []).forEach(kay => tum.push(kay)));
+      return { kayitli, tum };
+    }
+
+    document.getElementById("defterBibIndirBtn").onclick = () => {
+      const { kayitli, tum } = defterTumKaynaklariGetir();
+      if (kayitli.length === 0) { bildirimGoster("Defteriniz boş"); return; }
+      dosyaIndir(bibtexUret(tum, "defter"), "ulular-divani-defter.bib", "application/x-bibtex;charset=utf-8");
+      bildirimGoster("Defter kaynakçası .BIB olarak indirildi");
+    };
+
+    document.getElementById("defterRisIndirBtn").onclick = () => {
+      const { kayitli, tum } = defterTumKaynaklariGetir();
+      if (kayitli.length === 0) { bildirimGoster("Defteriniz boş"); return; }
+      dosyaIndir(risUret(tum), "ulular-divani-defter.ris", "application/x-research-info-systems;charset=utf-8");
+      bildirimGoster("Defter kaynakçası .RIS olarak indirildi");
+    };
+
+    // Konkordans (Kavram ve Terim Geçiş Tarayıcısı)
+    function konkordansTara(terim) {
+      const sonucEl = document.getElementById("konkordansSonuclar");
+      const sayacEl = document.getElementById("konkordansSayac");
+      const q = (terim || "").trim();
+      if (!q || !Array.isArray(SAHSIYETLER)) return;
+
+      const lowerQ = q.toLocaleLowerCase("tr-TR");
+      const eslesmeler = [];
+
+      SAHSIYETLER.forEach(kisi => {
+        const alanlar = [
+          { sekme: "Biyografi", metinler: kisi.biyografi || [] },
+          { sekme: "Düşünceleri", metinler: kisi.dusunceleri || [] },
+          { sekme: "Eserleri", metinler: (kisi.eserleri || []).map(e => `${e.baslik}: ${e.aciklama}`) }
+        ];
+        alanlar.forEach(al => {
+          (al.metinler || []).forEach(p => {
+            if (p.toLocaleLowerCase("tr-TR").includes(lowerQ)) {
+              eslesmeler.push({ kisi, sekme: al.sekme, paragraf: p });
+            }
+          });
+        });
+      });
+
+      sayacEl.textContent = `"${q}" için ${eslesmeler.length} bağlam kaydı bulundu`;
+      sonucEl.innerHTML = "";
+
+      if (eslesmeler.length === 0) {
+        sonucEl.innerHTML = '<div class="bos-uyari">Bu terim mevcut metinlerde geçmiyor.</div>';
+        return;
+      }
+
+      const guvenliQ = kacisHtml(q).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const regex = new RegExp(`(${guvenliQ})`, "gi");
+
+      eslesmeler.slice(0, 40).forEach(({ kisi, sekme, paragraf }) => {
+        const satir = document.createElement("div");
+        satir.className = "konkordans-satir";
+        const vurgulu = kacisHtml(paragraf).replace(regex, `<mark class="metin-vurgu">$1</mark>`);
+        satir.innerHTML = `
+          <div class="konkordans-meta">
+            <span>${kisi.ad} (${kisi.donem}) • ${sekme}</span>
+            <button type="button" class="bib-kisi-link" data-k-ad="${kisi.ad}" data-k-sekme="${sekme.toLocaleLowerCase("tr-TR")}">Kaynağa Git &rarr;</button>
+          </div>
+          <div>${vurgulu}</div>
+        `;
+        satir.querySelector("[data-k-ad]").onclick = () => {
+          const hedefSekme = ["biyografi", "dusunceleri", "eserleri"].includes(sekme.toLocaleLowerCase("tr-TR"))
+            ? sekme.toLocaleLowerCase("tr-TR")
+            : "biyografi";
+          aktifSekme = hedefSekme;
+          metinIciArama = q;
+          document.getElementById("metinIciAraGirdisi").value = q;
+          gorunumDegistir("detay");
+          kisiyiSec(kisi, true, true);
+        };
+        sonucEl.appendChild(satir);
+      });
+    }
+
+    document.getElementById("konkordansForm").addEventListener("submit", e => {
+      e.preventDefault();
+      konkordansTara(document.getElementById("konkordansGirdisi").value);
+    });
+
   </script>
 </body>
 </html>
