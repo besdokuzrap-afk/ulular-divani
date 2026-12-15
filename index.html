@@ -2507,24 +2507,12 @@
       const kayitliKisiler = SAHSIYETLER.filter(k => arastirmaDefteri.has(k.ad));
       if (kayitliKisiler.length === 0) return "";
       const rapor = kayitliKisiler.map(k => {
-        const kaynaklar = (k.kaynakca || []).map(kay => `  - ${kunyeDonustur(kay, "ISNAD")}`).join("
-");
+        const kaynaklar = (k.kaynakca || []).map(kay => `  - ${kunyeDonustur(kay, "ISNAD")}`).join("\n");
         const kisiselNot = (arastirmaNotlari[k.ad] || "").trim();
-        const notSatiri = kisiselNot ? `
-Araştırmacı Notu:
-  ${kisiselNot}` : "";
-        return `### ${k.ad} (${k.donem})
-${k.altBaslik}${notSatiri}
-Kaynakça (İSNAD 2):
-${kaynaklar}`;
-      }).join("
-
-");
-      return `ULULAR DİVANI — KİŞİSEL ARAŞTIRMA RAPORU
-Tarih: 15 Aralık 2026
-
-${rapor}
-`;
+        const notSatiri = kisiselNot ? `\nAraştırmacı Notu:\n  ${kisiselNot}` : "";
+        return `### ${k.ad} (${k.donem})\n${k.altBaslik}${notSatiri}\nKaynakça (İSNAD 2):\n${kaynaklar}`;
+      }).join("\n\n");
+      return `ULULAR DİVANI — KİŞİSEL ARAŞTIRMA RAPORU\nTarih: 15 Aralık 2026\n\n${rapor}\n`;
     }
 
     function defterVerisiniKaydet() {
@@ -3614,7 +3602,7 @@ ${rapor}
 
       kavramListesi.forEach(item => {
         if (item.anahtar.length < 3) return;
-        const regex = new RegExp(`(${item.anahtar.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})(?![^<]*>)`, "i");
+        const regex = new RegExp(`(${item.anahtar.replace(/[.*+?^${}()|[\]\\]/g, '\\\\$&')})(?![^<]*>)`, "i");
         if (regex.test(html)) {
           html = html.replace(regex, `<span class="capraz-kavram-link" data-sozluk-terim="${item.terim}" title="Kavramlar Sözlüğünde Aç">$1</span>`);
         }
@@ -3622,7 +3610,7 @@ ${rapor}
 
       const vurguAranan = metinIciArama.trim();
       if (vurguAranan.length >= 2) {
-        const guvenliAranan = kacisHtml(vurguAranan).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const guvenliAranan = kacisHtml(vurguAranan).replace(/[.*+?^${}()|[\]\\]/g, '\\\\$&');
         const vurguRegex = new RegExp(`(${guvenliAranan})(?![^<]*>)`, "gi");
         html = html.replace(vurguRegex, `<mark class="metin-vurgu">$1</mark>`);
       }
@@ -3916,16 +3904,14 @@ ${rapor}
     document.getElementById("kaynakcaKopyalaBtn").onclick = () => {
       if (!seciliKisi || !Array.isArray(seciliKisi.kaynakca)) return;
       const metin = `${seciliKisi.ad} — Kaynakça:
-` + seciliKisi.kaynakca.map(k => `- ${k}`).join("
-");
+` + seciliKisi.kaynakca.map(k => `- ${k}`).join("\n");
       panoyaKopyala(metin, "Kaynakça panoya kopyalandı");
     };
 
     document.getElementById("kaynakcaIsnadBtn").onclick = () => {
       if (!seciliKisi || !Array.isArray(seciliKisi.kaynakca)) return;
       const metin = `${seciliKisi.ad} — Kaynakça (İSNAD 2):
-` + seciliKisi.kaynakca.map(k => kunyeDonustur(k, "ISNAD")).join("
-");
+` + seciliKisi.kaynakca.map(k => kunyeDonustur(k, "ISNAD")).join("\n");
       panoyaKopyala(metin, "İSNAD 2 kaynakça listesi kopyalandı");
     };
 
