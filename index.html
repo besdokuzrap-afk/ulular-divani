@@ -59,10 +59,7 @@
       --altin-acik: rgba(212, 175, 106, 0.28);
     }
 
-    body.gece-modu .divan-vitrin-sahne .divan-motif-katmani {
-      opacity: 0.16;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23D4AF6A' stroke-width='1.1'%3E%3Crect x='26' y='26' width='68' height='68'/%3E%3Crect x='26' y='26' width='68' height='68' transform='rotate(45 60 60)'/%3E%3Ccircle cx='60' cy='60' r='18'/%3E%3Ccircle cx='60' cy='60' r='5'/%3E%3C/g%3E%3C/svg%3E");
-    }
+
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -517,23 +514,7 @@
       text-align: center;
     }
 
-    .divan-vitrin-sahne .divan-motif-katmani {
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      z-index: 0;
-      opacity: 0.14;
-      color: var(--altin);
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23B88B4A' stroke-width='1.1'%3E%3Crect x='26' y='26' width='68' height='68'/%3E%3Crect x='26' y='26' width='68' height='68' transform='rotate(45 60 60)'/%3E%3Ccircle cx='60' cy='60' r='18'/%3E%3Ccircle cx='60' cy='60' r='5'/%3E%3C/g%3E%3C/svg%3E");
-      background-size: 120px 120px;
-      -webkit-mask-image: radial-gradient(ellipse at center, rgba(0,0,0,0.22) 25%, rgba(0,0,0,1) 92%);
-      mask-image: radial-gradient(ellipse at center, rgba(0,0,0,0.22) 25%, rgba(0,0,0,1) 92%);
-    }
 
-    .divan-vitrin-sahne > *:not(.divan-motif-katmani) {
-      position: relative;
-      z-index: 2;
-    }
 
     .divan-vitrin-sahne::before {
       content: "";
@@ -1830,6 +1811,33 @@
       }
     }
 
+
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.14;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke='%23B88B4A' stroke-width='1.05'%3E%3C!-- Lale motifi --%3E%3Cpath d='M40,68 C31,58 30,43 37,33 C40,41 40,46 40,46 C40,46 40,41 43,33 C50,43 49,58 40,68 Z'/%3E%3Cpath d='M40,68 L40,96'/%3E%3Cpath d='M40,84 C31,80 26,85 28,92 C33,93 38,89 40,84 Z'/%3E%3Cpath d='M40,84 C49,80 54,85 52,92 C47,93 42,89 40,84 Z'/%3E%3C!-- Stilize gül / tezhip rozeti --%3E%3Ccircle cx='118' cy='116' r='16' stroke-dasharray='2 2'/%3E%3Cpath d='M118,100 C124,106 124,112 118,116 C112,112 112,106 118,100 Z'/%3E%3Cpath d='M134,116 C128,122 122,122 118,116 C122,110 128,110 134,116 Z'/%3E%3Cpath d='M118,132 C112,126 112,120 118,116 C124,120 124,126 118,132 Z'/%3E%3Cpath d='M102,116 C108,110 114,110 118,116 C114,122 108,122 102,116 Z'/%3E%3Ccircle cx='118' cy='116' r='4'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 160px 160px;
+    }
+
+    body.gece-modu::after {
+      opacity: 0.15;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke='%23D4AF6A' stroke-width='1.05'%3E%3C!-- Lale motifi --%3E%3Cpath d='M40,68 C31,58 30,43 37,33 C40,41 40,46 40,46 C40,46 40,41 43,33 C50,43 49,58 40,68 Z'/%3E%3Cpath d='M40,68 L40,96'/%3E%3Cpath d='M40,84 C31,80 26,85 28,92 C33,93 38,89 40,84 Z'/%3E%3Cpath d='M40,84 C49,80 54,85 52,92 C47,93 42,89 40,84 Z'/%3E%3C!-- Stilize gül / tezhip rozeti --%3E%3Ccircle cx='118' cy='116' r='16' stroke-dasharray='2 2'/%3E%3Cpath d='M118,100 C124,106 124,112 118,116 C112,112 112,106 118,100 Z'/%3E%3Cpath d='M134,116 C128,122 122,122 118,116 C122,110 128,110 134,116 Z'/%3E%3Cpath d='M118,132 C112,126 112,120 118,116 C124,120 124,126 118,132 Z'/%3E%3Cpath d='M102,116 C108,110 114,110 118,116 C114,122 108,122 102,116 Z'/%3E%3Ccircle cx='118' cy='116' r='4'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .ust-baslik,
+    .ana-kapsayici {
+      position: relative;
+      z-index: 2;
+    }
+
+    @media print {
+      body::after { display: none !important; }
+    }
+
   </style>
   <script type="application/ld+json">
   {
@@ -1898,7 +1906,6 @@
     <main class="icerik-alani" id="icerikAlani">
       <section class="ana-sayfa-bolumu" id="anaSayfaBolumu">
         <div class="divan-vitrin-sahne">
-          <div class="divan-motif-katmani" aria-hidden="true"></div>
           <div class="divan-ust-rozet">✦ Türk Tarihi ve Medeniyet Arşivi ✦</div>
           <h1 class="divan-ana-baslik">ULULAR DİVANI</h1>
           <p class="divan-giris-metni">
