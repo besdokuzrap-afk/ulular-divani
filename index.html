@@ -59,6 +59,11 @@
       --altin-acik: rgba(212, 175, 106, 0.28);
     }
 
+    body.gece-modu .divan-vitrin-sahne .divan-motif-katmani {
+      opacity: 0.16;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23D4AF6A' stroke-width='1.1'%3E%3Crect x='26' y='26' width='68' height='68'/%3E%3Crect x='26' y='26' width='68' height='68' transform='rotate(45 60 60)'/%3E%3Ccircle cx='60' cy='60' r='18'/%3E%3Ccircle cx='60' cy='60' r='5'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
     html, body {
@@ -510,6 +515,24 @@
       box-shadow: 0 16px 40px rgba(0, 0, 0, 0.06);
       overflow: hidden;
       text-align: center;
+    }
+
+    .divan-vitrin-sahne .divan-motif-katmani {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.14;
+      color: var(--altin);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23B88B4A' stroke-width='1.1'%3E%3Crect x='26' y='26' width='68' height='68'/%3E%3Crect x='26' y='26' width='68' height='68' transform='rotate(45 60 60)'/%3E%3Ccircle cx='60' cy='60' r='18'/%3E%3Ccircle cx='60' cy='60' r='5'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 120px 120px;
+      -webkit-mask-image: radial-gradient(ellipse at center, rgba(0,0,0,0.22) 25%, rgba(0,0,0,1) 92%);
+      mask-image: radial-gradient(ellipse at center, rgba(0,0,0,0.22) 25%, rgba(0,0,0,1) 92%);
+    }
+
+    .divan-vitrin-sahne > *:not(.divan-motif-katmani) {
+      position: relative;
+      z-index: 2;
     }
 
     .divan-vitrin-sahne::before {
@@ -1875,6 +1898,7 @@
     <main class="icerik-alani" id="icerikAlani">
       <section class="ana-sayfa-bolumu" id="anaSayfaBolumu">
         <div class="divan-vitrin-sahne">
+          <div class="divan-motif-katmani" aria-hidden="true"></div>
           <div class="divan-ust-rozet">✦ Türk Tarihi ve Medeniyet Arşivi ✦</div>
           <h1 class="divan-ana-baslik">ULULAR DİVANI</h1>
           <p class="divan-giris-metni">
